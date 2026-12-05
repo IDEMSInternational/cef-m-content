@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-05 19:31\n"
+"PO-Revision-Date: 2026-12-05 20:32\n"
 
 #. type=global
 msgctxt "global"
@@ -612,7 +612,7 @@ msgstr ""
 #. type=global
 msgctxt "global"
 msgid "Coût bloqué à 0 car aucune fumure organique apportée"
-msgstr ""
+msgstr "Musaka sigilen bɛ 0 kan ba nɔgɔfin ma fara a kan"
 
 #. type=global
 msgctxt "global"
