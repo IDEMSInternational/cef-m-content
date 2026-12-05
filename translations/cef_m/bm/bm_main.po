@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-05 20:32\n"
+"PO-Revision-Date: 2026-12-05 21:33\n"
 
 #. type=global
 msgctxt "global"
@@ -335,7 +335,8 @@ msgid "Il est très important pour l’UPA d’enregistrer et de sauvegarder les
 "Il est donc essentiel de renseigner correctement les quantités et les coûts afin d’obtenir des informations fiables pour une meilleure prise de décision.\n\n"
 "Ce formulaire permet également de renseigner les constats et observations sur une culture durant la période de post-semis.\n\n"
 "Ces informations seront enregistrées et accessibles ultérieurement afin de faciliter la prise de décision dans le futur."
-msgstr ""
+msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
+"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
 
 #. type=global
 msgctxt "global"
