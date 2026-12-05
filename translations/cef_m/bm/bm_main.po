@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-04 14:28\n"
+"PO-Revision-Date: 2026-12-05 19:31\n"
 
 #. type=global
 msgctxt "global"
@@ -537,7 +537,7 @@ msgstr "Nɔminɛli sɛbɛnfura wɛrɛ minnu bɛ nin dafa ye:\n"
 #. type=global
 msgctxt "global"
 msgid "Saisissez l'année de la campagne agricole"
-msgstr ""
+msgstr "Sɛnɛ kanpaɲi san sugandi"
 
 #. type=global
 msgctxt "global"
