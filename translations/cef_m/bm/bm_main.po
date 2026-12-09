@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-09 18:28\n"
+"PO-Revision-Date: 2026-12-09 19:24\n"
 
 #. type=global
 msgctxt "global"
@@ -4371,7 +4371,7 @@ msgstr "*Fu (0) sɛbɛ ni foye ma sɔrɔ*"
 #. type=global
 msgctxt "global"
 msgid "OBSERVATIONS PERIODE DE RECOLTE"
-msgstr ""
+msgstr "KƆLƆSILIW BƆLI WAATI"
 
 #. type=global
 msgctxt "global"
