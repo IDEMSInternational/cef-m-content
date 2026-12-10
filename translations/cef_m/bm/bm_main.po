@@ -10,102 +10,102 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-10 09:57\n"
+"PO-Revision-Date: 2026-12-10 11:57\n"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Supplémentation simple"
-msgstr ""
+msgstr "Farangali gansan"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Supplémentation améliorée"
-msgstr ""
+msgstr "Farangali ɲɛnaman"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Stabulation"
-msgstr ""
+msgstr "To yɔrɔ kelen balo"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Pâturage libre"
-msgstr ""
+msgstr "Baganmarayɔrɔ gansan"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Transhumance"
-msgstr ""
+msgstr "Tayɔrɔjan balo"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Mais"
-msgstr ""
+msgstr "Kaba"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Sesame"
-msgstr ""
+msgstr "Bɛnɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Sô den kêta"
-msgstr ""
+msgstr "Sô den kêta"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "complexe coton 14-18-18"
-msgstr ""
+msgstr "sukubɛ-sukubɛ kɔɔri 14-18-18"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "complexe cereales 15-15-15"
-msgstr ""
+msgstr "Sukubɛ-sukubɛ suman 15-15-15"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "complexe cereales 17-17-17"
-msgstr ""
+msgstr "Sukubɛ-sukubɛ suman 17-17-17"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "DAP"
-msgstr ""
+msgstr "Sɛgɛni fima mɔnikuru"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Urée"
-msgstr ""
+msgstr "Sɛgɛni jɛma"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Autre engrais"
-msgstr ""
+msgstr "Sɛgɛni wɛrɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Aucun apport d'engrais"
-msgstr ""
+msgstr "Sɛgɛni tɛ kɛ la"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Pauvre"
-msgstr ""
+msgstr "Sɛngɛlen"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Moyen"
-msgstr ""
+msgstr "Camancɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Fertile"
-msgstr ""
+msgstr "Fangama"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Traditionnelle"
-msgstr ""
+msgstr "Ladala si kɔrɔlen"
 
 #. type=data_list
 msgctxt "data_list"
@@ -115,117 +115,117 @@ msgstr ""
 #. type=data_list
 msgctxt "data_list"
 msgid "Hybride"
-msgstr ""
+msgstr "Si wolosso"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Sablonneux"
-msgstr ""
+msgstr "Cɛncɛn"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Gravillonnaire"
-msgstr ""
+msgstr "Bɛlɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Argileux"
-msgstr ""
+msgstr "Bɔgɔ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Bœufs de labour"
-msgstr ""
+msgstr "Cikɛ turaw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Bovins pour l'embouche"
-msgstr ""
+msgstr "Anbusi misiw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Vaches laitières"
-msgstr ""
+msgstr "Nɔnɔ bɔ missiw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Reste des bovins"
-msgstr ""
+msgstr "Misi tɔw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Ânes"
-msgstr ""
+msgstr "Faliw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Ovins pour l'embouche"
-msgstr ""
+msgstr "Anbusi sakaw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Reste des ovins"
-msgstr ""
+msgstr "Saka tɔw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Chèvres"
-msgstr ""
+msgstr "Baw"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Tas d'ordures"
-msgstr ""
+msgstr "Sununkun nɔgɔ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Fumier de parcs"
-msgstr ""
+msgstr "Bagan nɔgɔ wali misi bo"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "compost"
-msgstr ""
+msgstr "Nɔgɔdinge wali kala nɔgɔ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Autre (à préciser)"
-msgstr ""
+msgstr "Dɔwɛrɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Agriculture"
-msgstr ""
+msgstr "Sɛnɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Elevage"
-msgstr ""
+msgstr "Bagan mara"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Commerce"
-msgstr ""
+msgstr "Jago"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Maraichage"
-msgstr ""
+msgstr "Nakɔsɛnɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Semence achétée"
-msgstr ""
+msgstr "Si san len"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Semence autoproduite"
-msgstr ""
+msgstr "Si bɔlen ye cikɛda ka salon sɛnɛ la"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Autre source (à préciser)"
-msgstr ""
+msgstr "Si sɔrɔ cogo wɛrɛ (sɛbɛn)"
 
 #. type=data_list
 msgctxt "data_list"
@@ -235,7 +235,7 @@ msgstr "Cikɛ turaw hakɛ"
 #. type=data_list
 msgctxt "data_list"
 msgid "Nombre de boeufs pour embouche"
-msgstr ""
+msgstr "Anbusi misiw hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
@@ -270,127 +270,127 @@ msgstr "Cikɛda baa hakɛ"
 #. type=data_list
 msgctxt "data_list"
 msgid "Autre"
-msgstr ""
+msgstr "Dɔwɛrɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Motorisé"
-msgstr ""
+msgstr "Mansin tigi"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Type A"
-msgstr ""
+msgstr "Kulu A"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Type B"
-msgstr ""
+msgstr "Kulu B"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Type C"
-msgstr ""
+msgstr "Kulu C"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Type D"
-msgstr ""
+msgstr "Kulu D"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Caractéristiques de l'UPA"
-msgstr ""
+msgstr "CIKƐDA KƐ COGO"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Cartes des Champs"
-msgstr ""
+msgstr "JA WALAN"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Superficie des Cultures"
-msgstr ""
+msgstr "FƆRƆ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Besoins Planifiés"
-msgstr ""
+msgstr "BALO NƐBILALENW"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Cout de Productions"
-msgstr ""
+msgstr "MUSAKAW"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Production totales"
-msgstr ""
+msgstr "SƆRƆ KUNBA"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Rendement"
-msgstr ""
+msgstr "SƆRƆ LAKIKA"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Observations"
-msgstr ""
+msgstr "KƆLƆSILIW"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Nom et prénom du chef de l'UPA"
-msgstr ""
+msgstr "Gatigi tɔgɔ n’a jamu"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Nom du Village"
-msgstr ""
+msgstr "Dugu tɔgɔ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Superficie cultivée"
-msgstr ""
+msgstr "Forokɛnɛ sɛnɛta hakɛ (taari)"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Membres actifs de l'UPA"
-msgstr ""
+msgstr "Cikɛda baara kaila mɔgɔ hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Nombres de charrues"
-msgstr ""
+msgstr "Siɛri daba hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Nombre de tracteurs"
-msgstr ""
+msgstr "Tɛrɛkitɛri hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Type de l'UPA"
-msgstr ""
+msgstr "Cikɛda bɛ kulu fɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Activité primaire de l'UPA"
-msgstr ""
+msgstr "Cikɛda baara fɔlɔ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Ratio actifs-terre cultivée"
-msgstr ""
+msgstr "Taari kelen baaralen do ni baarakɛ fanga hakɛ min ye"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Ratio boeufs labour-terre cultivée"
-msgstr ""
+msgstr "Taari kelen baaralen do ni cikɛ tura hakɛ min ye"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Ratio membres-terre cultivée"
-msgstr ""
+msgstr "Taari kelen sɛnɛ jɔlen do ni mɔgɔ hakɛ ye"
 
 #. type=data_list
 msgctxt "data_list"
@@ -540,72 +540,72 @@ msgstr ""
 #. type=data_list
 msgctxt "data_list"
 msgid "Coton"
-msgstr ""
+msgstr "Kɔɔri"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Maïs"
-msgstr ""
+msgstr "Kaba"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Mil"
-msgstr ""
+msgstr "Sanŋɔ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Sorgho"
-msgstr ""
+msgstr "Keniŋe"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Arachide"
-msgstr ""
+msgstr "Tiga"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Niébé"
-msgstr ""
+msgstr "Siɔ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Soja"
-msgstr ""
+msgstr "Soja"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Fourrage"
-msgstr ""
+msgstr "Bagan balow"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Fonio"
-msgstr ""
+msgstr "Fini"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Riz"
-msgstr ""
+msgstr "Malo"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Sésame"
-msgstr ""
+msgstr "Bɛnɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Wouandzou"
-msgstr ""
+msgstr "Tiga munikuru"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Patate douce"
-msgstr ""
+msgstr "Woso"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Bissap"
-msgstr ""
+msgstr "Da"
 
 #. type=data_list
 msgctxt "data_list"
@@ -635,32 +635,32 @@ msgstr ""
 #. type=data_list
 msgctxt "data_list"
 msgid "Quantité de son (sacs)"
-msgstr ""
+msgstr "Bu hakɛ (bɔrɛ)"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Quantité de tourteau (sacs)"
-msgstr ""
+msgstr "Turuto hakɛ (bɔrɛ)"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Quantité totale de residus (charretée)"
-msgstr ""
+msgstr "Ɲɔ kala hakɛ mumɛ (wotoro ɲɛ)"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Quantité totale de fane (sacs)"
-msgstr ""
+msgstr "Shɔ kala/bin jalen hakɛ mumɛ (kuru)"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Montant total pour les besoins animaux (drm)"
-msgstr ""
+msgstr "Waari ɲɛbila hakɛ bagan balo kama (drm)"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Montant total pour les soins veterinaires (drm)"
-msgstr ""
+msgstr "Waari ɲɛbila hakɛ bagan furakɛli (drm)"
 
 #. type=global
 msgctxt "global"
@@ -4725,7 +4725,7 @@ msgstr "**SƐBƐNFURA LABAN**"
 #. type=global
 msgctxt "global"
 msgid "Choisissez l'année"
-msgstr ""
+msgstr "San sugandi"
 
 #. type=global
 msgctxt "global"
