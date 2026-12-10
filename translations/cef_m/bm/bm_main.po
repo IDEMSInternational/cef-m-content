@@ -10,7 +10,657 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-09 19:24\n"
+"PO-Revision-Date: 2026-12-10 09:57\n"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Supplémentation simple"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Supplémentation améliorée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Stabulation"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Pâturage libre"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Transhumance"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Mais"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sesame"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sô den kêta"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe coton 14-18-18"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe cereales 15-15-15"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe cereales 17-17-17"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "DAP"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Urée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre engrais"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Aucun apport d'engrais"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Pauvre"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Moyen"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Fertile"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Traditionnelle"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Améliorée (OPV)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Hybride"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sablonneux"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Gravillonnaire"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Argileux"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Bœufs de labour"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Bovins pour l'embouche"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Vaches laitières"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Reste des bovins"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ânes"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ovins pour l'embouche"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Reste des ovins"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Chèvres"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Tas d'ordures"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Fumier de parcs"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "compost"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre (à préciser)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Agriculture"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Elevage"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Commerce"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Maraichage"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence achétée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence autoproduite"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre source (à préciser)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de bœufs labour"
+msgstr "Cikɛ turaw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de boeufs pour embouche"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de vaches laitières"
+msgstr "Cikɛda misimuso nɔnɔdila hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre des autres bovins"
+msgstr "Misi tɔw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre assins"
+msgstr "Faliw hakɛ: Nombre d’anes"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de moutons pour embouche"
+msgstr "Anbusi sakaw hakɛ: ovins pour embouche"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre du reste des moutons"
+msgstr "Saka tɔw hakɛ: nombre de moutons"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de chèvres"
+msgstr "Cikɛda baa hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Motorisé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type A"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type B"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type C"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type D"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Caractéristiques de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Cartes des Champs"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Superficie des Cultures"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Besoins Planifiés"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Cout de Productions"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Production totales"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Rendement"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Observations"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nom et prénom du chef de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nom du Village"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Superficie cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Membres actifs de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombres de charrues"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de tracteurs"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Activité primaire de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio actifs-terre cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio boeufs labour-terre cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio membres-terre cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence auto produit"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "OP coton avec CMDT"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Subvention Etat"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Achat individuel au marché"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Achat collectif via OP céréales"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Achat à credit via OP céreales"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Don"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre source"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Premier Cycle"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Second Cycle"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Lycée ou école pro"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Université"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Masculin"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Feminin"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "0-15"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "16-25"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "26-35"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "36-45"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "46-55"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "56-60"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "60+"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Oui"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Non"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Par vocal"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Par video"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Par texte"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Par photo"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Pas d'observation"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autres (à préciser) :"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Coton"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Maïs"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Mil"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sorgho"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Arachide"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Niébé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Soja"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Fourrage"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Fonio"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Riz"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sésame"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Wouandzou"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Patate douce"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Bissap"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre culture 1"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre culture 2"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain plat"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain incliné"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain escarpé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Quantité de son (sacs)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Quantité de tourteau (sacs)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Quantité totale de residus (charretée)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Quantité totale de fane (sacs)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Montant total pour les besoins animaux (drm)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Montant total pour les soins veterinaires (drm)"
+msgstr ""
 
 #. type=global
 msgctxt "global"
@@ -927,6 +1577,76 @@ msgstr "ɲɛfɛta"
 msgctxt "global"
 msgid "Retour"
 msgstr "Segin kɔfɛ"
+
+#. type=global
+#. The string **@item.type_sol** should not be translated.
+msgctxt "global"
+msgid "Type de sol: **@item.type_sol**"
+msgstr ""
+
+#. type=global
+#. The string **@item.pente** should not be translated.
+msgctxt "global"
+msgid "Pente du sol: **@item.pente**"
+msgstr ""
+
+#. type=global
+#. The string **@item.superficie_total** should not be translated.
+msgctxt "global"
+msgid "Superficie totale: **@item.superficie_total**"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Afficher les parcelles du champ"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "**Choisissez la parcelle à afficher:**"
+msgstr ""
+
+#. type=global
+#. The string @local.selected_numero_parcelle should not be translated.
+msgctxt "global"
+msgid "Parcelle N @local.selected_numero_parcelle"
+msgstr ""
+
+#. type=global
+#. The string **@item.fertilite** should not be translated.
+msgctxt "global"
+msgid "Fertilite du sol: **@item.fertilite**"
+msgstr ""
+
+#. type=global
+#. The string **@item.nombre_arbre** should not be translated.
+msgctxt "global"
+msgid "Nombre d'arbres: **@item.nombre_arbre**"
+msgstr ""
+
+#. type=global
+#. The string **@item.superficie_measuree** should not be translated.
+msgctxt "global"
+msgid "Superficie: **@item.superficie_measuree**"
+msgstr ""
+
+#. type=global
+#. The string **@item.crop_id** should not be translated.
+msgctxt "global"
+msgid "Culture primaire: **@item.crop_id**"
+msgstr ""
+
+#. type=global
+#. The string **@item.nom_variete_culture** should not be translated.
+msgctxt "global"
+msgid "Nom de la varieté: **@item.nom_variete_culture**"
+msgstr ""
+
+#. type=global
+#. The string **@item.type_variete_culture** should not be translated.
+msgctxt "global"
+msgid "Type de la varieté: **@item.type_variete_culture**"
+msgstr ""
 
 #. type=global
 msgctxt "global"
@@ -3547,20 +4267,6 @@ msgstr "Kɛnɛ N⁰@fields.num_parcelle  sɛnɛfen jɔnjɔn ta"
 #.      @fields.cult_princip
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Le type de variété de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
-msgstr ""
-
-#. type=global
-#. The string @fields.cult_princip should not be translated.
-msgctxt "global"
-msgid "Sélectionnez le type de variété de @fields.cult_princip"
-msgstr ""
-
-#. type=global
-#. The following strings should not be translated: 
-#.      @fields.cult_princip
-#.      N⁰@fields.num_parcelle
-msgctxt "global"
 msgid "Date de semis de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
 msgstr "@fields.cult_princip dan don kɛnɛ N⁰@fields.num_parcelle kɔnɔ di"
 
@@ -3570,14 +4276,6 @@ msgstr "@fields.cult_princip dan don kɛnɛ N⁰@fields.num_parcelle kɔnɔ di"
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
 msgid "@fields.cult_princip : quantité de semence (kg) dans la parcelle N⁰@fields.num_parcelle"
-msgstr ""
-
-#. type=global
-#. The following strings should not be translated: 
-#.      @fields.cult_princip
-#.      N⁰@fields.num_parcelle
-msgctxt "global"
-msgid "Sélectionnez la source de la semence de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
@@ -3663,9 +4361,8 @@ msgid "Donnez votre meilleure estimation de la superficie (ha)"
 msgstr "Kɛnɛ boɲan kunfɛ jate taari hakɛ di"
 
 #. type=global
-#. The string N⁰@fields.num_parcelle should not be translated.
 msgctxt "global"
-msgid "Quantité NPK (sac 50 kg) dans la parcelle N⁰@fields.num_parcelle"
+msgid "Écrivez le nombre de sacs(50kg) ou 0 si aucun apport de NPK"
 msgstr ""
 
 #. type=global
@@ -3673,17 +4370,6 @@ msgstr ""
 msgctxt "global"
 msgid "Quantité de @fields.nom_autre_engrais (sac 50kg)"
 msgstr "Sɛgɛni suguya @fields.nom_autre_engrais hakɛ (50 bɔrɛ)"
-
-#. type=global
-#. The string N⁰@fields.num_parcelle should not be translated.
-msgctxt "global"
-msgid "Quantité Urée (sac 50 kg) dans la parcelle N⁰@fields.num_parcelle"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Écrivez le nombre de sacs(50kg) ou 0 si aucun apport de NPK"
-msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
@@ -3818,16 +4504,6 @@ msgstr "@fields.cult_princip kɛnɛ N⁰@fields.num_parcelle si sɔrɔ la cogoya
 msgctxt "global"
 msgid "Culture principale : @item.name"
 msgstr "sɛnɛfen jɔnjɔn : @item.name"
-
-#. type=global
-msgctxt "global"
-msgid "Veuillez entrer un nombre entier positif ou 0 !"
-msgstr "Fu (0) sɛbɛ walima min ka bon ni fu ye !"
-
-#. type=global
-msgctxt "global"
-msgid "Veuillez préciser le nom de l'arbre !"
-msgstr ""
 
 #. type=global
 msgctxt "global"
@@ -4048,6 +4724,11 @@ msgstr "**SƐBƐNFURA LABAN**"
 
 #. type=global
 msgctxt "global"
+msgid "Choisissez l'année"
+msgstr ""
+
+#. type=global
+msgctxt "global"
 msgid "CEF-M"
 msgstr "CEF-M"
 
@@ -4184,6 +4865,21 @@ msgstr "Cikɛda nɔgɔfin ko dugukolo ɲɛnamayali kama"
 #. type=global
 msgctxt "global"
 msgid "LOGIQUE DE RÉCUPÉRATION (PULLDATA) -- Pas encore dispo"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Choisissez une langue:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Entrez votre code UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Commencer"
 msgstr ""
 
 #. type=global
@@ -4778,239 +5474,9 @@ msgstr ""
 
 #. type=template
 #. The following strings should not be translated: 
-#.      @data.upas
-#.      @fields.upa_code_input
-#.      @calc(Object.values(@data.upas || {}).some(item => String(item.code || '').trim().toLowerCase() === String(@fields.upa_code_input || '').trim().toLowerCase()))
-msgctxt "template"
-msgid "@calc(Object.values(@data.upas || {}).some(item => String(item.code || '').trim().toLowerCase() === String(@fields.upa_code_input || '').trim().toLowerCase()))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.upas
-#.      @fields.upa_code_input
-#.      @calc(Object.values(@data.upas || {}).find(item => String(item.code || '').trim().toLowerCase() === String(@fields.upa_code_input || '').trim().toLowerCase()))
-msgctxt "template"
-msgid "@calc(Object.values(@data.upas || {}).find(item => String(item.code || '').trim().toLowerCase() === String(@fields.upa_code_input || '').trim().toLowerCase()))"
-msgstr ""
-
-#. type=template
-msgctxt "template"
-msgid "test map"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @fields.date_choisie
-#.      @calc(String(@fields.date_choisie || '').substring(0,4))
-msgctxt "template"
-msgid "@calc(String(@fields.date_choisie || '').substring(0,4))"
-msgstr ""
-
-#. type=template
-msgctxt "template"
-msgid "-5.54"
-msgstr ""
-
-#. type=template
-msgctxt "template"
-msgid "12.55"
-msgstr ""
-
-#. type=template
-msgctxt "template"
-msgid "Accueil"
-msgstr ""
-
-#. type=template
-msgctxt "template"
-msgid "Audio"
-msgstr ""
-
-#. type=template
-msgctxt "template"
-msgid "deconnecter"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.semi
-#.      @local.user_code
-#.      @local.selected_year
-#.      @calc(Object.values(@data.semi || {}).find(item => String(item.upa_code || '') === String(@local.user_code) && String(item.year || '') === String(@local.selected_year)) || {})
-msgctxt "template"
-msgid "@calc(Object.values(@data.semi || {}).find(item => String(item.upa_code || '') === String(@local.user_code) && String(item.year || '') === String(@local.selected_year)) || {})"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.postSemi
-#.      @local.user_code
-#.      @local.selected_year
-#.      @calc(Object.values(@data.postSemi || {}).find(item => String(item.upa_code || '') === String(@local.user_code) && String(item.year || '') === String(@local.selected_year)) || {})
-msgctxt "template"
-msgid "@calc(Object.values(@data.postSemi || {}).find(item => String(item.upa_code || '') === String(@local.user_code) && String(item.year || '') === String(@local.selected_year)) || {})"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.recolte
-#.      @local.user_code
-#.      @local.selected_year
-#.      @calc(Object.values(@data.recolte || {}).find(item => String(item.upa_code || '') === String(@local.user_code) && String(item.year || '') === String(@local.selected_year)) || {})
-msgctxt "template"
-msgid "@calc(Object.values(@data.recolte || {}).find(item => String(item.upa_code || '') === String(@local.user_code) && String(item.year || '') === String(@local.selected_year)) || {})"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.semi_row.id
-#.      @calc(@local.semi_row.id || '')
-msgctxt "template"
-msgid "@calc(@local.semi_row.id || '')"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.post_semis_row.id
-#.      @calc(@local.post_semis_row.id || '')
-msgctxt "template"
-msgid "@calc(@local.post_semis_row.id || '')"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.recolte_row.id
-#.      @calc(@local.recolte_row.id || '')
-msgctxt "template"
-msgid "@calc(@local.recolte_row.id || '')"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.semi_row.cout_total
-#.      @calc(Number(String(@local.semi_row.cout_total || 0).replace(',', '.')))
-msgctxt "template"
-msgid "@calc(Number(String(@local.semi_row.cout_total || 0).replace(',', '.')))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.post_semis_row.cout_total
-#.      @calc(Number(String(@local.post_semis_row.cout_total || 0).replace(',', '.')))
-msgctxt "template"
-msgid "@calc(Number(String(@local.post_semis_row.cout_total || 0).replace(',', '.')))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.recolte_row.cout_total
-#.      @calc(Number(String(@local.recolte_row.cout_total || 0).replace(',', '.')))
-msgctxt "template"
-msgid "@calc(Number(String(@local.recolte_row.cout_total || 0).replace(',', '.')))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.cout_total_semis
-#.      @local.cout_total_post_semis
-#.      @local.cout_total_recolte
-#.      @calc(@local.cout_total_semis + @local.cout_total_post_semis + @local.cout_total_recolte)
-msgctxt "template"
-msgid "@calc(@local.cout_total_semis + @local.cout_total_post_semis + @local.cout_total_recolte)"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.musaka_mume
-#.      @calc(@local.musaka_mume > 0)
-msgctxt "template"
-msgid "@calc(@local.musaka_mume > 0)"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.semiCulture
-#.      @local.user_code
-#.      @local.selected_semi_id
-#.      @data.postSemisCulture
-#.      @local.user_code
-#.      @local.selected_post_semis_id
-#.      @data.recolteCulture
-#.      @local.user_code
-#.      @local.selected_recolte_id
-#.      @calc(Object.values([].concat(Object.values(@data.semiCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.semis_id || '').replace('id_', '').trim() === String(@local.selected_semi_id || '').replace('id_', '').trim()), Object.values(@data.postSemisCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.post_semis_id || '').replace('id_', '').trim() === String(@local.selected_post_semis_id || '').replace('id_', '').trim()), Object.values(@data.recolteCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.recolte_id || '').replace('id_', '').trim() === String(@local.selected_recolte_id || '').replace('id_', '').trim())).reduce((acc, x) => { const key = String(x.culture_id || '').toLowerCase().trim(); if (key && !acc[key]) acc[key] = { culture_id: key }; return acc; }, {})))
-msgctxt "template"
-msgid "@calc(Object.values([].concat(Object.values(@data.semiCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.semis_id || '').replace('id_', '').trim() === String(@local.selected_semi_id || '').replace('id_', '').trim()), Object.values(@data.postSemisCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.post_semis_id || '').replace('id_', '').trim() === String(@local.selected_post_semis_id || '').replace('id_', '').trim()), Object.values(@data.recolteCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.recolte_id || '').replace('id_', '').trim() === String(@local.selected_recolte_id || '').replace('id_', '').trim())).reduce((acc, x) => { const key = String(x.culture_id || '').toLowerCase().trim(); if (key && !acc[key]) acc[key] = { culture_id: key }; return acc; }, {})))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.semiCulture
-#.      @local.user_code
-#.      @local.selected_semi_id
-#.      @calc(Object.values(@data.semiCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.semis_id || '').replace('id_', '').trim() === String(@local.selected_semi_id || '').replace('id_', '').trim()).reduce((acc, x) => { const n = v => Number(String(v || 0).replace(',', '.')) || 0; const key = String(x.culture_id || '').toLowerCase().trim(); const detail = n(x.cout_transport) + n(x.cout_chaux_agricole) + n(x.cout_pnt_png) + n(x.cout_superficie_labouree) + n(x.cout_semence_achetee) + n(x.cout_herbicide_prelevee); if (key) acc[key] = (acc[key] || 0) + (n(x.cout) || detail); return acc; }, {}))
-msgctxt "template"
-msgid "@calc(Object.values(@data.semiCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.semis_id || '').replace('id_', '').trim() === String(@local.selected_semi_id || '').replace('id_', '').trim()).reduce((acc, x) => { const n = v => Number(String(v || 0).replace(',', '.')) || 0; const key = String(x.culture_id || '').toLowerCase().trim(); const detail = n(x.cout_transport) + n(x.cout_chaux_agricole) + n(x.cout_pnt_png) + n(x.cout_superficie_labouree) + n(x.cout_semence_achetee) + n(x.cout_herbicide_prelevee); if (key) acc[key] = (acc[key] || 0) + (n(x.cout) || detail); return acc; }, {}))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.postSemisCulture
-#.      @local.user_code
-#.      @local.selected_post_semis_id
-#.      @calc(Object.values(@data.postSemisCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.post_semis_id || '').replace('id_', '').trim() === String(@local.selected_post_semis_id || '').replace('id_', '').trim()).reduce((acc, x) => { const n = v => Number(String(v || 0).replace(',', '.')) || 0; const key = String(x.culture_id || '').toLowerCase().trim(); const detail = n(x.cout_sarclage) + n(x.cout_desherbage) + n(x.cout_npk) + n(x.cout_uree) + n(x.cout_herbicide) + n(x.cout_buttage) + n(x.cout_insecticide); if (key) acc[key] = (acc[key] || 0) + (n(x.cout) || detail); return acc; }, {}))
-msgctxt "template"
-msgid "@calc(Object.values(@data.postSemisCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.post_semis_id || '').replace('id_', '').trim() === String(@local.selected_post_semis_id || '').replace('id_', '').trim()).reduce((acc, x) => { const n = v => Number(String(v || 0).replace(',', '.')) || 0; const key = String(x.culture_id || '').toLowerCase().trim(); const detail = n(x.cout_sarclage) + n(x.cout_desherbage) + n(x.cout_npk) + n(x.cout_uree) + n(x.cout_herbicide) + n(x.cout_buttage) + n(x.cout_insecticide); if (key) acc[key] = (acc[key] || 0) + (n(x.cout) || detail); return acc; }, {}))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @data.recolteCulture
-#.      @local.user_code
-#.      @local.selected_recolte_id
-#.      @calc(Object.values(@data.recolteCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.recolte_id || '').replace('id_', '').trim() === String(@local.selected_recolte_id || '').replace('id_', '').trim()).reduce((acc, x) => { const n = v => Number(String(v || 0).replace(',', '.')) || 0; const key = String(x.culture_id || '').toLowerCase().trim(); const detail = n(x.cout_total_prestation_recolte) + n(x.cout_total_battage); if (key) acc[key] = (acc[key] || 0) + (n(x.cout) || detail); return acc; }, {}))
-msgctxt "template"
-msgid "@calc(Object.values(@data.recolteCulture || {}).filter(x => String(x.upa_code || '') === String(@local.user_code) && String(x.recolte_id || '').replace('id_', '').trim() === String(@local.selected_recolte_id || '').replace('id_', '').trim()).reduce((acc, x) => { const n = v => Number(String(v || 0).replace(',', '.')) || 0; const key = String(x.culture_id || '').toLowerCase().trim(); const detail = n(x.cout_total_prestation_recolte) + n(x.cout_total_battage); if (key) acc[key] = (acc[key] || 0) + (n(x.cout) || detail); return acc; }, {}))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.cout_semis_totals
-#.      @local.cout_post_semis_totals
-#.      @local.cout_recolte_totals
-#.      @calc([@local.cout_semis_totals || {}, @local.cout_post_semis_totals || {}, @local.cout_recolte_totals || {}].reduce((acc, obj) => { Object.keys(obj || {}).forEach(key => acc[key] = (acc[key] || 0) + Number(obj[key] || 0)); return acc; }, {}))
-msgctxt "template"
-msgid "@calc([@local.cout_semis_totals || {}, @local.cout_post_semis_totals || {}, @local.cout_recolte_totals || {}].reduce((acc, obj) => { Object.keys(obj || {}).forEach(key => acc[key] = (acc[key] || 0) + Number(obj[key] || 0)); return acc; }, {}))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @local.cout_totals
-#.      @item.id
-#.      @calc(Number((@local.cout_totals || {})[@item.id] || 0))
-msgctxt "template"
-msgid "@calc(Number((@local.cout_totals || {})[@item.id] || 0))"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
-#.      @item.title
-#.      @local.cout_item
-msgctxt "template"
-msgid "<span style=\"font-weight:900; font-size:16px; color:#001b44; text-transform:capitalize; line-height:1.5;\">@item.title<br>@local.cout_item drm</span>"
-msgstr ""
-
-#. type=template
-#. The following strings should not be translated: 
 #.      @local.v_total_recolte_culture
 #.      @local.v_total_recolte_culture_fcfa
 msgctxt "template"
 msgid "@local.v_total_recolte_culture Dram ≈ @local.v_total_recolte_culture_fcfa FCFA"
-msgstr ""
-
-#. type=template
-msgctxt "template"
-msgid "id"
 msgstr ""
 
