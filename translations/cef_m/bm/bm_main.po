@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-10 12:56\n"
+"PO-Revision-Date: 2026-12-10 13:57\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -535,7 +535,7 @@ msgstr "Kɔlɔsili te yi"
 #. type=data_list
 msgctxt "data_list"
 msgid "Autres (à préciser) :"
-msgstr "sɛnefen wɛrɛ"
+msgstr "Sɛnefen wɛrɛ:"
 
 #. type=data_list
 msgctxt "data_list"
@@ -756,7 +756,7 @@ msgstr "bɔrɛ @local.besoin_cereale_exploitation ɲɛbila balo kama."
 #. The string @local.besoin_cereale_exploitation should not be translated.
 msgctxt "global"
 msgid "Les @local.besoin_cereale_exploitation sacs de céréales couvrent géneralement les besoins alimentaire (prevus ou non).\""
-msgstr "Bakuruba la, bɔrɛ @local.besoin_cereale_exploitation} in bɛ se ka cikɛda balo ɲɛbilalen ni ɲɛbila bali  bɛɛ bɔ."
+msgstr "Bakuruba la, bɔrɛ @local.besoin_cereale_exploitation} in bɛ se ka cikɛda balo ɲɛbilalen ni ɲɛbila bali bɛɛ bɔ"
 
 #. type=global
 msgctxt "global"
@@ -2522,7 +2522,7 @@ msgstr "Tile kelen na sɔngɔ musaka hakɛ di"
 #. type=global
 msgctxt "global"
 msgid "Montant prévisionnel des dépenses annuelles de condiments de l'UPA:"
-msgstr "Cikɛda ka san kelen na sɔngɔ musaka ɲɛbilata hakɛ ye (drm):"
+msgstr "Cikɛda ka san kelen na sɔngɔ musaka ɲɛbilata hakɛ ye drm:"
 
 #. type=global
 msgctxt "global"
@@ -2575,10 +2575,10 @@ msgid "Il s'agit du frais de scolarité des enfants de 7 à 25 ans.\n\n"
 msgstr "Cikɛda denmisɛnw ka san kalan musakaw ɲɛbila jate kɛ cogo:\n"
 "Nin bɛ denmisɛnw , minnu si bɛ san 7 fo san 25, ka kalan kow musakaw kan.\n"
 "Walasa k’o kɛ, denmisɛnw minnu bɛna kɛ kalan da kelen la musakaw bɛ jatebɔ fɔlɔ. Kalan da kelen kalandenw ka musakaw mumɛ bɛ bɛn ni kalenden kelen ka musaka sigiyɔrɔ ma hakɛ ye mɔgɔw hakɛ la.\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun fɔlɔ kalanda la** ani mɔgɔ kelen ka musaka san kɔnɔ ;\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun filana kalanda la** ani  mɔgɔ kelen ka musaka san kɔnɔ ;\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **sanfɛ walima baara ɲɛdon kalanda la** ani  mɔgɔ kelen ka musaka san kɔnɔ;\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **Kalanso ba la** ani  mɔgɔ kelen ka musaka san kɔnɔ;\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun fɔlɔ kalanda la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun filana kalanda la** ani  mɔgɔ kelen ka musaka san kɔnɔ.\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **sanfɛ walima baara ɲɛdon kalanda la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **Kalanso ba la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
 "O kɔfɛ, kalan daw musakaw hakɛw bɛ fara ɲɔgɔn kan walasa ka san kura kalan kow musakaw mumɛ ɲɛbila bɛɛ sɔrɔ."
 
 #. type=global
@@ -2847,7 +2847,7 @@ msgstr "Bolodali sɛbɛnfura wɛrɛ minnu bɛ nin sɛbɛnfura in dafa ye:\n"
 #. type=global
 msgctxt "global"
 msgid "Veuillez saisir un numéro de téléphone correct (8 chiffres, sans 0 au début)"
-msgstr "Aw ye telefɔni nimɔrɔ ɲuman sɛbɛn (jateden 8)"
+msgstr "Aw ye telefɔni nimɔrɔ ɲuman sɛbɛn (jateden 8,fu tɛ min daminɛ la)"
 
 #. type=global
 msgctxt "global"
@@ -2919,7 +2919,7 @@ msgid "**Les différents régimes alimentaires pour le(s) @item.text en saison s
 "- ***Le pâturage libre:*** les @item.text s'alimentent exclusivement à partir des pâturages naturels des parcours pastoraux du terroir;\n"
 "- ***La supplémentation simple:***  le pâturage libre dans la journée + 1 kg de fanes/foins + 3 kg de paille de céréales chaque nuit  durant toute la saison sèche-chaude; \n"
 "- ***La supplémentation améliorée :***  le pâturage libre dans la journée toute la saison sèche-chaude + supplémentation simple chaque nuit (janvier-mars) et 1 kg de tourteau + 2 kg de fanes/foins + 5 kg de paille de céréales (Avril-juin)"
-msgstr "Bagan balo fɛrɛ minnu beye @item.text   kama tileman waati la (ka ta zanwuyekalo fo zuwɛnkalo), olu ye :\n"
+msgstr "Bagan balo fɛrɛ minnu beye @item.text kama tileman waati la (ka ta zanwuyekalo fo zuwɛnkalo), olu ye :\n"
 "- ***Baganmarayɔrɔ gansan :*** @item.text   bɛ balo sigida baganmarayɔrɔw la tileman kɔnɔ ;\n"
 "- ***Farangali gansan :*** baganmarayɔrɔ gansan tile fɛ + shɔ kala/bin jalen kilo 1 + ɲɔ kala kilo 3 su fɛ tileman waati bɛɛ kɔnɔ ;\n"
 "- ***Farangali ɲɛnaman :*** baganmarayɔrɔ gansan tile fɛ tileman waati bɛɛ la + farangali nɔgɔman sufɛ (ka ta zanwiyekalo fo marisikalo) ani turuto kilo 1 + shɔ kala/bin jalen kilo 2 + ɲɔ kala kilo 5 (ka ta awirilikalo fo zuwɛnkalo)"
