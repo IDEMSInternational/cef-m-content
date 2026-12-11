@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-11 11:02\n"
+"PO-Revision-Date: 2026-12-11 12:28\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -4145,7 +4145,7 @@ msgstr "Aw bɛ se ka t’a fɛ ni bolodacogo sɛbɛn tɔw ye:\n"
 #. type=global
 msgctxt "global"
 msgid "L'année de la date doit être supérieure ou égale à 2023 !"
-msgstr ""
+msgstr "San samiɲɛ sugandi len ka kɛ2023 walima ka yɛlɛ!"
 
 #. type=global
 msgctxt "global"
@@ -4155,7 +4155,7 @@ msgstr "SAN SAMIƝƐ"
 #. type=global
 msgctxt "global"
 msgid "Choisissez l'année de la campagne"
-msgstr ""
+msgstr "San samiɲɛ sugandi:"
 
 #. type=global
 msgctxt "global"
@@ -4949,7 +4949,7 @@ msgstr "Kala sɔrɔ hakɛ (siri)"
 #. type=global
 msgctxt "global"
 msgid "4. AUTRE COÛT A LA RECOLTE"
-msgstr ""
+msgstr "MUSAKA WƐRƐ KƆƆRIBƆ NI ƝƆTIGƐ WATI"
 
 #. type=global
 msgctxt "global"
@@ -4970,12 +4970,12 @@ msgstr "Nin bɛ ciw ni kɛfenw minnu ma don sɛbɛn kɔnɔ danni wati la"
 #. type=global
 msgctxt "global"
 msgid "Indiquez s'il y a d'autre(s) coût(s) au post semis non renseignés"
-msgstr ""
+msgstr "A jiran ni musaka wɛrɛw beyi danni kɔfɛ minnu ma ta jate fɛ"
 
 #. type=global
 msgctxt "global"
 msgid "*La réponse est obligatoire !*"
-msgstr ""
+msgstr "*Jabi wajibiyalen do !*"
 
 #. type=global
 msgctxt "global"
@@ -5021,7 +5021,7 @@ msgstr ""
 #. type=global
 msgctxt "global"
 msgid "Merci pour votre collaboration !"
-msgstr ""
+msgstr "I ni ce i ni cɛsiri"
 
 #. type=global
 msgctxt "global"
@@ -5031,7 +5031,7 @@ msgstr ""
 #. type=global
 msgctxt "global"
 msgid "Total Investi (Récolte)"
-msgstr ""
+msgstr "Musaka mumɛ(kɔɔribɔ ni ɲɔtigɛ)"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -5107,7 +5107,7 @@ msgstr "Kamera jɔ kunafoni sɛbɛ ka"
 #. type=global
 msgctxt "global"
 msgid "Scanner un code"
-msgstr ""
+msgstr "Cikɛda nimɔrɔ lajɛ ni kamera ye."
 
 #. type=global
 msgctxt "global"
@@ -5459,7 +5459,7 @@ msgstr "Bolodali sɛbɛnfura wɛrɛ minnu bɛ nin sɛbɛnfura in dafa ye:\n"
 #. type=template
 msgctxt "template"
 msgid "Mettez une valeur positive."
-msgstr ""
+msgstr "Kata fu (0) ka yɛlɛ"
 
 #. type=template
 #. The following strings should not be translated: 
