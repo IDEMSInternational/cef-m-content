@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-10 13:57\n"
+"PO-Revision-Date: 2026-12-11 11:02\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -190,7 +190,7 @@ msgstr "nɔgɔdinge wali kala nɔgɔ"
 #. type=data_list
 msgctxt "data_list"
 msgid "Autre (à préciser)"
-msgstr "dɔwɛrɛ"
+msgstr "Dɔwɛrɛ (a sɛbɛn)"
 
 #. type=data_list
 msgctxt "data_list"
@@ -535,7 +535,7 @@ msgstr "Kɔlɔsili te yi"
 #. type=data_list
 msgctxt "data_list"
 msgid "Autres (à préciser) :"
-msgstr "Sɛnefen wɛrɛ:"
+msgstr "Dɔwɛrɛ (a sɛbɛn)"
 
 #. type=data_list
 msgctxt "data_list"
@@ -756,7 +756,7 @@ msgstr "bɔrɛ @local.besoin_cereale_exploitation ɲɛbila balo kama."
 #. The string @local.besoin_cereale_exploitation should not be translated.
 msgctxt "global"
 msgid "Les @local.besoin_cereale_exploitation sacs de céréales couvrent géneralement les besoins alimentaire (prevus ou non).\""
-msgstr "Bakuruba la, bɔrɛ @local.besoin_cereale_exploitation} in bɛ se ka cikɛda balo ɲɛbilalen ni ɲɛbila bali bɛɛ bɔ"
+msgstr "Bakuruba la, bɔrɛ @local.besoin_cereale_exploitation in bɛ se ka cikɛda balo bɛɛ bɔ (ɲɛbilalen ni ɲɛbila bali)"
 
 #. type=global
 msgctxt "global"
@@ -2465,7 +2465,7 @@ msgstr "**Sɛnɛfen sɛnɛtaw :**"
 #. type=global
 msgctxt "global"
 msgid "Fin"
-msgstr "LABAN"
+msgstr "Laban"
 
 #. type=global
 msgctxt "global"
@@ -2978,14 +2978,14 @@ msgid "Les différents régimes alimentaires pour le (s) @item.text en saison s�
 "- ***La stabulation:*** le(s) @item.text est/sont maintenu(s) et nourri(s) sur place avec 1 kg de fânes/foins + 1kg de son de céréales + 2 kg paille de céréale."
 msgstr "#Bagan balo fɛrɛ minnu beye @item.text kama tileman waati la (ka ta zanwuyekalo fo zuwɛnkalo), olu ye :#\n"
 "- ***Baganmarayɔrɔ gansan :*** @item.text bɛ balo baganmarayɔrɔw dɔrɔn la tileman kɔnɔ ;\n"
-"- ***To yɔrɔ kelen balo :*** @item.text bɛ siri yɔrɔ kelen ka balo ni shɔ kala/bin jalen kilo 1 ye + ɲɔ bu kilo 1 + ɲɔ kala 2"
+"- ***To yɔrɔ kelen balo :*** @item.text bɛ siri yɔrɔ kelen ka balo ni shɔ kala/bin jalen kilo 1 ye + ɲɔ bu kilo 1 + ɲɔ kala 2."
 
 #. type=global
 #. The string @item.text should not be translated.
 msgctxt "global"
 msgid "Les différents régimes alimentaires pour le (s) @item.text en trois (3) mois durant saison sèche-chaude (janvier-juin) sont :\n"
 "- ***La stabulation:*** 4 kg des feuilles d’arbres (=1,5 kgMS de fanes) + 0,5 kg de son de céréales (ou de tourteau de coton)."
-msgstr "#Bagan balo fɛrɛ minnu beye @item.text kama tileman waati kalo saba kɔnɔ (ka ta zanwuyekalo fo zuwɛnkalo), olu ye :#\n"
+msgstr "#Bagan balo fɛrɛ minnu beye @item.text kama tileman waati kalo saba(3) kɔnɔ (ka ta zanwuyekalo fo zuwɛnkalo), olu ye :#\n"
 "- ***To yɔrɔ kelen balo :*** Jiribuluw kilo 4 (= shɔ kala jalen kilo 1,5) + ɲɔ bu kilo 0,5 (walima turuto)."
 
 #. type=global
@@ -2998,7 +2998,7 @@ msgid "Les différents régimes alimentaires pour le (s) @item.text en saison s�
 "- ***Le pâturage libre:*** le (s) @item.text s'alimentent exclusivement à partir des pâturages naturels des parcours pastoraux du terroir;\n"
 "- ***La complémentation simple:***  le pâturage libre dans la journée + 0,5 kg de fanes + 0,5 kg de son de céréales (ou de tourteau de coton) chaque nuit durant toute la saison sèche-chaude; \n"
 "- ***La stabulation:*** le (s) @item.text est/sont maintenu(s) et nourri (s) sur place avec 4 kg des feuilles d’arbres (1,5 kgMS de fanes) + 0,5 kg de son de céréales (de tourteau de coton) durant toute la saison sèche-chaude."
-msgstr "#Bagan balo fɛrɛ minnu beye @item.text kama tileman waati la (ka ta zanwuyekalo fo zuwɛnkalo), olu ye :#\n"
+msgstr "#Bagan balo fɛrɛ minnu beye @item.text kama tileman waati la (ka ta zanwuyekalo fo zuwɛnkalo), olu ye :\n"
 "- ***Baganmarayɔrɔ gansan :*** @item.text bɛ balo baganmarayɔrɔw dɔrɔn la tileman kɔnɔ ;\n"
 "- ***Farangali gansan :*** baganmarayɔrɔ gansan tile fɛ + shɔ kala/bin jalen kilo 0,5 +  ɲɔ bu kilo 0,5 su fɛ tileman waati bɛɛ kɔnɔ ;\n"
 "- ***To yɔrɔ kelen balo :*** @item.text bɛ to yɔrɔ kelen ka balo ni jiribulu kilo 4 ye (shɔ kala jalen kilo 1,5) +  ɲɔ bu kilo 0,5 (walima turuto) tileman kɔnɔ."
