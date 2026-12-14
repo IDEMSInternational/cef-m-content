@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-11 12:28\n"
+"PO-Revision-Date: 2026-12-14 11:16\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -4279,7 +4279,7 @@ msgstr "@fields.cult_princip dan don kɛnɛ N⁰@fields.num_parcelle kɔnɔ di"
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
 msgid "@fields.cult_princip : quantité de semence (kg) dans la parcelle N⁰@fields.num_parcelle"
-msgstr ""
+msgstr "@fields.cult_princip : danni si hakɛ (kilo) kɛnɛ N⁰@fields.num_parcelle kɔnɔ sɛbɛn"
 
 #. type=global
 #. The string N⁰@fields.num_parcelle should not be translated.
@@ -4312,7 +4312,7 @@ msgstr "Sɛnɛfen fila fo cama kɛnɛ kelen kɔnɔ"
 #.      @fields.nom_champ
 msgctxt "global"
 msgid "Association de cultures dans la parcelle N⁰@fields.num_parcelle de @fields.nom_champ"
-msgstr ""
+msgstr "sɛnɛfɛn jɛli kɛnɛ  N⁰@fields.num_parcelle la @fields.nom_champ kono"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -4320,7 +4320,7 @@ msgstr ""
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
 msgid "Sélectionnez les cultures associées à @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
-msgstr ""
+msgstr " @fields.cult_princip jɛlen do sɛnɛ fen wɛrɛw minnu fɛ kɛnɛ N⁰@fields.num_parcelle kan ta"
 
 #. type=global
 #. The string N⁰@fields.num_parcelle should not be translated.
@@ -4332,7 +4332,7 @@ msgstr "Nɔgɔfin hakɛ (wotoro) kɛnɛ N⁰@fields.num_parcelle  kɔnɔ"
 #. The string N⁰@fields.num_parcelle should not be translated.
 msgctxt "global"
 msgid "Sélectionnez le type de fumure organique appliqué à la parcelle N⁰@fields.num_parcelle"
-msgstr ""
+msgstr "Nɔgɔfin suguya donnenw kɛnɛ N⁰@fields.num_parcelle ta"
 
 #. type=global
 msgctxt "global"
@@ -5026,7 +5026,7 @@ msgstr "I ni ce i ni cɛsiri"
 #. type=global
 msgctxt "global"
 msgid "Vous pouvez consulter vos données sur"
-msgstr ""
+msgstr "Aw bɛ se k’aw ka kunnafoniw lajɛ kan"
 
 #. type=global
 msgctxt "global"
