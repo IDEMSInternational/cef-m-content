@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-14 11:16\n"
+"PO-Revision-Date: 2026-12-14 12:15\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -1506,7 +1506,7 @@ msgstr "Turuto ni bu hakɛ mumɛ (bɔrɛ)"
 #. type=global
 msgctxt "global"
 msgid "Veuillez sélectionner une année!"
-msgstr ""
+msgstr " San sugandi!"
 
 #. type=global
 msgctxt "global"
@@ -1610,43 +1610,43 @@ msgstr "**Foro Kɛnɛ tigɛlen sugandi**"
 #. The string @local.selected_numero_parcelle should not be translated.
 msgctxt "global"
 msgid "Parcelle N @local.selected_numero_parcelle"
-msgstr ""
+msgstr "Kɛnɛ N @local.selected_numero_parcelle"
 
 #. type=global
 #. The string **@item.fertilite** should not be translated.
 msgctxt "global"
 msgid "Fertilite du sol: **@item.fertilite**"
-msgstr ""
+msgstr "dugu kolo fanga: **@item.fertilite**"
 
 #. type=global
 #. The string **@item.nombre_arbre** should not be translated.
 msgctxt "global"
 msgid "Nombre d'arbres: **@item.nombre_arbre**"
-msgstr ""
+msgstr "Jiri sun hakɛ: **@item.nombre_arbre**"
 
 #. type=global
 #. The string **@item.superficie_measuree** should not be translated.
 msgctxt "global"
 msgid "Superficie: **@item.superficie_measuree**"
-msgstr ""
+msgstr "Kɛnɛ hakɛ : **@item.superficie_measuree**"
 
 #. type=global
 #. The string **@item.crop_id** should not be translated.
 msgctxt "global"
 msgid "Culture primaire: **@item.crop_id**"
-msgstr ""
+msgstr "Sɛnɛfɛn jɔnjɔn:  **@item.crop_id**"
 
 #. type=global
 #. The string **@item.nom_variete_culture** should not be translated.
 msgctxt "global"
 msgid "Nom de la varieté: **@item.nom_variete_culture**"
-msgstr ""
+msgstr " Si tɔgɔ: **@item.nom_variete_culture**"
 
 #. type=global
 #. The string **@item.type_variete_culture** should not be translated.
 msgctxt "global"
 msgid "Type de la varieté: **@item.type_variete_culture**"
-msgstr ""
+msgstr "Si suguya : **@item.type_variete_culture**"
 
 #. type=global
 msgctxt "global"
