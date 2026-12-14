@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-14 12:15\n"
+"PO-Revision-Date: 2026-12-14 13:16\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -1116,7 +1116,7 @@ msgstr "4.MUSAKA WƐRƐE DANNI KOFƐ"
 #. type=global
 msgctxt "global"
 msgid "Ecrivez le nom(s) d'autre(s) coût(s)"
-msgstr ""
+msgstr "Musaka wɛrɛw in tɔgɔ sɛbɛn"
 
 #. type=global
 msgctxt "global"
@@ -1126,17 +1126,17 @@ msgstr "I ka kɔlɔsili di cogoya ta"
 #. type=global
 msgctxt "global"
 msgid "VOTRE AVIS SUR LE FORMULAIRE"
-msgstr ""
+msgstr "AW KA HAKILINATA SƐBƐNFURA KAN"
 
 #. type=global
 msgctxt "global"
 msgid "Partagez vos suggestions ou difficultés rencontrées."
-msgstr ""
+msgstr "Aw ye aw ka hakilinaw walima aw la gɛlɛya fɔ."
 
 #. type=global
 msgctxt "global"
 msgid "Merci pour votre rigueur ! L'étape suivante sera le formulaire de RÉCOLTE."
-msgstr ""
+msgstr "Aw ni ce aw ka timinandiya la! O kɔfɛ, o bɛna kɛ KƆƆRIBƆ NI ƝƆTIGƐ sɛbɛn ye."
 
 #. type=global
 msgctxt "global"
@@ -1233,7 +1233,7 @@ msgstr "*Jabi wajibiyalen do, hakɛ ma di!*"
 #. type=global
 msgctxt "global"
 msgid "La valeur doit être supérieure à 0. Si erreur, retournez décocher la culture."
-msgstr ""
+msgstr "Djabi ka kan ka tɛmɛ 0 kan.Ni fili dɔ kɛra, aw bɛ sɛnɛfɛn sugandi len bɔ."
 
 #. type=global
 msgctxt "global"
@@ -1278,12 +1278,12 @@ msgstr "*Fu (0) sɛbɛ ni burɛmunɔgɔ ma do*"
 #. type=global
 msgctxt "global"
 msgid "Coût bloqué à 0 car aucun PNT/PNG apporté"
-msgstr ""
+msgstr "Musaka ye fu 0 ye, burɛmunɔgɔ ma do"
 
 #. type=global
 msgctxt "global"
 msgid "Coût bloqué à 0 car aucun labour par prestation"
-msgstr ""
+msgstr "Musaka yeh fu 0 yeh ,Laburu sara sɔngɔ teyi"
 
 #. type=global
 msgctxt "global"
@@ -1408,7 +1408,7 @@ msgstr "MUSAKA WƐRƐE DANNI WATI"
 #. type=global
 msgctxt "global"
 msgid "Indiquez s'il y a d'autre(s) coût(s) non renseigné(s)"
-msgstr ""
+msgstr "A jira ni musaka wɛrɛw bɛ yen minnu ma fɔ."
 
 #. type=global
 msgctxt "global"
@@ -3571,7 +3571,7 @@ msgstr "Gatigi si san bɛ ben kulu min kɔnɔ taa"
 #. type=global
 msgctxt "global"
 msgid "Ecrivez le nom et prénom du chef des travaux champêtres"
-msgstr ""
+msgstr "Baara ɲɛmɔgɔ tɔgɔ n’a jamu sɛbɛn"
 
 #. type=global
 msgctxt "global"
@@ -4980,7 +4980,7 @@ msgstr "*Jabi wajibiyalen do !*"
 #. type=global
 msgctxt "global"
 msgid "S'il y a plusieurs éléments, donnez le coût agrégé de l'ensemble"
-msgstr ""
+msgstr "Nin fen minnu musaka ma ta ka cian, uw hakɛw dalajɛlen ka di"
 
 #. type=global
 msgctxt "global"
@@ -5011,12 +5011,12 @@ msgstr "Sɛnɛfɛnw sɛbɛnnenw"
 #. type=global
 msgctxt "global"
 msgid "Votre avis nous intéresse"
-msgstr ""
+msgstr "Aw ka hakilinata jate len do"
 
 #. type=global
 msgctxt "global"
 msgid "Le formulaire était-il facile à utiliser ? Enregistrez votre avis :"
-msgstr ""
+msgstr "Yala baara kɛli tun ka nɔgɔ o sɛbɛnfura kan wa? Aw ka hakilinaw di:"
 
 #. type=global
 msgctxt "global"
