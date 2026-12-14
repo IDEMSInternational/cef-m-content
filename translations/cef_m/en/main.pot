@@ -99,7 +99,7 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Améliorée (OPV)"
+msgid "Semence certifiée"
 msgstr ""
 
 #. type=data_list
@@ -1118,17 +1118,7 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "VOTRE AVIS SUR LE FORMULAIRE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
 msgid "Partagez vos suggestions ou difficultés rencontrées."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Merci pour votre rigueur ! L'étape suivante sera le formulaire de RÉCOLTE."
 msgstr ""
 
 #. type=global
@@ -4537,11 +4527,6 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Sélectionner un niveau en dessous !"
-msgstr ""
-
-#. type=global
-msgctxt "global"
 msgid "La différence entre la superficie donnée et la superficie mésurée (ha) est :"
 msgstr ""
 
@@ -4915,11 +4900,6 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "4. AUTRE COÛT A LA RECOLTE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
 msgid "Nom(s) d'autre(s) coût(s)"
 msgstr ""
 
@@ -4973,31 +4953,6 @@ msgstr ""
 #. type=global
 msgctxt "global"
 msgid "Cultures enregistrées"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Votre avis nous intéresse"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Le formulaire était-il facile à utiliser ? Enregistrez votre avis :"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Merci pour votre collaboration !"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Vous pouvez consulter vos données sur"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Total Investi (Récolte)"
 msgstr ""
 
 #. type=global
@@ -5435,12 +5390,6 @@ msgstr ""
 #.      @local.v_tot_cult
 msgctxt "template"
 msgid "@global.tot_inv : @local.v_tot_cult Dram"
-msgstr ""
-
-#. type=template
-#. The string @local.v_tot_fcfa should not be translated.
-msgctxt "template"
-msgid "≈  @local.v_tot_fcfa FCFA"
 msgstr ""
 
 #. type=template
