@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-14 14:18\n"
+"PO-Revision-Date: 2026-12-14 16:22\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -109,7 +109,7 @@ msgstr "Ladala si kɔrɔlen"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Améliorée (OPV)"
+msgid "Semence certifiée"
 msgstr ""
 
 #. type=data_list
@@ -1125,18 +1125,8 @@ msgstr "I ka kɔlɔsili di cogoya ta"
 
 #. type=global
 msgctxt "global"
-msgid "VOTRE AVIS SUR LE FORMULAIRE"
-msgstr "AW KA HAKILINATA SƐBƐNFURA KAN"
-
-#. type=global
-msgctxt "global"
 msgid "Partagez vos suggestions ou difficultés rencontrées."
 msgstr "Aw ye aw ka hakilinaw walima aw la gɛlɛya fɔ."
-
-#. type=global
-msgctxt "global"
-msgid "Merci pour votre rigueur ! L'étape suivante sera le formulaire de RÉCOLTE."
-msgstr "Aw ni ce aw ka timinandiya la! O kɔfɛ, o bɛna kɛ KƆƆRIBƆ NI ƝƆTIGƐ sɛbɛn ye."
 
 #. type=global
 msgctxt "global"
@@ -4573,11 +4563,6 @@ msgstr "I NI CE"
 
 #. type=global
 msgctxt "global"
-msgid "Sélectionner un niveau en dessous !"
-msgstr "Hakɛ dɔ sugandi min bɛ duguma!"
-
-#. type=global
-msgctxt "global"
 msgid "La différence entre la superficie donnée et la superficie mésurée (ha) est :"
 msgstr "Danfara kɛnɛ kunfɛ jate ni kɛnɛ sumalen cɛ (taari) :"
 
@@ -4947,11 +4932,6 @@ msgstr "Kala sɔrɔ hakɛ (siri)"
 
 #. type=global
 msgctxt "global"
-msgid "4. AUTRE COÛT A LA RECOLTE"
-msgstr "MUSAKA WƐRƐ KƆƆRIBƆ NI ƝƆTIGƐ WATI"
-
-#. type=global
-msgctxt "global"
 msgid "Nom(s) d'autre(s) coût(s)"
 msgstr "Musaka wɛrɛw tɔgɔ sɛbɛn"
 
@@ -5006,31 +4986,6 @@ msgstr "I ka kɔlɔsili, @field.active_culture_name kan, di cogoya ta: "
 msgctxt "global"
 msgid "Cultures enregistrées"
 msgstr "Sɛnɛfɛnw sɛbɛnnenw"
-
-#. type=global
-msgctxt "global"
-msgid "Votre avis nous intéresse"
-msgstr "Aw ka hakilinata jate len do"
-
-#. type=global
-msgctxt "global"
-msgid "Le formulaire était-il facile à utiliser ? Enregistrez votre avis :"
-msgstr "Yala baara kɛli tun ka nɔgɔ o sɛbɛnfura kan wa? Aw ka hakilinaw di:"
-
-#. type=global
-msgctxt "global"
-msgid "Merci pour votre collaboration !"
-msgstr "I ni ce i ni cɛsiri !"
-
-#. type=global
-msgctxt "global"
-msgid "Vous pouvez consulter vos données sur"
-msgstr "Aw bɛ se k’aw ka kunnafoniw lajɛ kan"
-
-#. type=global
-msgctxt "global"
-msgid "Total Investi (Récolte)"
-msgstr "Musaka mumɛ(kɔɔribɔ ni ɲɔtigɛ)"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -5466,12 +5421,6 @@ msgstr "Kata fu (0) ka yɛlɛ."
 #.      @local.v_tot_cult
 msgctxt "template"
 msgid "@global.tot_inv : @local.v_tot_cult Dram"
-msgstr ""
-
-#. type=template
-#. The string @local.v_tot_fcfa should not be translated.
-msgctxt "template"
-msgid "≈  @local.v_tot_fcfa FCFA"
 msgstr ""
 
 #. type=template
