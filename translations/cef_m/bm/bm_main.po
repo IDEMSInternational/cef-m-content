@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-14 16:22\n"
+"PO-Revision-Date: 2026-12-15 09:47\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -350,7 +350,7 @@ msgstr "Dugu tɔgɔ"
 #. type=data_list
 msgctxt "data_list"
 msgid "Superficie cultivée"
-msgstr "Forokɛnɛ sɛnɛta hakɛ (taari)"
+msgstr "Forokɛnɛ sɛnɛta hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
@@ -702,7 +702,7 @@ msgstr "**BOLODALI**"
 msgctxt "global"
 msgid "\"Dans le contexte du sahel, où les populations rurales cultivent et consomment principales les céreales (mil, sorgho, maïs et riz). Il est important de connaitre le besoin annuel en denrées alimentaires de l'UPA avant la saison de production et d'allouer assez de superficies à la production des céréales. \n"
 "Ce formulaire a pour but d'aider votre UPA à connaitre ses besoins en céréales et d'allouer assez de superficie à la production de céréales au cours de la saison hivernale pour satisfaire les besoins.\""
-msgstr "Sahel kɔnɔ, togodalamɔgɔw bɛ ɲɔw sɛnɛ (i na fɔ kaba, saɲɔ, kɛniŋe ni malo) mɔgɔw balo kama. A nafa ka bon ka cikɛda ka san balo hakɛ dɔn ka'a ɲɛbila sanni samiɲɛ  ka daminɛ, ani ka kɛnɛ caman sɛnɛ suman ɲɔw la samiɲɛ kɔnɔ. \n"
+msgstr "Sahel kɔnɔ, togodalamɔgɔw bɛ ɲɔw sɛnɛ (i na fɔ kaba, saɲɔ, kɛniŋe ni malo) mɔgɔw balo kama. A nafa ka bon ka cikɛda ka san balo hakɛ dɔn ka'a ɲɛbila sanni samiɲɛ ka daminɛ, ani ka kɛnɛ caman sɛnɛ suman ɲɔw la samiɲɛ kɔnɔ. \n"
 "Nin sɛbɛn fura in kun ye ka cikɛda dɛmɛ ka san balo ɲɛbilata hakɛ dɔn ani ka kɛnɛ caman sɛnɛ suman ɲɔw la samiɲɛ daminɛ la walasa ka cikɛda ka balo ko nɔgɔya."
 
 #. type=global
@@ -713,7 +713,7 @@ msgstr "**KƆLƆSI ƝƐNABƆLI MAGO**"
 #. type=global
 msgctxt "global"
 msgid "Pour bien planifier les besoins alimentaires de l’UPA, on conseille de prévoir trois(3) sacs de céréales par personne pour une année."
-msgstr "Walasa ka balo ko ɲεsigi, a ka ɲi ka suman borɛ 3 ɲɛbila mɔgɔ kelen balo kama san kɔnɔ"
+msgstr "Walasa ka balo ko ɲεsigi, a ka ɲi ka suman borɛ saba (3) ɲɛbila mɔgɔ kelen balo kama san kɔnɔ."
 
 #. type=global
 msgctxt "global"
@@ -728,7 +728,7 @@ msgstr "**MƆGƆ  HAKƐ BALO TAW ƝƐBILA**"
 #. type=global
 msgctxt "global"
 msgid "Donnez le nombre de personnes à nourrir dans votre UPA à partir des récoltes de la saision hivernale prochaine:"
-msgstr "Mɔgɔ hakɛ minnu bɛ na balo cikɛda fɛ a ka samiɲɛ nata ɲɔw sɛnɛ sɔrɔ la di "
+msgstr "Mɔgɔ hakɛ minnu bɛ na balo cikɛda fɛ a ka samiɲɛ nata ɲɔw sɛnɛ sɔrɔ la di:"
 
 #. type=global
 msgctxt "global"
@@ -767,13 +767,13 @@ msgstr "ƝƆW HAKƐ ƝƐBILATA TILATILALI"
 #. The string (@fields.besoin_cereale_exploitation should not be translated.
 msgctxt "global"
 msgid "Répartition de la quantité totale de céréales nécéssaires (@fields.besoin_cereale_exploitation sacs) entre le maïs, mil, sorgho et riz en fonction de l'importance de chacune dans la consommation de votre UPA."
-msgstr " Ɲɔw hakɛ mumɛ (bɔrɛ @fields.besoin_cereale_exploitation) tilatilali kaba, saɲɔ, keniŋe ni malo cɛ ka kɛɲɛ ni u kelen-kelen jɔ yɔrɔ ye cikɛda mɔgɔ ka balo la."
+msgstr "Ɲɔw hakɛ mumɛ (bɔrɛ @fields.besoin_cereale_exploitation) tilatilali kaba, saɲɔ, keniŋe ni malo cɛ ka kɛɲɛ ni u kelen-kelen jɔ yɔrɔ ye cikɛda mɔgɔ ka balo la."
 
 #. type=global
 #. The string @fields.besoin_cereale_exploitation should not be translated.
 msgctxt "global"
 msgid "Attention: le cumul des sacs des quatre types de céréales doit être égal aux besoins de céréales de l'exploitation de @fields.besoin_cereale_exploitation sacs"
-msgstr "Janto : Nin ɲɔw sɛnɛfɛn ninnu saba bɔrɛ hakɛw dalajɛli ka kan ka bɛn bɔrɛ @fields.besoin_cereale_exploitation mago hakɛ ma."
+msgstr "Janto: Nin ɲɔw sɛnɛfɛn ninnu saba bɔrɛ hakɛw dalajɛli ka kan ka bɛn bɔrɛ @fields.besoin_cereale_exploitation mago hakɛ ma"
 
 #. type=global
 msgctxt "global"
@@ -799,7 +799,7 @@ msgstr "Malo bɔrɛ ɲɛbilata hakɛ di"
 #. The string **@local.sac_cereales should not be translated.
 msgctxt "global"
 msgid "Le cumul de la repartition des besoins entre les quatre céréales est: **@local.sac_cereales sacs**"
-msgstr "Nin dalajɛlen hakɛ ye sumanw ɲesigilen tilalen ye sɛnɛfɛn naani ni ɲɔgɔn cɛ : bɔrɛ @local.sac_cereales"
+msgstr "Nin dalajɛlen hakɛ ye sumanw ɲesigilen tilalen ye sɛnɛfɛn naani ni ɲɔgɔn cɛ: bɔrɛ @local.sac_cereales"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -807,7 +807,7 @@ msgstr "Nin dalajɛlen hakɛ ye sumanw ɲesigilen tilalen ye sɛnɛfɛn naani ni
 #.      (@fields.besoin_cereale_exploitation
 msgctxt "global"
 msgid "CORRECT:  le cumul (@local.sac_cereales sacs) est égale au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr "KAYI: dalajɛlen (bɔrɛ @local.sac_cereales ) bɛ bɛn cikɛda balo mago hakɛ ma (bɔrɛ @fields.besoin_cereale_exploitation)"
+msgstr "KAYI: dalajɛlen (bɔrɛ @local.sac_cereales) bɛ bɛn cikɛda balo mago hakɛ ma (bɔrɛ @fields.besoin_cereale_exploitation)"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -815,7 +815,7 @@ msgstr "KAYI: dalajɛlen (bɔrɛ @local.sac_cereales ) bɛ bɛn cikɛda balo mag
 #.      (@fields.besoin_cereale_exploitation
 msgctxt "global"
 msgid "SUPERIEUR: le cumul (@local.sac_cereales sacs)  est supérieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr "CAMAN : dalajɛlen (bɔrɛ @local.sac_cereales ) ka can ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
+msgstr "CAMAN : dalajɛlen (bɔrɛ @local.sac_cereales) ka can ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
 
 #. type=global
 #. The string @local.sac_cereales_diff should not be translated.
@@ -1161,8 +1161,8 @@ msgid "Il est très important pour l'UPA d'enregistrer et de sauvegarder des inf
 "Ainsi, il est important de renseigner correctement les quantités et les coûts pour obtenir et utiliser des informations justes dans la prise de décision.\n\n"
 "De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis.\n\n"
 "Ces informations seront accessibles à l'UPA pour faciliter la prise de décision dans le futur."
-msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ  sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
-"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen  k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
+msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
+"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
 
 #. type=global
 msgctxt "global"
