@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-15 09:47\n"
+"PO-Revision-Date: 2026-12-15 10:46\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -815,7 +815,7 @@ msgstr "KAYI: dalajɛlen (bɔrɛ @local.sac_cereales) bɛ bɛn cikɛda balo mago
 #.      (@fields.besoin_cereale_exploitation
 msgctxt "global"
 msgid "SUPERIEUR: le cumul (@local.sac_cereales sacs)  est supérieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr "CAMAN : dalajɛlen (bɔrɛ @local.sac_cereales) ka can ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
+msgstr "CAMAN: dalajɛlen (bɔrɛ @local.sac_cereales) ka can ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
 
 #. type=global
 #. The string @local.sac_cereales_diff should not be translated.
@@ -870,7 +870,7 @@ msgstr "ƝƆW SƐNƐTAW KƐNƐW"
 #. type=global
 msgctxt "global"
 msgid "Les supperficies prévisionnelles sont calculées en fonction du rendement moyen des céréales (maïs, mil, sorgho et riz) de votre UPA."
-msgstr "Kɛnɛ ɲɛbilata hakɛ jate bɛ minɛ ni ɲɔw (kaba, saɲɔ, keniŋe ani Malo) cikɛda ka sɔrɔ lakika bɛrɛ kɛɲɛlen ye"
+msgstr "Kɛnɛ ɲɛbilata hakɛ jate bɛ minɛ ni ɲɔw (kaba, saɲɔ, keniŋe ani Malo) cikɛda ka sɔrɔ lakika bɛrɛ kɛɲɛlen ye."
 
 #. type=global
 msgctxt "global"
@@ -904,7 +904,7 @@ msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_mil taari la"
 #. The string @fields.sac_mil should not be translated.
 msgctxt "global"
 msgid "La superficie pour @fields.sac_mil sacs de mil est:"
-msgstr "Saɲɔ bɔrɛ @fields.sac_mil bɛ se ka sɔrɔ kɛnɛ hakɛ :"
+msgstr "Saɲɔ bɔrɛ @fields.sac_mil bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
@@ -921,7 +921,7 @@ msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_sorgho taari
 #. The string @fields.sac_sorgho should not be translated.
 msgctxt "global"
 msgid "La superficie pour @fields.sac_sorgho sacs de sorgho est:"
-msgstr "Keniŋe bɔrɛ @fields.sac_sorgho bɛ se ka sɔrɔ kɛnɛ hakɛ :"
+msgstr "Keniŋe bɔrɛ @fields.sac_sorgho bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
@@ -938,7 +938,7 @@ msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_riz taari la"
 #. The string @fields.sac_riz should not be translated.
 msgctxt "global"
 msgid "La superficie pour @fields.sac_riz sacs de riz est:"
-msgstr "Malo bɔrɛ @fields.sac_riz bɛ se ka sɔrɔ kɛnɛ hakɛ :"
+msgstr "Malo bɔrɛ @fields.sac_riz bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
@@ -1106,12 +1106,12 @@ msgstr "Bagaji donnen hakɛ (bidɔnni)"
 #. type=global
 msgctxt "global"
 msgid "Coût total Insecticide (drm)"
-msgstr "Bagaji sɔngɔ (drm) ye:"
+msgstr "Bagaji sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "4. AUTRES COÛTS AU POST-SEMIS"
-msgstr "4.MUSAKA WƐRƐE DANNI KOFƐ"
+msgstr "4. MUSAKA WƐRƐ DANNI KOFƐ"
 
 #. type=global
 msgctxt "global"
@@ -1142,7 +1142,7 @@ msgstr "@field.nom_autre_cout_postsemis musaka hakɛ di"
 #. type=global
 msgctxt "global"
 msgid "OBSERVATIONS PERIODE DE POST-SEMIS"
-msgstr "KƆLƆSILIW DANNI KOFƐ:"
+msgstr "KƆLƆSILIW DANNI KOFƐ"
 
 #. type=global
 msgctxt "global"
@@ -1288,7 +1288,7 @@ msgstr "*Fu (0) sɛbɛ ni dannisi ma san"
 #. type=global
 msgctxt "global"
 msgid "La reponse doit être 0"
-msgstr "Jabi ka kan 0 ye."
+msgstr "Jabi ka kan kɛ 0 ye"
 
 #. type=global
 msgctxt "global"
@@ -1414,7 +1414,7 @@ msgstr "kɛfenw ni ciw musaka DANNI WATI"
 #. The string @field.active_culture_name should not be translated.
 msgctxt "global"
 msgid "Séléctionnez le canal à utiliser pour faire votre observation sur: @field.active_culture_name"
-msgstr "I ka kɔlɔsili, @field.active_culture_name kan, di cogoya ta: "
+msgstr "I ka kɔlɔsili, @field.active_culture_name kan, di cogoya ta"
 
 #. type=global
 msgctxt "global"
@@ -1699,7 +1699,7 @@ msgstr "FORO KƐNƐ ƝƐSIGILI"
 #. The string **@fields.culture_label**: should not be translated.
 msgctxt "global"
 msgid "**@fields.culture_label**: Superficie totale prévisonnelle (ha)"
-msgstr "@fields.culture_label : foro kɛnɛ sɛnɛta ɲɛsigilen hakɛ (taari)"
+msgstr "**@fields.culture_label**: foro kɛnɛ sɛnɛta ɲɛsigilen hakɛ (taari)"
 
 #. type=global
 #. The string @fields.culture_label* should not be translated.
@@ -1710,7 +1710,7 @@ msgstr "*@fields.culture_label kɛnɛ kɛnɛ sɛnɛta mumɛ*"
 #. type=global
 msgctxt "global"
 msgid "Mettez une valeure positive. Si vous avez séléctionné la culture par erreure, retournez sur la page d'accueil pour décocher votre séléction."
-msgstr "Hakɛ dita kan ka ka ciaya ni fu (0) ka yɛlɛ"
+msgstr "Hakɛ dita kan ka ka ciaya ni fu (0) ka yɛlɛ."
 
 #. type=global
 #. The string **@fields.culture_label**: should not be translated.
@@ -1731,7 +1731,7 @@ msgstr "NƆGƆFIN ƝƐSIGILI"
 #. type=global
 msgctxt "global"
 msgid "Coût total de la fumure organique (drm)"
-msgstr "Nɔgɔfin sɔngɔ mumε (drm) ye:"
+msgstr "Nɔgɔfin sɔngɔ mumε (drm)"
 
 #. type=global
 msgctxt "global"
@@ -1741,7 +1741,7 @@ msgstr "*Fu (0) sɛbɛ ni dannisi ma san*"
 #. type=global
 msgctxt "global"
 msgid "Coût total prestation de transport de la fumure (drm)"
-msgstr "Nɔgɔfin donni sara sɔngɔ mumε (drm) ye:"
+msgstr "Nɔgɔfin donni sara sɔngɔ mumε (drm)"
 
 #. type=global
 msgctxt "global"
@@ -1762,7 +1762,7 @@ msgstr "Si suguya wɛrɛ tɔgɔ sɛbɛ"
 #. type=global
 msgctxt "global"
 msgid "*Il s'agit d'une variété qui n'existe pas dans la liste des variétés ci-dessus*"
-msgstr "Nin ye si suguya wɛrɛ ye min tɛ si suguyaw sɛbɛlen la sanfɛ."
+msgstr "*Nin ye si suguya wɛrɛ ye min tɛ si suguyaw sɛbɛlen la sanfɛ*"
 
 #. type=global
 msgctxt "global"
@@ -1773,7 +1773,7 @@ msgstr "DANNI SI SUGUYA"
 #. The string @fields.variete_label should not be translated.
 msgctxt "global"
 msgid "Quantité de semence de la variété @fields.variete_label (kg)"
-msgstr "@fields.variete_label danni si hakɛ san len (kilo) ye:"
+msgstr "@fields.variete_label danni si hakɛ san len (kilo)"
 
 #. type=global
 #. The string @fields.variete_label should not be translated.
@@ -1784,7 +1784,7 @@ msgstr "@fields.variete_label danni si bɔyɔrɔ sugandi"
 #. type=global
 msgctxt "global"
 msgid "La superficie totale peut être cultivée avec une ou plusieurs variétés de semences"
-msgstr "Foro kɛnɛ bɛɛ bɛ se ka dan ni si suguya kelen walima si suguya caman ye."
+msgstr "Foro kɛnɛ bɛɛ bɛ se ka dan ni si suguya kelen walima si suguya caman ye"
 
 #. type=global
 #. The string @fields.variete_label should not be translated.
@@ -1812,7 +1812,7 @@ msgstr "*1 drm=5 FCFA. Fu (0) sɛbɛ ni dannisi ma san*"
 #. The string @fields.superficie_ha_prevue should not be translated.
 msgctxt "global"
 msgid "Selectionnez le(s) type(s) d'engrais mineraux à utiliser pour @fields.superficie_ha_prevue ha"
-msgstr "Sɛgɛniw sugugaw don taw foro kɛnɛ taari @fields.superficie_ha_prevue la sugandi:"
+msgstr "Sɛgɛniw sugugaw don taw foro kɛnɛ taari @fields.superficie_ha_prevue la sugandi"
 
 #. type=global
 msgctxt "global"
@@ -1822,7 +1822,7 @@ msgstr "Kelen walima ciama bε se ka ta"
 #. type=global
 msgctxt "global"
 msgid "*Aucun apport engrais* ne peut pas être sélectionné avec d’autres options d’engrais."
-msgstr "*Sɛgɛni tɛ kɛ la* tɛ se ka ta tɔw fɛ minnu a jira ko Sɛgɛni bɛ ka la"
+msgstr "*Sɛgɛni tɛ kɛ la* tɛ se ka ta tɔw fɛ minnu a jira ko Sɛgɛni bɛ ka la."
 
 #. type=global
 msgctxt "global"
@@ -1837,7 +1837,7 @@ msgstr "SƐGƐNI SUGUYAW ƝƐSIGILI"
 #. type=global
 msgctxt "global"
 msgid "Quantité de complexe coton 14-18-18 (sac 50 kg)"
-msgstr "Kɔɔri sɛgɛni sugubɛ-sugubɛ 14-18-18 hakɛ (bɔrɛ) ye:"
+msgstr "Kɔɔri sɛgɛni sugubɛ-sugubɛ 14-18-18 hakɛ (bɔrɛ)"
 
 #. type=global
 msgctxt "global"
@@ -1848,57 +1848,57 @@ msgstr "*Fu (0) sɛbɛ walima min ka bon ni fu ye*"
 #. The string @fields.quantite_prevue_npk_coton_14_18_18 should not be translated.
 msgctxt "global"
 msgid "Coût total de @fields.quantite_prevue_npk_coton_14_18_18 sacs de complexe coton 14-18-18 (drm)"
-msgstr "Kɔɔri sɛgɛni sugubɛ-sugubɛ 14-18-18 bɔrɛ @fields.quantite_prevue_npk_coton_14_18_18 sɔngɔ (drm) ye:"
+msgstr "Kɔɔri sɛgɛni sugubɛ-sugubɛ 14-18-18 bɔrɛ @fields.quantite_prevue_npk_coton_14_18_18 sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "Quantité de complexe céréales 15-15-15 (sac 50 kg)"
-msgstr "Suman sɛgɛni sugubɛ-sugubɛ 15-15-15 hakɛ (bɔrɛ) ye:"
+msgstr "Suman sɛgɛni sugubɛ-sugubɛ 15-15-15 hakɛ (bɔrɛ)"
 
 #. type=global
 #. The string @fields.quantite_prevue_npk_cereale_15_15_15 should not be translated.
 msgctxt "global"
 msgid "Coût total de @fields.quantite_prevue_npk_cereale_15_15_15 sac de complexe céréales 15-15-15 (drm)"
-msgstr "Suman sɛgɛni sugubɛ-sugubɛ 15-15-15 bɔrɛ @fields.quantite_prevue_npk_cereale_15_15_15 sɔngɔ (drm) ye:"
+msgstr "Suman sɛgɛni sugubɛ-sugubɛ 15-15-15 bɔrɛ @fields.quantite_prevue_npk_cereale_15_15_15 sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "Quantité de complexe céréales 17-17-17 (sac 50 kg)"
-msgstr "Suman sɛgɛni sugubɛ-sugubɛ 17-17-17 hakɛ (bɔrɛ) ye:"
+msgstr "Suman sɛgɛni sugubɛ-sugubɛ 17-17-17 hakɛ (bɔrɛ)"
 
 #. type=global
 #. The string @fields.quantite_prevue_npk_cereale_17_17_17 should not be translated.
 msgctxt "global"
 msgid "Coût total de @fields.quantite_prevue_npk_cereale_17_17_17 sac de complexe céréales 17-17-17 (drm)"
-msgstr "Suman sɛgɛni sugubɛ-sugubɛ 17-17-17 bɔrɛ @fields.quantite_prevue_npk_cereale_17_17_17 sɔngɔ (drm) ye:"
+msgstr "Suman sɛgɛni sugubɛ-sugubɛ 17-17-17 bɔrɛ @fields.quantite_prevue_npk_cereale_17_17_17 sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "Quantité de DAP (sac 50 kg)"
-msgstr "Sɛgɛni fima mɔninkuru hakɛ (bɔrɛ) ye:"
+msgstr "Sɛgɛni fima mɔninkuru hakɛ (bɔrɛ)"
 
 #. type=global
 #. The string @fields.quantite_prevue_dap should not be translated.
 msgctxt "global"
 msgid "Coût total de @fields.quantite_prevue_dap sac de DAP (drm)"
-msgstr "Sɛgɛni fima mɔninkuru bɔrɛ @fields.quantite_prevue_dap sɔngɔ (drm) ye:"
+msgstr "Sɛgɛni fima mɔninkuru bɔrɛ @fields.quantite_prevue_dap sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "Quantité de l'urée (sac 50kg)"
-msgstr "Sɛgɛni jɛma hakɛ (bɔrɛ) ye:"
+msgstr "Sɛgɛni jɛma hakɛ (bɔrɛ)"
 
 #. type=global
 #. The string @fields.quantite_prevue_uree should not be translated.
 msgctxt "global"
 msgid "Coût total de @fields.quantite_prevue_uree sac de l'urée (drm)"
-msgstr "Sɛgɛni jɛma bɔrɛ @fields.quantite_prevue_uree sɔngɔ (drm) ye:"
+msgstr "Sɛgɛni jɛma bɔrɛ @fields.quantite_prevue_uree sɔngɔ (drm)"
 
 #. type=global
 #. The string @fields.precision_autre_engrais should not be translated.
 msgctxt "global"
 msgid "Quantité autre engrais @fields.precision_autre_engrais (sac 50 kg)"
-msgstr "Sɛgɛni wɛrɛ @fields.precision_autre_engrais hakɛ (bɔrɛ) ye:"
+msgstr "Sɛgɛni wɛrɛ @fields.precision_autre_engrais hakɛ (bɔrɛ)"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -1906,7 +1906,7 @@ msgstr "Sɛgɛni wɛrɛ @fields.precision_autre_engrais hakɛ (bɔrɛ) ye:"
 #.      @fields.precision_autre_engrais
 msgctxt "global"
 msgid "Coût total de @fields.quantite_prevue_autre_engrais sac d'autre engrais @fields.precision_autre_engrais (drm)"
-msgstr "Sɛgɛni wɛrɛ @fields.precision_autre_engrais  bɔrɛ @fields.quantite_prevue_autre_engrais  sɔngɔ (drm) ye:"
+msgstr "Sɛgɛni wɛrɛ @fields.precision_autre_engrais  bɔrɛ @fields.quantite_prevue_autre_engrais  sɔngɔ (drm)"
 
 #. type=global
 #. The string @fields.cout_prevu_engrais should not be translated.
@@ -1930,7 +1930,7 @@ msgstr "**Ɲɛsigi taari @fields.superficie_ha_prevue kama @fields.culture_label
 #. type=global
 msgctxt "global"
 msgid "Coût total herbicide pré-levé (drm)"
-msgstr "Binnagasi kɔli sɔngɔ (drm) ye:"
+msgstr "Binnagasi kɔli sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
@@ -1955,17 +1955,17 @@ msgstr "Siɲɛli sarala sɔngɔ (drm)"
 #. type=global
 msgctxt "global"
 msgid "Coût total herbicide post-levée (drm)"
-msgstr "Binkɔrɔ fagalan sɔngɔ (drm) ye:"
+msgstr "Binkɔrɔ fagalan sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "Coût total de prestation de buttage (drm)"
-msgstr "Kɔrɔbarili sarala sɔngɔ (drm) ye:"
+msgstr "Kɔrɔbarili sarala sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "Coût total insecticide (drm)"
-msgstr "Bagaji sɔngɔ (drm) ye:"
+msgstr "Bagaji sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
@@ -1983,12 +1983,12 @@ msgstr "Ɲɛsigi taari @fields.superficie_ha_prevue kama @fields.culture_label l
 #. type=global
 msgctxt "global"
 msgid "Coût total de prestation de récolte (drm)"
-msgstr "Bɔli wali tigɛli sarala sɔngɔ (drm) ye:"
+msgstr "Bɔli wali tigɛli sarala sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
 msgid "Coût total de battage (drm)"
-msgstr "Ɲɔ gosi sarala sɔngɔ (drm) ye:"
+msgstr "Ɲɔ gosi sarala sɔngɔ (drm)"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -1996,7 +1996,7 @@ msgstr "Ɲɔ gosi sarala sɔngɔ (drm) ye:"
 #.      @fields.culture_label
 msgctxt "global"
 msgid "Production (kg) de @fields.superficie_ha_prevue ha de @fields.culture_label"
-msgstr "@fields.culture_label  taari @fields.superficie_ha_prevue  sɔrɔ kunba hakɛ (kilo) ye:"
+msgstr "@fields.culture_label  taari @fields.superficie_ha_prevue  sɔrɔ kunba hakɛ (kilo)"
 
 #. type=global
 msgctxt "global"
@@ -2017,7 +2017,7 @@ msgstr "Nin bɛ ciw ni kɛfenw minnu ma don sɛbɛn kɔnɔ"
 #. The string @fields.nom_autre_cout_prevu: should not be translated.
 msgctxt "global"
 msgid "Montant coût (s) autre (s) @fields.nom_autre_cout_prevu:"
-msgstr "@fields.nom_autre_cout_prevu  musaka hakɛ di"
+msgstr "@fields.nom_autre_cout_prevu  musaka hakɛ di:"
 
 #. type=global
 msgctxt "global"
@@ -2034,7 +2034,7 @@ msgstr "SƐNƐEFEN  MUSAKAW MUMƐ ƝƐSIGILENW"
 #. type=global
 msgctxt "global"
 msgid "**Coût total prévisionnel:**"
-msgstr "Musaka mumɛ ɲɛsigilen:"
+msgstr "**Musaka mumɛ ɲɛsigilen:**"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -2055,7 +2055,7 @@ msgstr "*1 drm=5 FCFA*"
 #.      **@fields.cout_total_fumure
 msgctxt "global"
 msgid "Coût total fumure organique pour @fields.superficie_ha_prevue ha: **@fields.cout_total_fumure drm**"
-msgstr "Taari @fields.superficie_ha_prevue  nɔgɔfin sɔngɔ : drm @fields.cout_total_fumure "
+msgstr "Taari @fields.superficie_ha_prevue  nɔgɔfin sɔngɔ: **drm @fields.cout_total_fumure**"
 
 #. type=global
 #. The following strings should not be translated: 
@@ -2063,7 +2063,7 @@ msgstr "Taari @fields.superficie_ha_prevue  nɔgɔfin sɔngɔ : drm @fields.cout
 #.      **@fields.cout_prevu_semence_achetee
 msgctxt "global"
 msgid "Achat de semences pour @fields.superficie_ha_prevue ha: **@fields.cout_prevu_semence_achetee drm**"
-msgstr "Taari @fields.superficie_ha_prevue  danni si santa sɔngɔ : drm @fields.cout_prevu_semence_achetee "
+msgstr "Taari @fields.superficie_ha_prevue  danni si santa sɔngɔ: **drm @fields.cout_prevu_semence_achetee**"
 
 #. type=global
 msgctxt "global"
@@ -2078,7 +2078,7 @@ msgstr "Musakaw ɲɛsigilen: danni si suguyaw bɛlajɛlen\n"
 #.      **@fields.cout_prevu_engrais
 msgctxt "global"
 msgid "Achat des engrais mineraux pour @fields.superficie_ha_prevue ha: **@fields.cout_prevu_engrais drm**"
-msgstr "Taari @fields.superficie_ha_prevue  sεgεniw sɔngɔ : drm @fields.cout_prevu_engrais "
+msgstr "Taari @fields.superficie_ha_prevue  sεgεniw sɔngɔ: **drm @fields.cout_prevu_engrais**"
 
 #. type=global
 #. The string @fields.culture_label should not be translated.
@@ -2094,7 +2094,7 @@ msgstr "Musakaw  dalajɛlen ɲɛsigilen @fields.culture_label  sɛgɛni suguyaw 
 #.      **@fields.couts_totaux_prevus_autres_intrants
 msgctxt "global"
 msgid "Achat autres intrants pour @fields.superficie_ha_prevue ha: **@fields.couts_totaux_prevus_autres_intrants drm**"
-msgstr "Taari @fields.superficie_ha_prevue  ciw ni kεfen wεrεw sɔngɔ : drm @fields.couts_totaux_prevus_autres_intrants "
+msgstr "Taari @fields.superficie_ha_prevue  ciw ni kεfen wεrεw sɔngɔ: **drm @fields.couts_totaux_prevus_autres_intrants**"
 
 #. type=global
 #. The string @fields.culture_label should not be translated.
@@ -2111,7 +2111,7 @@ msgstr "ciw ni kεfenw wεrεw musakaw dalajɛlen ɲɛsigilen @fields.culture_la
 #.      **@fields.autre_cout_prevu
 msgctxt "global"
 msgid "Autre(s) coût(s), @fields.nom_autre_cout_prevu, pour @fields.superficie_ha_prevue ha: **@fields.autre_cout_prevu drm**"
-msgstr "Taari @fields.superficie_ha_prevue  musaka wɛrɛw,@fields.nom_autre_cout_prevu : drm @fields.autre_cout_prevu "
+msgstr "Taari @fields.superficie_ha_prevue  musaka wɛrɛw,@fields.nom_autre_cout_prevu: **drm @fields.autre_cout_prevu**"
 
 #. type=global
 #. The following strings should not be translated: 
