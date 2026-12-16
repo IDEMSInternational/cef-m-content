@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-16 12:13\n"
+"PO-Revision-Date: 2026-12-16 13:10\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -250,17 +250,17 @@ msgstr "Misi tɔw hakɛ"
 #. type=data_list
 msgctxt "data_list"
 msgid "Nombre assins"
-msgstr "Faliw hakɛ: Nombre d’anes"
+msgstr "Faliw hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Nombre de moutons pour embouche"
-msgstr "Anbusi sakaw hakɛ: ovins pour embouche"
+msgstr "Anbusi sakaw hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
 msgid "Nombre du reste des moutons"
-msgstr "Saka tɔw hakɛ: nombre de moutons"
+msgstr "Saka tɔw hakɛ"
 
 #. type=data_list
 msgctxt "data_list"
@@ -1021,7 +1021,7 @@ msgstr "*Fu (0) sɛbɛ ni bin fagalan ma do*"
 #. type=global
 msgctxt "global"
 msgid "*Mettez 0 si aucun insecticide*"
-msgstr "*Fu (0) sɛbɛ ni  bagaji ma do*"
+msgstr "*Fu (0) sɛbɛ ni bagaji ma do*"
 
 #. type=global
 msgctxt "global"
@@ -2627,7 +2627,7 @@ msgstr "Denmisɛn kelen @fields.niveau_text  la ka san kalan kɛ minɛw musaka h
 #. type=global
 msgctxt "global"
 msgid "Il s'agit des frais de fournitures scolaires (sac, ardoise, crayon, bic, livres, la craie, etc.) d'un enfant"
-msgstr "Denmisɛn kelen ka kalan minɛw, i n’a fɔ: mbala, walaha, kreyon, biki, gafew, lakrɛ, ani fɛn wɛrɛw.\n"
+msgstr "Denmisɛn kelen ka kalan minɛw, i n’a fɔ: mbala, walaha, kreyon, biki, gafew, lakrɛ, ani fɛn wɛrɛw"
 
 #. type=global
 #. The string @fields.niveau_text should not be translated.
@@ -5133,9 +5133,9 @@ msgid "Selon les producteurs, il faut appliquer une quantité de fumure organiqu
 "**Ordures ménagères**: 100 charrettées/ha pour un sol sablonneux, limoneux ou gravillonnaire."
 msgstr "Senekɛlaw ka fɔ ko, i ka kan ka nɔgɔfin wotoro 80 ka se 100 ma don taari la sɛnɛli saba wati kɔnɔ (walima san saba la, sɛnɛ wati kelen ye san kelen kɔnɔ), ka ben ni nɔgɔfin walima dugukolo suguya ye.\n"
 "Nɔgɔfin suguyaw ye :\n"
-"***Nɔgɔdinŋɛ nɔgɔ***: wotoroɲɛ 80  taari kelen, cɛncɛn, bɔgɔ wali bɛlɛ dugukolo la ;\n"
-"***Misi bo wali sinzan nɔgɔ***: wotoroɲɛ 80  taari kelen, cɛncɛn, bɔgɔ wali bɛlɛ dugukolo la ;\n"
-"***Sunungun nɔgɔ***: wotoroɲɛ 100  taari kelen, cɛncɛn, bɔgɔ wali bɛlɛ dugukolo la.\n"
+"***Nɔgɔdinŋɛ nɔgɔ***: wotoroɲɛ 80 taari kelen, cɛncɛn, bɔgɔ wali bɛlɛ dugukolo la ;\n"
+"***Misi bo wali sinzan nɔgɔ***: wotoroɲɛ 80 taari kelen, cɛncɛn, bɔgɔ wali bɛlɛ dugukolo la ;\n"
+"***Sunungun nɔgɔ***: wotoroɲɛ 100 taari kelen, cɛncɛn, bɔgɔ wali bɛlɛ dugukolo la."
 
 #. type=global
 msgctxt "global"
