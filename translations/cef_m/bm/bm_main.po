@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-16 13:10\n"
+"PO-Revision-Date: 2026-12-17 11:03\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -110,7 +110,7 @@ msgstr "Ladala si kɔrɔlen"
 #. type=data_list
 msgctxt "data_list"
 msgid "Semence certifiée"
-msgstr ""
+msgstr "Si sɛgɛsɛgɛlen"
 
 #. type=data_list
 msgctxt "data_list"
@@ -887,7 +887,7 @@ msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_mais taari l
 #. The string @fields.sac_mais should not be translated.
 msgctxt "global"
 msgid "La superficie pour @fields.sac_mais sacs de maïs est:"
-msgstr "Kaba bɔrɛ @fields.sac_mais bɛ se ka sɔrɔ kɛnɛ hakɛ: "
+msgstr "Kaba bɔrɛ @fields.sac_mais bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
@@ -915,7 +915,7 @@ msgstr "Keniŋe sɛnɛta kɛnɛ hakɛ"
 #. The string @fields.rend_moyen_sorgho should not be translated.
 msgctxt "global"
 msgid "Rendement moyen: @fields.rend_moyen_sorgho sac de 100kg/ha"
-msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_sorgho taari la"
+msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_sorgho taari la"
 
 #. type=global
 #. The string @fields.sac_sorgho should not be translated.
@@ -1183,7 +1183,7 @@ msgstr "Sɛnɛ kanpaɲi san sugandi"
 #. type=global
 msgctxt "global"
 msgid "1. Sélectionnez vos culture(s) principales"
-msgstr "1. Cikɛda ka sɛnɛfen jɔnjɔn kɛlenw ta\n"
+msgstr "1. Cikɛda ka sɛnɛfen jɔnjɔn kɛlenw ta"
 
 #. type=global
 msgctxt "global"
@@ -1203,12 +1203,12 @@ msgstr "*Sɛnɛfɛn dafalanw ye sɛnɛfɛnw ye minnu foro kɛnɛ ka dɔgɔ ani u
 #. type=global
 msgctxt "global"
 msgid "Ecrivez le nom de l'autre culture primaire 1"
-msgstr "Sɛnɛfen wɛrɛ fɔlɔ tɔgɔ sɛbɛ"
+msgstr "Sɛnɛfen wɛrɛ fɔlɔ 1 tɔgɔ sɛbɛ"
 
 #. type=global
 msgctxt "global"
 msgid "Ecrivez le nom de l'autre culture primaire 2"
-msgstr "Sɛnɛfen wɛrɛ filana tɔgɔ sɛbɛ"
+msgstr "Sɛnɛfen wɛrɛ filana 2 tɔgɔ sɛbɛ"
 
 #. type=global
 msgctxt "global"
