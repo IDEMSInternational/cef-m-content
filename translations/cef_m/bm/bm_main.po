@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-16 13:10\n"
+"PO-Revision-Date: 2026-12-17 11:58\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -110,7 +110,7 @@ msgstr "Ladala si kɔrɔlen"
 #. type=data_list
 msgctxt "data_list"
 msgid "Semence certifiée"
-msgstr ""
+msgstr "Si sɛgɛsɛgɛlen"
 
 #. type=data_list
 msgctxt "data_list"
@@ -887,7 +887,7 @@ msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_mais taari l
 #. The string @fields.sac_mais should not be translated.
 msgctxt "global"
 msgid "La superficie pour @fields.sac_mais sacs de maïs est:"
-msgstr "Kaba bɔrɛ @fields.sac_mais bɛ se ka sɔrɔ kɛnɛ hakɛ: "
+msgstr "Kaba bɔrɛ @fields.sac_mais bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
@@ -915,7 +915,7 @@ msgstr "Keniŋe sɛnɛta kɛnɛ hakɛ"
 #. The string @fields.rend_moyen_sorgho should not be translated.
 msgctxt "global"
 msgid "Rendement moyen: @fields.rend_moyen_sorgho sac de 100kg/ha"
-msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_sorgho taari la"
+msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_sorgho taari la"
 
 #. type=global
 #. The string @fields.sac_sorgho should not be translated.
@@ -1183,7 +1183,7 @@ msgstr "Sɛnɛ kanpaɲi san sugandi"
 #. type=global
 msgctxt "global"
 msgid "1. Sélectionnez vos culture(s) principales"
-msgstr "1. Cikɛda ka sɛnɛfen jɔnjɔn kɛlenw ta\n"
+msgstr "1. Cikɛda ka sɛnɛfen jɔnjɔn kɛlenw ta"
 
 #. type=global
 msgctxt "global"
@@ -1203,12 +1203,12 @@ msgstr "*Sɛnɛfɛn dafalanw ye sɛnɛfɛnw ye minnu foro kɛnɛ ka dɔgɔ ani u
 #. type=global
 msgctxt "global"
 msgid "Ecrivez le nom de l'autre culture primaire 1"
-msgstr "Sɛnɛfen wɛrɛ fɔlɔ tɔgɔ sɛbɛ"
+msgstr "Sɛnɛfen wɛrɛ fɔlɔ 1 tɔgɔ sɛbɛ"
 
 #. type=global
 msgctxt "global"
 msgid "Ecrivez le nom de l'autre culture primaire 2"
-msgstr "Sɛnɛfen wɛrɛ filana tɔgɔ sɛbɛ"
+msgstr "Sɛnɛfen wɛrɛ filana 2 tɔgɔ sɛbɛ"
 
 #. type=global
 msgctxt "global"
@@ -1408,7 +1408,7 @@ msgstr "A jiran ni musaka wɛrɛw beyi danni wati minnu ma ta jate fɛ?"
 #. type=global
 msgctxt "global"
 msgid "Coûts des intrants & services SEMIS (drm)"
-msgstr "kɛfenw ni ciw musaka DANNI WATI"
+msgstr "kɛfenw ni ciw musaka DANNI WATI (darm)"
 
 #. type=global
 #. The string @field.active_culture_name should not be translated.
@@ -1561,7 +1561,7 @@ msgstr "Sɛgɛnin donnen sɔngɔ"
 #. type=global
 msgctxt "global"
 msgid "Suivant"
-msgstr "ɲɛfɛta"
+msgstr "ƝƐFƐTA"
 
 #. type=global
 msgctxt "global"
@@ -1646,14 +1646,14 @@ msgid "Ce formulaire aide l’UPA à planifier, en début de saison agricole, le
 "Ces informations aident l’UPA à mieux préparer la mobilisation des ressources financières et à prendre de meilleures décisions.\n\n"
 "Le formulaire permet aussi d’enregistrer des constats et observations utiles pour la planification future."
 msgstr "Nin sɛbɛnfura bɛ cikɛda dɛmɛ ka se ka sɛnɛfenw bolodali kɛ samiɲɛ daminɛ la, ka kɛfennw sarataw ni ci baaraw hakɛ ani u musakaw ɲɛbila.\n"
-"A bɛ cikɛda dɛmɛ ka musakaw mumɛ jateminɛ kɛfenw and ci baaraw, sɛnɛfen  sɛnɛta kelen-kelen kɛnɛ kun ka, ani sɛnɛfenw bɛɛ lajɛlen faralen ɲɔgon kan.\n"
+"A bɛ cikɛda dɛmɛ ka musakaw mumɛ jateminɛ kɛfenw and ci baaraw, sɛnɛfen sɛnɛta kelen-kelen kɛnɛ kun ka, ani sɛnɛfenw bɛɛ lajɛlen faralen ɲɔgon kan.\n"
 "A yɛrɛma, telefoni bɛ musakaw dalajɛ ani sɛnɛ tɔnɔ jate bɔ, kɛnɛ hakɛw, kɛfɛnw hakɛw, musakaw hakɛw, ani sɛnɛfenw sugufeere sɔngɔ bɛɛ dilen kɔfɛ. Nin kunafoniw bɛ cikɛda dɛmɛ a ka wari ko ɲɛbila labɛn la ka ɲɛ kɔsɛbɛ, ani ka se ka baarakɛw waleya cogo ɲumanw hakililaw ta.\n"
 "Nin sɛbɛnfura in bɛ a to fana ka se ka kolosiliw ani hakililaw ɲumanw ta ni kuw maara ka ɲɛ don nata bolodali kama."
 
 #. type=global
 msgctxt "global"
 msgid "Cela inclut les cultures primaires et les cultures secondaires"
-msgstr "* Sɛnɛfɛn jɔnjɔnw ni sɛnɛfɛn wɛrɛw ko do*"
+msgstr "Sɛnɛfɛn jɔnjɔnw ni sɛnɛfɛn wɛrɛw ko do"
 
 #. type=global
 msgctxt "global"
@@ -1668,7 +1668,7 @@ msgstr "Sɛnɛfen minnu bɛna sɛnɛ cikɛda fɛ, samiɲɛ nata kɔnɔ, ta"
 #. type=global
 msgctxt "global"
 msgid "Écrivez le nom de l'autre culture 1"
-msgstr "Sɛnɛfen wɛrɛ 1lɔ tɔgɔ sɛbɛ"
+msgstr "Sɛnɛfen wɛrɛ fɔlɔ tɔgɔ sɛbɛ"
 
 #. type=global
 msgctxt "global"
@@ -1678,7 +1678,7 @@ msgstr "Sɛnɛfen wɛrɛ min bɛna sɛnɛ ni a ja tɛ sɛbɛ kɔnɔ"
 #. type=global
 msgctxt "global"
 msgid "*Cette culture existe déjà dans la liste standard !*"
-msgstr "*Nin sɛnɛfɛn in bɛ standard list kɔnɔ kaban!*"
+msgstr "*Nin sɛnɛfɛn in ja bɛ sɛbɛ kɔnɔ kɔnɔ kaban!*"
 
 #. type=global
 msgctxt "global"
