@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-22 11:26\n"
+"PO-Revision-Date: 2026-12-22 12:27\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -1126,7 +1126,7 @@ msgstr "I ka kɔlɔsili di cogoya ta"
 #. type=global
 msgctxt "global"
 msgid "Partagez vos suggestions ou difficultés rencontrées."
-msgstr "Aw ye aw ka hakilinaw walima aw la gɛlɛya fɔ."
+msgstr "Aw ye aw ka hakilinaw walima aw ka gɛlɛyaw fɔ."
 
 #. type=global
 msgctxt "global"
@@ -1178,7 +1178,7 @@ msgstr "Nɔminɛli sɛbɛnfura wɛrɛ minnu bɛ nin dafa ye:\n"
 #. type=global
 msgctxt "global"
 msgid "Saisissez l'année de la campagne agricole"
-msgstr "Sɛnɛ kanpaɲi san sugandi"
+msgstr "San samiɲɛ Sɛbɛn"
 
 #. type=global
 msgctxt "global"
@@ -1223,7 +1223,7 @@ msgstr "*Jabi wajibiyalen do, hakɛ ma di!*"
 #. type=global
 msgctxt "global"
 msgid "La valeur doit être supérieure à 0. Si erreur, retournez décocher la culture."
-msgstr "Djabi ka kan ka tɛmɛ 0 kan.Ni fili dɔ kɛra, aw bɛ sɛnɛfɛn sugandi len. bɔ."
+msgstr "Djabi ka kan ka tɛmɛ 0 kan. Ni fili dɔ kɛra, aw bɛ sɛnɛfɛn sugandi len bɔ."
 
 #. type=global
 msgctxt "global"
