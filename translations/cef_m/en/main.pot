@@ -4,122 +4,22 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Supplémentation simple"
+msgid "Tas d'ordures"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Supplémentation améliorée"
+msgid "Fumier de parcs"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Stabulation"
+msgid "compost"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Pâturage libre"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Transhumance"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Mais"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Sesame"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Sô den kêta"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "complexe coton 14-18-18"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "complexe cereales 15-15-15"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "complexe cereales 17-17-17"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "DAP"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Urée"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Autre engrais"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Aucun apport d'engrais"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Pauvre"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Moyen"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Fertile"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Traditionnelle"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Semence certifiée"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Hybride"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Sablonneux"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Gravillonnaire"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Argileux"
+msgid "Autre (à préciser)"
 msgstr ""
 
 #. type=data_list
@@ -164,222 +64,62 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Tas d'ordures"
+msgid "Sablonneux"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Fumier de parcs"
+msgid "Gravillonnaire"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "compost"
+msgid "Argileux"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autre (à préciser)"
+msgid "0-15"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Agriculture"
+msgid "16-25"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Elevage"
+msgid "26-35"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Commerce"
+msgid "36-45"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Maraichage"
+msgid "46-55"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Semence achétée"
+msgid "56-60"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Semence autoproduite"
+msgid "60+"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autre source (à préciser)"
+msgid "maïs"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Nombre de bœufs labour"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de boeufs pour embouche"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de vaches laitières"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre des autres bovins"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre assins"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de moutons pour embouche"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre du reste des moutons"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de chèvres"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Autre"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Motorisé"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type A"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type B"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type C"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type D"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Caractéristiques de l'UPA"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Cartes des Champs"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Superficie des Cultures"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Besoins Planifiés"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Cout de Productions"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Production totales"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Rendement"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Observations"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nom et prénom du chef de l'UPA"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nom du Village"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Superficie cultivée"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Membres actifs de l'UPA"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombres de charrues"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de tracteurs"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type de l'UPA"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Activité primaire de l'UPA"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Ratio actifs-terre cultivée"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Ratio boeufs labour-terre cultivée"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Ratio membres-terre cultivée"
+msgid "patate douce"
 msgstr ""
 
 #. type=data_list
@@ -444,6 +184,71 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
+msgid "Supplémentation simple"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Supplémentation améliorée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Stabulation"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Pâturage libre"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Transhumance"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de bœufs labour"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de boeufs pour embouche"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de vaches laitières"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre des autres bovins"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre assins"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de moutons pour embouche"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre du reste des moutons"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de chèvres"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
 msgid "Masculin"
 msgstr ""
 
@@ -454,47 +259,32 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "0-15"
+msgid "Quantité de son (sacs)"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "16-25"
+msgid "Quantité de tourteau (sacs)"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "26-35"
+msgid "Quantité totale de residus (charretée)"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "36-45"
+msgid "Quantité totale de fane (sacs)"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "46-55"
+msgid "Montant total pour les besoins animaux (drm)"
 msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "56-60"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "60+"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Oui"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Non"
+msgid "Montant total pour les soins veterinaires (drm)"
 msgstr ""
 
 #. type=data_list
@@ -524,7 +314,377 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autres (à préciser) :"
+msgid "plat"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain plat"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "incliné"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain incliné"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "escarpé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain escarpé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe coton 14-18-18"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe cereales 15-15-15"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe cereales 17-17-17"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "DAP"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Urée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre engrais"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Aucun apport d'engrais"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence achétée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence autoproduite"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre source (à préciser)"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Agriculture"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Elevage"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Commerce"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Maraichage"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "traditionnelle"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Traditionnelle"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "amelioree"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence certifiée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "hybride"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Hybride"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Motorisé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type A"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type B"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type C"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type D"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nom et prénom du chef de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nom du Village"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Superficie cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Membres actifs de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombres de charrues"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de tracteurs"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Activité primaire de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio actifs-terre cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio boeufs labour-terre cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio membres-terre cultivée"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "pauvre"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Pauvre"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "moyen"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Moyen"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "fertile"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Fertile"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Caractéristiques de l'UPA"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Cartes des Champs"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Superficie des Cultures"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Besoins Planifiés"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Cout de Productions"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Production totales"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Rendement"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Observations"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Niébé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre culture 1"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre culture 2"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "coton"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "mais"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "mil"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "sorgho"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "arachide"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "fourrage"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "fonio"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "riz"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "sesame"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "wouandzon"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "bissap"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Mais"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Soja"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sesame"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sô den kêta"
 msgstr ""
 
 #. type=data_list
@@ -554,17 +714,17 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Niébé"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Soja"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
 msgid "Fourrage"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Oui"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Non"
 msgstr ""
 
 #. type=data_list
@@ -599,1038 +759,7 @@ msgstr ""
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autre culture 1"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Autre culture 2"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Terrain plat"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Terrain incliné"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Terrain escarpé"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité de son (sacs)"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité de tourteau (sacs)"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité totale de residus (charretée)"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité totale de fane (sacs)"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Montant total pour les besoins animaux (drm)"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Montant total pour les soins veterinaires (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Placez le code QR face à la caméra pour charger vos informations."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "ANNEE DE LA CAMPAGNE AGRICOLE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "La réponse doit être 2023 ou supérieur."
-msgstr ""
-
-#. type=global
-#. The string @fields.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Le nombre de sacs doit être inférieur ou égal à @fields.besoin_cereale_exploitation"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit du rendement sur les trois saisons passées"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Mettez une valeur supérieure à 0"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "**PLANIFICATION**"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"\"Dans le contexte du sahel, où les populations rurales cultivent et consomment principales les céreales (mil, sorgho, maïs et riz). Il est important de connaitre le besoin annuel en denrées alimentaires de l'UPA avant la saison de production et d'allouer assez de superficies à la production des céréales. \n"
-"Ce formulaire a pour but d'aider votre UPA à connaitre ses besoins en céréales et d'allouer assez de superficie à la production de céréales au cours de la saison hivernale pour satisfaire les besoins.\""
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "**NOTE APPROCHE BESOIN**"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Pour bien planifier les besoins alimentaires de l’UPA, on conseille de prévoir trois(3) sacs de céréales par personne pour une année."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Cette quantité peut couvrir l’alimentation d’une personne pendant les douze mois, avec une petite réserve en cas d’imprévu. Pour connaître le besoin total, on multiplie donc trois sacs par le nombre de personnes qui seront nourries avec les récoltes de la prochaine campagne agricole. Ensuite, cette quantité totale est partagée entre les quatre céréales selon les habitudes alimentaires de l’UPA. Enfin, on calcule la superficie à cultiver pour chaque céréale à partir du rendement moyen obtenu habituellement dans l’UPA."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "**PREVISIONS DES PERSONNES A NOURRIR**"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de personnes à nourrir dans votre UPA à partir des récoltes de la saision hivernale prochaine:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit du nombre de personnes (adultes et enfants) dont l'alimentation sera assurée sur 12 mois, à partir des récoltés en octobre de cette année."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "**PREVISIONS**"
-msgstr ""
-
-#. type=global
-#. The string @fields.personnes_nourrir should not be translated.
-msgctxt "global"
-msgid "Avec @fields.personnes_nourrir personnes à nourrir à partir des récoltes prochaines,l'UPA doit prévoire :"
-msgstr ""
-
-#. type=global
-#. The string @local.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "@local.besoin_cereale_exploitation sacs de céréales"
-msgstr ""
-
-#. type=global
-#. The string @local.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Les @local.besoin_cereale_exploitation sacs de céréales couvrent géneralement les besoins alimentaire (prevus ou non).\""
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "REPARTITION DES BESOINS EN CEREALES"
-msgstr ""
-
-#. type=global
-#. The string (@fields.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Répartition de la quantité totale de céréales nécéssaires (@fields.besoin_cereale_exploitation sacs) entre le maïs, mil, sorgho et riz en fonction de l'importance de chacune dans la consommation de votre UPA."
-msgstr ""
-
-#. type=global
-#. The string @fields.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Attention: le cumul des sacs des quatre types de céréales doit être égal aux besoins de céréales de l'exploitation de @fields.besoin_cereale_exploitation sacs"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de maïs à prévoir"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de mil à prévoir"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de sorgho à prévoir"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de riz à prévoir"
-msgstr ""
-
-#. type=global
-#. The string **@local.sac_cereales should not be translated.
-msgctxt "global"
-msgid "Le cumul de la repartition des besoins entre les quatre céréales est: **@local.sac_cereales sacs**"
-msgstr ""
-
-#. type=global
-#. The following strings should not be translated: 
-#.      (@local.sac_cereales
-#.      (@fields.besoin_cereale_exploitation
-msgctxt "global"
-msgid "CORRECT:  le cumul (@local.sac_cereales sacs) est égale au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr ""
-
-#. type=global
-#. The following strings should not be translated: 
-#.      (@local.sac_cereales
-#.      (@fields.besoin_cereale_exploitation
-msgctxt "global"
-msgid "SUPERIEUR: le cumul (@local.sac_cereales sacs)  est supérieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr ""
-
-#. type=global
-#. The string @local.sac_cereales_diff should not be translated.
-msgctxt "global"
-msgid "Diminuez le nombre de @local.sac_cereales_diff sac (s)"
-msgstr ""
-
-#. type=global
-#. The following strings should not be translated: 
-#.      @local.sac_cereales
-#.      (@fields.besoin_cereale_exploitation
-msgctxt "global"
-msgid "INFERIEUR: le cumul @local.sac_cereales sacs)  est inférieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr ""
-
-#. type=global
-#. The string @local.sac_cereales_diff should not be translated.
-msgctxt "global"
-msgid "Augmentez le nombre de @local.sac_cereales_diff sac (s)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "RENDEMENTS MOYENS DE VOTRE UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du maïs de votre exploitation (sac de 100 kg/ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du mil de votre exploitation (sac de 100 kg/ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du sorgho de votre exploitation (sac de 100kg/ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du riz de votre exploitation (sac de 100kg/ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "SUPERFICIES DES CEREALES A CULTIVIER"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Les supperficies prévisionnelles sont calculées en fonction du rendement moyen des céréales (maïs, mil, sorgho et riz) de votre UPA."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Maïs"
-msgstr ""
-
-#. type=global
-#. The string @fields.rend_moyen_mais should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_mais sac de 100kg/ha"
-msgstr ""
-
-#. type=global
-#. The string @fields.sac_mais should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_mais sacs de maïs est:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Mil"
-msgstr ""
-
-#. type=global
-#. The string @fields.rend_moyen_mil should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_mil sac de 100kg/ha"
-msgstr ""
-
-#. type=global
-#. The string @fields.sac_mil should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_mil sacs de mil est:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Sorgho"
-msgstr ""
-
-#. type=global
-#. The string @fields.rend_moyen_sorgho should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_sorgho sac de 100kg/ha"
-msgstr ""
-
-#. type=global
-#. The string @fields.sac_sorgho should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_sorgho sacs de sorgho est:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Riz"
-msgstr ""
-
-#. type=global
-#. The string @fields.rend_moyen_riz should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_riz sac de 100kg/ha"
-msgstr ""
-
-#. type=global
-#. The string @fields.sac_riz should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_riz sacs de riz est:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie totale de maïs, mil, sorgho et riz"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "La superficie cumulée de maïs, mil, sorgho et riz est:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS SUR LA PREVISION DE L'ALIMENTATION HUMAINE DE L'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Partagez vos appréciations, observations ou suggestions d'amélioration sur le formulaire par audio"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Les autres formulaires de planification qui complètent ce formulaire sont:\n"
-"-***Alimentation animale***;\n"
-"-***Depenses de l'UPA***;\n"
-"-***Fumure organique***.\n"
-"======= MERCI========"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Il est très important pour l’UPA d’enregistrer et de sauvegarder les informations relatives aux quantités et aux coûts des intrants et des services utilisés au cours de l’itinéraire technique des cultures, en utilisant un outil approprié tel que le téléphone.\n"
-"\n"
-"Ce formulaire permet de renseigner :\n"
-"- les quantités totales des intrants achetés ;\n"
-"- les coûts des intrants ;\n"
-"- les coûts des opérations et services payés ;\n"
-"\n"
-"pour la superficie totale allouée à une culture par l’UPA durant la période de post-semis.\n"
-"\n"
-"Après la saisie de toutes les informations pour l’ensemble des cultures, le montant total de l’investissement consenti durant la période de post-semis sera automatiquement généré par le téléphone, à partir des données collectées. Cela permettra d’aider à la prise de décision de l’UPA.\n"
-"\n"
-"Il est donc essentiel de renseigner correctement les quantités et les coûts afin d’obtenir des informations fiables pour une meilleure prise de décision.\n"
-"\n"
-"Ce formulaire permet également de renseigner les constats et observations sur une culture durant la période de post-semis.\n"
-"\n"
-"Ces informations seront enregistrées et accessibles ultérieurement afin de faciliter la prise de décision dans le futur."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "1. SARCLAGE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie sarclée par prestation (Ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 aucune prestation de sarclage*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 aucun apport de NPK*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun apport d'urée*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun herbicide*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun insecticide*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "2. DÉSHERBAGE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie désherbée par prestation (Ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "3. BUTTAGE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie buttée par prestation (Ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût total prestation de buttage (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "1. APPORT NPK"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité NPK (Sacs de 50kg)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût total NPK (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "2. APPORT URÉE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité Urée (Sacs de 50kg)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût total Urée (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "1. HERBICIDAGE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité Herbicide utilisée post-levé (flacon)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût herbicide post-levée (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "2. INSECTICIDAGE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité Insecticide (flacon)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût total Insecticide (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "4. AUTRES COÛTS AU POST-SEMIS"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom(s) d'autre(s) coût(s)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Partagez vos suggestions ou difficultés rencontrées."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "TOTAL INVESTI"
-msgstr ""
-
-#. type=global
-#. The string @field.nom_autre_cout_postsemis should not be translated.
-msgctxt "global"
-msgid "Donnnez le montant coût (s) autre (s) @field.nom_autre_cout_postsemis"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS PERIODE DE POST-SEMIS"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Les autres formulaires de suivi qui completent ce formulaire sont:\n"
-"-***récoltre***.\n"
-"======= MERCI========"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Il est très important pour l'UPA d'enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et services utilisés au cours de l'itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n"
-"\n"
-"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi des opérations et services payés pour la superficie totale allouée à une culture faite par l'UPA sur la période de semis.\n"
-"\n"
-"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l'investissement consenti durant la période de semis sera automatiquement généré par le téléphone à partir des informations collectées sur les coûts pour aider la prise de decision de l'UPA.\n"
-"\n"
-"Ainsi, il est important de renseigner correctement les quantités et les coûts pour obtenir et utiliser des informations justes dans la prise de décision.\n"
-"\n"
-"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis.\n"
-"\n"
-"Ces informations seront accessibles à l'UPA pour faciliter la prise de décision dans le futur."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Les autres formulaires de suivi qui completent ce formulaire sont:\n"
-"-*** post-semis***;\n"
-"-***récoltre***.\n"
-"======= MERCI========"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Saisissez l'année de la campagne agricole"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "1. Sélectionnez vos culture(s) principales"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Les cultures principales sont des cultures dominantes faites par l'UPA sur des grandes superficies avec plus d'investissement en main d'oeuvre et intrants*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "2. Sélectionnez les cultures secondaires"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Les cultures secondaires sont des cultures faites l'UPA de manière complementaire avec moins d'investissement en main d'oeuvre et intrants*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture primaire 1"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture primaire 2"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*La réponse est obligatoire, aucune valeur n'a été donnée!*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "La valeur doit être supérieure à 0. Si erreur, retournez décocher la culture."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Rappel : 1 drm = 5 FCFA*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures ci-dessus"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Cette culture existe déjà dans la liste standard ou est identique à la première !*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Culture déjà utilisée ou invalide !*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût bloqué à 0 car aucune fumure organique apportée"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune chaux*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun PNT*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût bloqué à 0 car aucun PNT/PNG apporté"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût bloqué à 0 car aucun labour par prestation"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*La quantité de semence achetée de l'ensemble des parcelles*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune semence achétée*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "La reponse doit être 0"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun herbicide pré-levé*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie totale (ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "APPORT FUMURE ORGANIQUE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité de fumure organique (charretée)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût transport de fumure organique (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "APPORT CHAUX AGRICOLE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité chaux (sac)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût chaux (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "APPORT PNT/PNG"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité PNT/PNG (sac)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût PNT/PNG (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "LABOUR PAR PRESTATION"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie labourée par prestation (ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût labour par prestation (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "SEMIS"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité de semence achetée (kg)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût semence (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "HERBICIDAGE PRE-LEVEE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité herbicide pré-levé (flacon)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût herbicide pré-levé (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "AUTRE COÛT AU SEMIS"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Indiquez s'il y a d'autre(s) coût(s) non renseigné(s)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Y a-t-il d'autres coûts liés aux semis ?"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coûts des intrants & services SEMIS (drm)"
-msgstr ""
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur: @field.active_culture_name"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Total Investi (Toutes Cultures)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Le coût total des opérations SEMIS des cultures"
-msgstr ""
-
-#. type=global
-#. The string @field.nom_autre_cout_semis should not be translated.
-msgctxt "global"
-msgid "Donnez le montant coût (s) autre (s) @field.nom_autre_cout_semis"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture secondaire 1"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture secondaire 2"
-msgstr ""
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Superficie cumulée de toutes les parcelles de @field.active_culture_name"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS PERIODE DE SEMIS"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Choisissez l'année:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Aucune information trouvée pour cette année."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "**Superficie totale**"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Besoins planifiés des humains"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Nombre de personnes à nourrir de l'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Besoins en céréales de l'UPA (sacs)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Besoins planifiés des animaux"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Quantité totale de son et tourteau (sacs)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Veuillez sélectionner une année!"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Post semis"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Montant total des dépenses effectuées"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Frais de transport"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût du labour"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût du buttage"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût des semences achetées"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût du désherbage"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût du sarclage"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût des engrais"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût de l’herbicide"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût de la récolte"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût du battage"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Suivant"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Retour"
-msgstr ""
-
-#. type=global
-#. The string **@item.type_sol** should not be translated.
-msgctxt "global"
-msgid "Type de sol: **@item.type_sol**"
-msgstr ""
-
-#. type=global
-#. The string **@item.pente** should not be translated.
-msgctxt "global"
-msgid "Pente du sol: **@item.pente**"
-msgstr ""
-
-#. type=global
-#. The string **@item.superficie_total** should not be translated.
-msgctxt "global"
-msgid "Superficie totale: **@item.superficie_total**"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Afficher les parcelles du champ"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "**Choisissez la parcelle à afficher:**"
-msgstr ""
-
-#. type=global
-#. The string @local.selected_numero_parcelle should not be translated.
-msgctxt "global"
-msgid "Parcelle N @local.selected_numero_parcelle"
-msgstr ""
-
-#. type=global
-#. The string **@item.fertilite** should not be translated.
-msgctxt "global"
-msgid "Fertilite du sol: **@item.fertilite**"
-msgstr ""
-
-#. type=global
-#. The string **@item.nombre_arbre** should not be translated.
-msgctxt "global"
-msgid "Nombre d'arbres: **@item.nombre_arbre**"
-msgstr ""
-
-#. type=global
-#. The string **@item.superficie_measuree** should not be translated.
-msgctxt "global"
-msgid "Superficie: **@item.superficie_measuree**"
-msgstr ""
-
-#. type=global
-#. The string **@item.crop_id** should not be translated.
-msgctxt "global"
-msgid "Culture primaire: **@item.crop_id**"
-msgstr ""
-
-#. type=global
-#. The string **@item.nom_variete_culture** should not be translated.
-msgctxt "global"
-msgid "Nom de la varieté: **@item.nom_variete_culture**"
-msgstr ""
-
-#. type=global
-#. The string **@item.type_variete_culture** should not be translated.
-msgctxt "global"
-msgid "Type de la varieté: **@item.type_variete_culture**"
+msgid "Autres (à préciser) :"
 msgstr ""
 
 #. type=global
@@ -1668,11 +797,6 @@ msgstr ""
 #. type=global
 msgctxt "global"
 msgid "Il s'agit d'une culture prevue qui n'existe pas dans la liste des cultures ci-dessus"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Cette culture existe déjà dans la liste standard !*"
 msgstr ""
 
 #. type=global
@@ -1934,17 +1058,7 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Coût total prestation sarclage (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
 msgid "*Aucun apport d’engrais* ne peut pas être sélectionné avec d’autres options d’engrais."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût total prestation de désherbage (drm)"
 msgstr ""
 
 #. type=global
@@ -2465,363 +1579,455 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "1 drm = 5 FCFA"
+msgid "Placez le code QR face à la caméra pour charger vos informations."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "ANNEE DE LA CAMPAGNE AGRICOLE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "La réponse doit être 2023 ou supérieur."
+msgstr ""
+
+#. type=global
+#. The string @fields.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Le nombre de sacs doit être inférieur ou égal à @fields.besoin_cereale_exploitation"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit du rendement sur les trois saisons passées"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Mettez une valeur supérieure à 0"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "**PLANIFICATION**"
 msgstr ""
 
 #. type=global
 msgctxt "global"
 msgid ""
-"Les exploitations agricoles font face à plusieurs types de dépenses au cours d’une année, tels que les dépenses annuelles récurrentes (frais de condiments, éducation, santé, etc.), et les  grosses dépenses non-récurrentes (le mariage, achat d’équipement, construction, etc.). \n"
-"\n"
-"Cette diversité de types de dépenses pose une difficulté fondamentale d’agrégation pour la planification. \n"
-"\n"
-"Ce formulaire a pour objectif d'aider votre UPA à calculer et à additionner les dépenses annuelles prévisionnelles afin de faciliter la planification."
+"\"Dans le contexte du sahel, où les populations rurales cultivent et consomment principales les céreales (mil, sorgho, maïs et riz). Il est important de connaitre le besoin annuel en denrées alimentaires de l'UPA avant la saison de production et d'allouer assez de superficies à la production des céréales. \n"
+"Ce formulaire a pour but d'aider votre UPA à connaitre ses besoins en céréales et d'allouer assez de superficie à la production de céréales au cours de la saison hivernale pour satisfaire les besoins.\""
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "PREVISIONS DES DEPENSES ANNUELLES RECURRENTES"
+msgid "**NOTE APPROCHE BESOIN**"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "DEPENSES DE CONDIMENTS DE L'ANNEE PROCHAINE DE L'UPA"
+msgid "Pour bien planifier les besoins alimentaires de l’UPA, on conseille de prévoir trois(3) sacs de céréales par personne pour une année."
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Approche d'estimation des dépenses annuelles previsionnelles de condiments de l'UPA :"
+msgid "Cette quantité peut couvrir l’alimentation d’une personne pendant les douze mois, avec une petite réserve en cas d’imprévu. Pour connaître le besoin total, on multiplie donc trois sacs par le nombre de personnes qui seront nourries avec les récoltes de la prochaine campagne agricole. Ensuite, cette quantité totale est partagée entre les quatre céréales selon les habitudes alimentaires de l’UPA. Enfin, on calcule la superficie à cultiver pour chaque céréale à partir du rendement moyen obtenu habituellement dans l’UPA."
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Montant journalier de frais de condiments est multiplié par 365 jours pour obtenir le montant prévisionnel des dépenses annuelles de condiments"
+msgid "**PREVISIONS DES PERSONNES A NOURRIR**"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le frais de condiment journalier (drm) de votre UPA"
+msgid "Donnez le nombre de personnes à nourrir dans votre UPA à partir des récoltes de la saision hivernale prochaine:"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de condiments de l'UPA:"
+msgid "Il s'agit du nombre de personnes (adultes et enfants) dont l'alimentation sera assurée sur 12 mois, à partir des récoltés en octobre de cette année."
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "DEPENSES DE SANTE DE L'ANNEE PROCHAINE DE L'UPA"
+msgid "**PREVISIONS**"
+msgstr ""
+
+#. type=global
+#. The string @fields.personnes_nourrir should not be translated.
+msgctxt "global"
+msgid "Avec @fields.personnes_nourrir personnes à nourrir à partir des récoltes prochaines,l'UPA doit prévoire :"
+msgstr ""
+
+#. type=global
+#. The string @local.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "@local.besoin_cereale_exploitation sacs de céréales"
+msgstr ""
+
+#. type=global
+#. The string @local.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Les @local.besoin_cereale_exploitation sacs de céréales couvrent géneralement les besoins alimentaire (prevus ou non).\""
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Approche d'estimation des dépenses annuelles previsionnelles de santé des membres de l'UPA:"
+msgid "REPARTITION DES BESOINS EN CEREALES"
+msgstr ""
+
+#. type=global
+#. The string (@fields.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Répartition de la quantité totale de céréales nécéssaires (@fields.besoin_cereale_exploitation sacs) entre le maïs, mil, sorgho et riz en fonction de l'importance de chacune dans la consommation de votre UPA."
+msgstr ""
+
+#. type=global
+#. The string @fields.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Attention: le cumul des sacs des quatre types de céréales doit être égal aux besoins de céréales de l'exploitation de @fields.besoin_cereale_exploitation sacs"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid ""
-"Il s'agit des dépenses de santé des personnes qui résideront dans l'UPA durant plus de 6 mois au cours de l'année prochaine.\n"
-"\n"
-"Pour chaque personne qui résidera dans l'UPA, il faut prévoir 3000 drm/an comme frais médicaux du traitement d'une maladie très fréquente telle que le paludisme, la fièvre typhoïde et les bronchites. \n"
-"\n"
-"Ainsi, le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA."
+msgid "Donnez le nombre de sacs de maïs à prévoir"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le nombre de personnes qui résideront dans l'UPA"
+msgid "Donnez le nombre de sacs de mil à prévoir"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit des personnes qui resideront dans l'UPA au cours de la prochaine nouvelle année"
+msgid "Donnez le nombre de sacs de sorgho à prévoir"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de santé humaine de l'UPA:"
+msgid "Donnez le nombre de sacs de riz à prévoir"
 msgstr ""
 
 #. type=global
+#. The string **@local.sac_cereales should not be translated.
 msgctxt "global"
-msgid "Le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Il s'agit du frais de scolarité des enfants de 7 à 25 ans.\n"
-"\n"
-"Pour ce faire, on calcule d'abord le montant prévisionnel par niveau de scolarité en multipliant le nombre d'enfants à scolariser par les frais de scolarité d'un enfant. \n"
-"- Le nombre d'enfants scolarisés **au niveau premier cycle** et les frais annuels de scolarité par enfant.\n"
-"- Le nombre d'enfants scolarisés **au niveau second cycle** et les frais annuels de scolarité par enfant.\n"
-"- Le nombre d'enfants scolarisés **au niveau lycée ou école professionnelle** le frais annuel de scolarité par enfant.\n"
-"- Le nombre d'enfants scolarisés **au niveau universitaire** et les frais annuels de scolarité par enfant.\n"
-"\n"
-"\n"
-"Ensuite, on additionne les montants prévisionnels de tous les niveaux pour obtenir le montant total prévisionnel des dépenses annuelles de l'éducation."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit de la scolarisation à l'école ou la medersa"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "DEPENSES DE L'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de condiments"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de santé humaine"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Approche d'estimation des dépenses annuelles previsionnelles de l'éducation de l'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Indiquez s'il y a des enfants de 7 à 25 ans de votre UPA qui sont scolarisés"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Selectionnez les niveaux scolaires de fréquentation des enfants de 7 à 25 ans de votre UPA"
-msgstr ""
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le nombre d'enfants de l'UPA inscrit au @fields.niveau_text"
-msgstr ""
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le frais annuel de scolarité d'un enfant au @fields.niveau_text en drm"
-msgstr ""
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le frais annuel de fourniture scolaire d'un enfant au @fields.niveau_text en drm"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit des frais de fournitures scolaires (sac, ardoise, crayon, bic, livres, la craie, etc.) d'un enfant"
-msgstr ""
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez les frais quotidiens de déplacement aller-retour entre la maison et l'école d'un enfant du @fields.niveau_text en drm"
-msgstr ""
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le frais quotidien de récreation d'un enfant au @fields.niveau_text en drm"
+msgid "Le cumul de la repartition des besoins entre les quatre céréales est: **@local.sac_cereales sacs**"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.nombre_enfants
-#.      @fields.niveau_text
+#.      (@local.sac_cereales
+#.      (@fields.besoin_cereale_exploitation
 msgctxt "global"
-msgid "**Frais annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA sont: **"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Les frais annuels de récréation sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Les frais annuels de déplacement sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Scolarité annuelle"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Fourniture scolaire"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Transport scolaire"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Frais récréation"
+msgid "CORRECT:  le cumul (@local.sac_cereales sacs) est égale au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.nombre_enfants
-#.      @fields.niveau_text
+#.      (@local.sac_cereales
+#.      (@fields.besoin_cereale_exploitation
 msgctxt "global"
-msgid "**Frais totaux annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA**"
+msgid "SUPERIEUR: le cumul (@local.sac_cereales sacs)  est supérieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
+msgstr ""
+
+#. type=global
+#. The string @local.sac_cereales_diff should not be translated.
+msgctxt "global"
+msgid "Diminuez le nombre de @local.sac_cereales_diff sac (s)"
+msgstr ""
+
+#. type=global
+#. The following strings should not be translated: 
+#.      (@local.sac_cereales
+#.      (@fields.besoin_cereale_exploitation
+msgctxt "global"
+msgid "INFERIEUR: le cumul (@local.sac_cereales sacs)  est inférieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
+msgstr ""
+
+#. type=global
+#. The string @local.sac_cereales_diff should not be translated.
+msgctxt "global"
+msgid "Augmentez le nombre de @local.sac_cereales_diff sac (s)"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "MONTANT PREVISIONNEL DE L'EDUCATION DES ENFANTS"
-msgstr ""
-
-#. type=global
-#. The string @fields.select_niveau_scolaire should not be translated.
-msgctxt "global"
-msgid "Frais totaux annuels de(s) enfants du @fields.select_niveau_scolaire"
-msgstr ""
-
-#. type=global
-#. The string @fields.totaux_frais_education should not be translated.
-msgctxt "global"
-msgid "Frais totaux sont : @fields.totaux_frais_education drm"
+msgid "RENDEMENTS MOYENS DE VOTRE UPA"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Frais totaux annuels sont :"
+msgid "Donnez le rendement moyen du maïs de votre exploitation (sac de 100 kg/ha)"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "DEPENSES D'EDUCATION DE L'ANNEE PROCHAINE DE L'UPA"
+msgid "Donnez le rendement moyen du mil de votre exploitation (sac de 100 kg/ha)"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "AUTRES PETITES DEPENSES DE L'ANNEE PROCHAINE DE L'UPA"
+msgid "Donnez le rendement moyen du sorgho de votre exploitation (sac de 100kg/ha)"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Indiquez s'il y a une autre petite dépénse de l'UPA à prendre en compte"
+msgid "Donnez le rendement moyen du riz de votre exploitation (sac de 100kg/ha)"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit de toute autre dépénse recurrente non mentionnée"
+msgid "SUPERFICIES DES CEREALES A CULTIVIER"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le nom d'autre dépénse prévisionnelle de l'année à prendre en compte"
+msgid "Les supperficies prévisionnelles sont calculées en fonction du rendement moyen des céréales (maïs, mil, sorgho et riz) de votre UPA."
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant d'autre dépénse prévisionnelle:"
+msgid "Superficie à cultiver pour le Maïs"
+msgstr ""
+
+#. type=global
+#. The string @fields.rend_moyen_mais should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_mais sac de 100kg/ha"
+msgstr ""
+
+#. type=global
+#. The string @fields.sac_mais should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_mais sacs de maïs est:"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "PREVISONS DES INVESTISSEMENTS"
+msgid "Superficie à cultiver pour le Mil"
+msgstr ""
+
+#. type=global
+#. The string @fields.rend_moyen_mil should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_mil sac de 100kg/ha"
+msgstr ""
+
+#. type=global
+#. The string @fields.sac_mil should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_mil sacs de mil est:"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant prévisionnel des investissements pour la construction maison (drm)"
+msgid "Superficie à cultiver pour le Sorgho"
+msgstr ""
+
+#. type=global
+#. The string @fields.rend_moyen_sorgho should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_sorgho sac de 100kg/ha"
+msgstr ""
+
+#. type=global
+#. The string @fields.sac_sorgho should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_sorgho sacs de sorgho est:"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant prévisionnel des investissement pour le mariage (drm)"
+msgid "Superficie à cultiver pour le Riz"
+msgstr ""
+
+#. type=global
+#. The string @fields.rend_moyen_riz should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_riz sac de 100kg/ha"
+msgstr ""
+
+#. type=global
+#. The string @fields.sac_riz should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_riz sacs de riz est:"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant prévisionnel des investissement pour l'équipement (drm)"
+msgid "Superficie totale de maïs, mil, sorgho et riz"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit du charue, charrettte, tracteur, moto, trycles, motoculteur, etc."
+msgid "La superficie cumulée de maïs, mil, sorgho et riz est:"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "PREVISONS  AUTRES INVESTISSEMENTS"
+msgid "OBSERVATIONS SUR LA PREVISION DE L'ALIMENTATION HUMAINE DE L'UPA"
 msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Indiquez s'il y a une autre investissement de l'UPA à prendre en compte"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit de toute autre investissement non mentionnée"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nom d'autre investissement à prendre en compte"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le montant d'autre dépénse d'investissement:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "TOTAUX DES DEPENSES PREVUES"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Totaux des dépenses previsionnels récurrentes de l'année (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Totaux des dépenses previsionnels d'investissement de l'année (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Dépenses totales previsionnels de l'UPA de l'année (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS SUR LA PREVISION DES DEPENSES ET INVESTISSEMENTS DE L'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la prevision des dépenses et investissements"
+msgid "Partagez vos appréciations, observations ou suggestions d'amélioration sur le formulaire par audio"
 msgstr ""
 
 #. type=global
 msgctxt "global"
 msgid ""
-"Les autres formulaires de planification qui completent ce formulaire sont:\n"
-"\n"
-"- **l'alimentation humaine de l'UPA**;\n"
-"- **l'alimentation animale de l'UPA**;\n"
-"- **Fumure organique de l'UPA**.\n"
-"---\n"
-"\n"
-"**MERCI**"
+"Les autres formulaires de planification qui complètent ce formulaire sont:\n"
+"-***Alimentation animale***;\n"
+"-***Depenses de l'UPA***;\n"
+"-***Fumure organique***.\n"
+"======= MERCI========"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "CEF-M"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Bienvenue !"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Des estimations de meilleure qualité pour de meilleures décisions agricoles"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Scanner QR code"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Navigation"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Accédez rapidement aux différentes étapes du processus :"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "PLANIFICATION"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "SUIVI DE CAMPAGNE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "EVALUATION"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Connexion CEF-M"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Veuillez entrer votre code UPA pour accéder à l'application :"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Code UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Se connecter"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Code UPA incorrect !"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Superficie Champs"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Post Semis"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Unité de Production Agricole (UPA)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Le code de l'UPA doit s'afficher ici, sinon revenez en arrière pour re-scanner le bon code, ou ne faites pas de scan de qr-code si votre objectif est seulement de tester ce formulaire."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Choix de la composante"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Enrôlement"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Cultures de l'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Alimentation Humaine"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Alimentation Animale"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Dépenses de l'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Fumure organique"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "LOGIQUE DE RÉCUPÉRATION(Pas encore dispo)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Choisissez une langue:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Entrez votre code UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Commencer"
 msgstr ""
 
 #. type=global
@@ -3182,7 +2388,7 @@ msgid ""
 "-1 ha de brachiaria peut produire 7200 kgMS (Ba et al.2023)\n"
 "\n"
 "\n"
-"<strong> Pour vos @fields.total_fane bottes, on a considéré le rendement du niébé fourrager en divisant @fields.total_fane par les 1700 bottes"
+"Pour vos @fields.total_fane bottes, on a considéré le rendement du niébé fourrager en divisant @fields.total_fane par les 1700 bottes"
 msgstr ""
 
 #. type=global
@@ -3409,6 +2615,201 @@ msgstr ""
 #. The string **@local.paturage_transh_fane should not be translated.
 msgctxt "global"
 msgid "Quantité de fânes (botte): **@local.paturage_transh_fane botte**"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Choisissez l'année:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Aucune information trouvée pour cette année."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "**Superficie totale**"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Besoins planifiés des humains"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Nombre de personnes à nourrir de l'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Besoins en céréales de l'UPA (sacs)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Besoins planifiés des animaux"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité totale de son et tourteau (sacs)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Veuillez sélectionner une année!"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Semis"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Post semis"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Récolte"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Montant total des dépenses effectuées"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Frais de transport"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût du labour"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût du buttage"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût des semences achetées"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût du désherbage"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût du sarclage"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût des engrais"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût de l’herbicide"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût de la récolte"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût du battage"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Suivant"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Retour"
+msgstr ""
+
+#. type=global
+#. The string **@item.type_sol** should not be translated.
+msgctxt "global"
+msgid "Type de sol: **@item.type_sol**"
+msgstr ""
+
+#. type=global
+#. The string **@item.pente** should not be translated.
+msgctxt "global"
+msgid "Pente du sol: **@item.pente**"
+msgstr ""
+
+#. type=global
+#. The string **@item.superficie_total** should not be translated.
+msgctxt "global"
+msgid "Superficie totale: **@item.superficie_total**"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Afficher les parcelles du champ"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "**Choisissez la parcelle à afficher:**"
+msgstr ""
+
+#. type=global
+#. The string @local.selected_numero_parcelle should not be translated.
+msgctxt "global"
+msgid "Parcelle N @local.selected_numero_parcelle"
+msgstr ""
+
+#. type=global
+#. The string **@item.fertilite** should not be translated.
+msgctxt "global"
+msgid "Fertilite du sol: **@item.fertilite**"
+msgstr ""
+
+#. type=global
+#. The string **@item.nombre_arbre** should not be translated.
+msgctxt "global"
+msgid "Nombre d'arbres: **@item.nombre_arbre**"
+msgstr ""
+
+#. type=global
+#. The string **@item.superficie_measuree** should not be translated.
+msgctxt "global"
+msgid "Superficie: **@item.superficie_measuree**"
+msgstr ""
+
+#. type=global
+#. The string **@item.crop_id** should not be translated.
+msgctxt "global"
+msgid "Culture primaire: **@item.crop_id**"
+msgstr ""
+
+#. type=global
+#. The string **@item.nom_variete_culture** should not be translated.
+msgctxt "global"
+msgid "Nom de la varieté: **@item.nom_variete_culture**"
+msgstr ""
+
+#. type=global
+#. The string **@item.type_variete_culture** should not be translated.
+msgctxt "global"
+msgid "Type de la varieté: **@item.type_variete_culture**"
 msgstr ""
 
 #. type=global
@@ -4096,6 +3497,667 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
+msgid ""
+"Il est très important pour l'UPA d'enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et services utilisés au cours de l'itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n"
+"\n"
+"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi des opérations et services payés pour la superficie totale allouée à une culture faite par l'UPA sur la période de semis.\n"
+"\n"
+"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l'investissement consenti durant la période de semis sera automatiquement généré par le téléphone à partir des informations collectées sur les coûts pour aider la prise de decision de l'UPA.\n"
+"\n"
+"Ainsi, il est important de renseigner correctement les quantités et les coûts pour obtenir et utiliser des informations justes dans la prise de décision.\n"
+"\n"
+"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis.\n"
+"\n"
+"Ces informations seront accessibles à l'UPA pour faciliter la prise de décision dans le futur."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Les autres formulaires de suivi qui completent ce formulaire sont:\n"
+"-*** post-semis***;\n"
+"-***récoltre***.\n"
+"======= MERCI========"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Saisissez l'année de la campagne agricole"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "1. Sélectionnez vos culture(s) principales"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Les cultures principales sont des cultures dominantes faites par l'UPA sur des grandes superficies avec plus d'investissement en main d'oeuvre et intrants*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "2. Sélectionnez les cultures secondaires"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Les cultures secondaires sont des cultures faites l'UPA de manière complementaire avec moins d'investissement en main d'oeuvre et intrants*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture primaire 1"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture primaire 2"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*La réponse est obligatoire, aucune valeur n'a été donnée!*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "La valeur doit être supérieure à 0. Si erreur, retournez décocher la culture."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Rappel : 1 drm = 5 FCFA*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures ci-dessus"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Cette culture existe déjà dans la liste standard !*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Cette culture existe déjà dans la liste standard ou est identique à la première !*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Culture déjà utilisée ou invalide !*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût bloqué à 0 car aucune fumure organique apportée"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune chaux*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun PNT*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût bloqué à 0 car aucun PNT/PNG apporté"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût bloqué à 0 car aucun labour par prestation"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*La quantité de semence achetée de l'ensemble des parcelles*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune semence achétée*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "La reponse doit être 0"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun herbicide pré-levé*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Superficie totale (ha)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "APPORT FUMURE ORGANIQUE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité de fumure organique (charretée)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût transport de fumure organique (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "APPORT CHAUX AGRICOLE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité chaux (sac)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût chaux (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "APPORT PNT/PNG"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité PNT/PNG (sac)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût PNT/PNG (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "LABOUR PAR PRESTATION"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Superficie labourée par prestation (ha)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût labour par prestation (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "SEMIS"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité de semence achetée (kg)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût semence (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "HERBICIDAGE PRE-LEVEE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité herbicide pré-levé (flacon)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût herbicide pré-levé (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "AUTRE COÛT AU SEMIS"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a d'autre(s) coût(s) non renseigné(s)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Y a-t-il d'autres coûts liés aux semis ?"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coûts des intrants & services SEMIS (drm)"
+msgstr ""
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur: @field.active_culture_name"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Le coût total des opérations SEMIS des cultures"
+msgstr ""
+
+#. type=global
+#. The string @field.nom_autre_cout_semis should not be translated.
+msgctxt "global"
+msgid "Donnez le montant coût (s) autre (s) @field.nom_autre_cout_semis"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture secondaire 1"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture secondaire 2"
+msgstr ""
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Superficie cumulée de toutes les parcelles de @field.active_culture_name"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS PERIODE DE SEMIS"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Il est très important pour l’UPA d’enregistrer et de sauvegarder les informations relatives aux quantités et aux coûts des intrants et des services utilisés au cours de l’itinéraire technique des cultures, en utilisant un outil approprié tel que le téléphone.\n"
+"\n"
+"Ce formulaire permet de renseigner :\n"
+"- les quantités totales des intrants achetés ;\n"
+"- les coûts des intrants ;\n"
+"- les coûts des opérations et services payés ;\n"
+"\n"
+"pour la superficie totale allouée à une culture par l’UPA durant la période de post-semis.\n"
+"\n"
+"Après la saisie de toutes les informations pour l’ensemble des cultures, le montant total de l’investissement consenti durant la période de post-semis sera automatiquement généré par le téléphone, à partir des données collectées. Cela permettra d’aider à la prise de décision de l’UPA.\n"
+"\n"
+"Il est donc essentiel de renseigner correctement les quantités et les coûts afin d’obtenir des informations fiables pour une meilleure prise de décision.\n"
+"\n"
+"Ce formulaire permet également de renseigner les constats et observations sur une culture durant la période de post-semis.\n"
+"\n"
+"Ces informations seront enregistrées et accessibles ultérieurement afin de faciliter la prise de décision dans le futur."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "1. SARCLAGE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Superficie sarclée par prestation (Ha)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût total prestation sarclage (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 aucune prestation de sarclage*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 aucun apport de NPK*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun apport d'urée*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun herbicide*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun insecticide*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "2. DÉSHERBAGE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Superficie désherbée par prestation (Ha)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût total prestation de désherbage (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "3. BUTTAGE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Superficie buttée par prestation (Ha)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût total prestation de buttage (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "1. APPORT NPK"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité NPK (Sacs de 50kg)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût total NPK (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "2. APPORT URÉE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité Urée (Sacs de 50kg)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût total Urée (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "1. HERBICIDAGE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité Herbicide utilisée post-levé (flacon)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût herbicide post-levée (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "2. INSECTICIDAGE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Quantité Insecticide (flacon)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût total Insecticide (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "4. AUTRES COÛTS AU POST-SEMIS"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom(s) d'autre(s) coût(s)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Total Investi (Toutes Cultures)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Partagez vos suggestions ou difficultés rencontrées."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "TOTAL INVESTI"
+msgstr ""
+
+#. type=global
+#. The string @field.nom_autre_cout_postsemis should not be translated.
+msgctxt "global"
+msgid "Donnnez le montant coût (s) autre (s) @field.nom_autre_cout_postsemis"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS PERIODE DE POST-SEMIS"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Les autres formulaires de suivi qui completent ce formulaire sont:\n"
+"-***récoltre***.\n"
+"======= MERCI========"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Il est très important pour l’UPA d’enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et des services utilisés au cours de l’itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n"
+"\n"
+"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi que des opérations et services payés pour la superficie totale allouée à une culture réalisée par l’UPA durant la période de semis.\n"
+"\n"
+"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l’investissement consenti durant la période de semis sera automatiquement généré par le téléphone, à partir des informations collectées sur les coûts, afin d’aider à la prise de décision de l’UPA.\n"
+"\n"
+"Ainsi, il est important de renseigner correctement les quantités et les coûts afin d’obtenir des informations justes pour la prise de décision.\n"
+"\n"
+"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis. Ces informations seront accessibles pour faciliter la prise de décision dans le futur."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Continuer"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Production (kg)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Superficie récoltée par prestation (ha)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Rappel : 1 dram = 5 FCFA*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Coût prestation de récolte (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Mettez une valeure positive"
+msgstr ""
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Coût de battage pour le @field.active_culture_name (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "3. FOURRAGE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Collecte de residues (charretée)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Production de fânes (botte)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Nom(s) d'autre(s) coût(s)"
+msgstr ""
+
+#. type=global
+#. The string @field.nom_autre_cout_recolte should not be translated.
+msgctxt "global"
+msgid "Montant coût (s) autre (s)  @field.nom_autre_cout_recolte"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Ces coûts couvrent des services ou intrants non pris en compte."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a d'autre(s) coût(s) au post semis non renseignés"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*La réponse est obligatoire !*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "S'il y a plusieurs éléments, donnez le coût agrégé de l'ensemble"
+msgstr ""
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur @field.active_culture_name"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Cultures enregistrées"
+msgstr ""
+
+#. type=global
+#. The following strings should not be translated: 
+#.      @local.v_current_human
+#.      @field.total_cultures_selected
+msgctxt "global"
+msgid "CULTURE @local.v_current_human / @field.total_cultures_selected"
+msgstr ""
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Culture : @field.active_culture_name"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "1. RECOLTE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune prestation de recolte*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "2. PRODUCTION"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune production obtenue*"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS PERIODE DE RECOLTE"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "INVESTISSEMENT TOTAL UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Les informations collectées à travers les formulaires et les évaluations de performances pour votre UPA sont accessibles à la plateforme web: https://cef-mobile.org/login\n"
+"======= MERCI========"
+msgstr ""
+
+#. type=global
+msgctxt "global"
 msgid "L'année de la date doit être supérieure ou égale à 2023 !"
 msgstr ""
 
@@ -4220,18 +4282,18 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Date de semis de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
+msgid "Date de semis de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "@fields.cult_princip : quantité de semence (kg) dans la parcelle N⁰@fields.num_parcelle"
+msgid "@local.nom_culture : quantité de semence (kg) dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
@@ -4248,10 +4310,10 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle?
 msgctxt "global"
-msgid "Indiquez si d’autre (s) culture (s) sont associées avec @fields.cult_princip dans la parcellle N⁰@fields.num_parcelle?"
+msgid "Indiquez si d’autre (s) culture (s) sont associées avec @local.nom_culture dans la parcellle N⁰@fields.num_parcelle?"
 msgstr ""
 
 #. type=global
@@ -4269,10 +4331,10 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Sélectionnez les cultures associées à @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
+msgid "Sélectionnez les cultures associées à @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
@@ -4304,11 +4366,11 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle**
 #.      @fields.nom_champ
 msgctxt "global"
-msgid "Superficie de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle** de @fields.nom_champ"
+msgid "Superficie de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle** de @fields.nom_champ"
 msgstr ""
 
 #. type=global
@@ -4370,10 +4432,10 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Indiquez si une autre formule d'engrais est apportée à la culture de @fields.cult_princip dans la parcellle  N⁰@fields.num_parcelle"
+msgid "Indiquez si une autre formule d'engrais est apportée à la culture de @local.nom_culture dans la parcellle  N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
@@ -4388,19 +4450,19 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      @fields.num_parcelle
 #.      @fields.nom_champ
 msgctxt "global"
-msgid "Superficie de @fields.cult_princip dans la parcelle N° @fields.num_parcelle de @fields.nom_champ"
+msgid "Superficie de @local.nom_culture dans la parcelle N° @fields.num_parcelle de @fields.nom_champ"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Mesurez à l'aide du GPS la superficie de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
+msgid "Mesurez à l'aide du GPS la superficie de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
@@ -4418,9 +4480,9 @@ msgid "Indiquez si les tiges de @local.v_nom_cult_prev sont restées et retourn�
 msgstr ""
 
 #. type=global
-#. The string @fields.cult_princip should not be translated.
+#. The string @local.nom_culture should not be translated.
 msgctxt "global"
-msgid "Sélectionnez la variété cultivée de @fields.cult_princip"
+msgid "Sélectionnez la variété cultivée de @local.nom_culture"
 msgstr ""
 
 #. type=global
@@ -4432,27 +4494,27 @@ msgstr ""
 #. type=global
 #. The following strings should not be translated: 
 #.      @local.variete_semence
-#.      *@fields.cult_princip*
+#.      *@local.nom_culture*
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Sélectionnez le type de la variété @local.variete_semence de *@fields.cult_princip* dans la parcelle N⁰@fields.num_parcelle"
+msgid "Sélectionnez le type de la variété @local.variete_semence de *@local.nom_culture* dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
 #.      @local.nom_variete
-#.      *@fields.cult_princip*
+#.      *@local.nom_culture*
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Sélectionnez la source de la variété @local.nom_variete de *@fields.cult_princip* dans la parcelle N⁰@fields.num_parcelle"
+msgid "Sélectionnez la source de la variété @local.nom_variete de *@local.nom_culture* dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Ecrivez le nom \"autre source\" de la semence de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
+msgid "Ecrivez le nom \"autre source\" de la semence de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
 msgstr ""
 
 #. type=global
@@ -4478,41 +4540,61 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Indiquez si l'information de la quantité récoltée de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle est disponible"
+msgid "Indiquez si l'information de la quantité récoltée de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle est disponible"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "VEUILLEZ CONTINUER. Cependant, vous devez revenir renseigner la quantité récoltée de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle dès que l'information est disponible"
+msgid "VEUILLEZ CONTINUER. Cependant, vous devez revenir renseigner la quantité récoltée de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle dès que l'information est disponible"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
 #.      @local.cult_asso_display
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Donnez la production de la culture associée @local.cult_asso_display avec @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle (en kg) :"
+msgid "Donnez la production de la culture associée @local.cult_asso_display avec @local.nom_culture dans la parcelle N⁰@fields.num_parcelle (en kg) :"
 msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Donnez la production de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle (en kg)"
+msgid "Donnez la production de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle (en kg)"
 msgstr ""
 
 #. type=global
 #. The string N⁰@fields.num_parcelle should not be translated.
 msgctxt "global"
 msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la parcelle N⁰@fields.num_parcelle"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Entrez par écrit l'information supplémentaire."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Enregistrez par vidéo l'information supplémentaire."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Enregistrez par vocal l'information supplémentaire."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Enregistrez par image l'information supplémentaire."
 msgstr ""
 
 #. type=global
@@ -4642,10 +4724,10 @@ msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
-#.      DE*@fields.nom_champ*
+#.      @local.nom_culture
+#.      *@fields.nom_champ*
 msgctxt "global"
-msgid "MESURE DE SUPERFICIE DE LA PARCELLE N⁰ @fields.cult_princip DE*@fields.nom_champ*"
+msgid "MESURE DE SUPERFICIE DE LA PARCELLE N⁰ @local.nom_culture DE *@fields.nom_champ*"
 msgstr ""
 
 #. type=global
@@ -4679,356 +4761,9 @@ msgid "Choisissez l'année"
 msgstr ""
 
 #. type=global
+#. The string @local.superficie_calc should not be translated.
 msgctxt "global"
-msgid "CEF-M"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Bienvenue !"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Des estimations de meilleure qualité pour de meilleures décisions agricoles"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Scanner QR code"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Navigation"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Accédez rapidement aux différentes étapes du processus :"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "PLANIFICATION"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "SUIVI DE CAMPAGNE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "EVALUATION"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Connexion CEF-M"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Veuillez entrer votre code UPA pour accéder à l'application :"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Code UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Se connecter"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Code UPA incorrect !"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie Champs"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Semis"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Post Semis"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Récolte"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Unité de Production Agricole (UPA)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Le code de l'UPA doit s'afficher ici, sinon revenez en arrière pour re-scanner le bon code, ou ne faites pas de scan de qr-code si votre objectif est seulement de tester ce formulaire."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Choix de la composante"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Enrôlement"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Cultures de l'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Alimentation Humaine"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Alimentation Animale"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Dépenses de l'UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Fumure organique"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "LOGIQUE DE RÉCUPÉRATION (PULLDATA) -- Pas encore dispo"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Choisissez une langue:"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Entrez votre code UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Commencer"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Il est très important pour l’UPA d’enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et des services utilisés au cours de l’itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n"
-"\n"
-"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi que des opérations et services payés pour la superficie totale allouée à une culture réalisée par l’UPA durant la période de semis.\n"
-"\n"
-"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l’investissement consenti durant la période de semis sera automatiquement généré par le téléphone, à partir des informations collectées sur les coûts, afin d’aider à la prise de décision de l’UPA.\n"
-"\n"
-"Ainsi, il est important de renseigner correctement les quantités et les coûts afin d’obtenir des informations justes pour la prise de décision.\n"
-"\n"
-"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis. Ces informations seront accessibles pour faciliter la prise de décision dans le futur."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Continuer"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Production (kg)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Superficie récoltée par prestation (ha)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Rappel : 1 dram = 5 FCFA*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Coût prestation de récolte (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Mettez une valeure positive"
-msgstr ""
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Coût de battage pour le @field.active_culture_name (drm)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "3. FOURRAGE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Collecte de residues (charretée)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Production de fânes (botte)"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Nom(s) d'autre(s) coût(s)"
-msgstr ""
-
-#. type=global
-#. The string @field.nom_autre_cout_recolte should not be translated.
-msgctxt "global"
-msgid "Montant coût (s) autre (s)  @field.nom_autre_cout_recolte"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Ces coûts couvrent des services ou intrants non pris en compte."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Indiquez s'il y a d'autre(s) coût(s) au post semis non renseignés"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*La réponse est obligatoire !*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "S'il y a plusieurs éléments, donnez le coût agrégé de l'ensemble"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Enregistrez par vidéo l'information supplémentaire."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Enregistrez par image l'information supplémentaire."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Enregistrez par vocal l'information supplémentaire."
-msgstr ""
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur @field.active_culture_name"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Cultures enregistrées"
-msgstr ""
-
-#. type=global
-#. The following strings should not be translated: 
-#.      @local.v_current_human
-#.      @field.total_cultures_selected
-msgctxt "global"
-msgid "CULTURE @local.v_current_human / @field.total_cultures_selected"
-msgstr ""
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Culture : @field.active_culture_name"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "1. RECOLTE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune prestation de recolte*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "2. PRODUCTION"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune production obtenue*"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS PERIODE DE RECOLTE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Entrez par écrit l'information supplémentaire."
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "INVESTISSEMENT TOTAL UPA"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "FIN DU FORMULAIRE"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid ""
-"Les informations collectées à travers les formulaires et les évaluations de performances pour votre UPA sont accessibles à la plateforme web: https://cef-mobile.org/login\n"
-"======= MERCI========"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Identification de l'Unité de Production Agricole (UPA) par QR code"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Utilisez la camera pour scanner votre code"
-msgstr ""
-
-#. type=global
-msgctxt "global"
-msgid "Scanner un code"
+msgid "La superficie mesuree est : @local.superficie_calc"
 msgstr ""
 
 #. type=global
@@ -5329,6 +5064,381 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la production de la fumure organique"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Les autres formulaires de planification qui completent ce formulaire sont:\n"
+"\n"
+"- **l'alimentation humaine de l'UPA**;\n"
+"- **les depenses annuelles de l'UPA**.\n"
+"---\n"
+"\n"
+"**MERCI**"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Identification de l'Unité de Production Agricole (UPA) par QR code"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Utilisez la camera pour scanner votre code"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Scanner un code"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "1 drm = 5 FCFA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Les exploitations agricoles font face à plusieurs types de dépenses au cours d’une année, tels que les dépenses annuelles récurrentes (frais de condiments, éducation, santé, etc.), et les  grosses dépenses non-récurrentes (le mariage, achat d’équipement, construction, etc.). \n"
+"\n"
+"Cette diversité de types de dépenses pose une difficulté fondamentale d’agrégation pour la planification. \n"
+"\n"
+"Ce formulaire a pour objectif d'aider votre UPA à calculer et à additionner les dépenses annuelles prévisionnelles afin de faciliter la planification."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "PREVISIONS DES DEPENSES ANNUELLES RECURRENTES"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES DE CONDIMENTS DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Approche d'estimation des dépenses annuelles previsionnelles de condiments de l'UPA :"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Montant journalier de frais de condiments est multiplié par 365 jours pour obtenir le montant prévisionnel des dépenses annuelles de condiments"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le frais de condiment journalier (drm) de votre UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de condiments de l'UPA:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES DE SANTE DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Approche d'estimation des dépenses annuelles previsionnelles de santé des membres de l'UPA:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Il s'agit des dépenses de santé des personnes qui résideront dans l'UPA durant plus de 6 mois au cours de l'année prochaine.\n"
+"\n"
+"Pour chaque personne qui résidera dans l'UPA, il faut prévoir 3000 drm/an comme frais médicaux du traitement d'une maladie très fréquente telle que le paludisme, la fièvre typhoïde et les bronchites. \n"
+"\n"
+"Ainsi, le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le nombre de personnes qui résideront dans l'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit des personnes qui resideront dans l'UPA au cours de la prochaine nouvelle année"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de santé humaine de l'UPA:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid ""
+"Il s'agit du frais de scolarité des enfants de 7 à 25 ans.\n"
+"\n"
+"Pour ce faire, on calcule d'abord le montant prévisionnel par niveau de scolarité en multipliant le nombre d'enfants à scolariser par les frais de scolarité d'un enfant. \n"
+"- Le nombre d'enfants scolarisés **au niveau premier cycle** et les frais annuels de scolarité par enfant.\n"
+"- Le nombre d'enfants scolarisés **au niveau second cycle** et les frais annuels de scolarité par enfant.\n"
+"- Le nombre d'enfants scolarisés **au niveau lycée ou école professionnelle** le frais annuel de scolarité par enfant.\n"
+"- Le nombre d'enfants scolarisés **au niveau universitaire** et les frais annuels de scolarité par enfant.\n"
+"\n"
+"\n"
+"Ensuite, on additionne les montants prévisionnels de tous les niveaux pour obtenir le montant total prévisionnel des dépenses annuelles de l'éducation."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit de la scolarisation à l'école ou la medersa"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES DE L'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de condiments"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de santé humaine"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Approche d'estimation des dépenses annuelles previsionnelles de l'éducation de l'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a des enfants de 7 à 25 ans de votre UPA qui sont scolarisés"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Selectionnez les niveaux scolaires de fréquentation des enfants de 7 à 25 ans de votre UPA"
+msgstr ""
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le nombre d'enfants de l'UPA inscrit au @fields.niveau_text"
+msgstr ""
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le frais annuel de scolarité d'un enfant au @fields.niveau_text en drm"
+msgstr ""
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le frais annuel de fourniture scolaire d'un enfant au @fields.niveau_text en drm"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit des frais de fournitures scolaires (sac, ardoise, crayon, bic, livres, la craie, etc.) d'un enfant"
+msgstr ""
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez les frais quotidiens de déplacement aller-retour entre la maison et l'école d'un enfant du @fields.niveau_text en drm"
+msgstr ""
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le frais quotidien de récreation d'un enfant au @fields.niveau_text en drm"
+msgstr ""
+
+#. type=global
+#. The following strings should not be translated: 
+#.      @fields.nombre_enfants
+#.      @fields.niveau_text
+msgctxt "global"
+msgid "**Frais annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA sont: **"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Les frais annuels de récréation sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Les frais annuels de déplacement sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Scolarité annuelle"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Fourniture scolaire"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Transport scolaire"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Frais récréation"
+msgstr ""
+
+#. type=global
+#. The following strings should not be translated: 
+#.      @fields.nombre_enfants
+#.      @fields.niveau_text
+msgctxt "global"
+msgid "**Frais totaux annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA**"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "MONTANT PREVISIONNEL DE L'EDUCATION DES ENFANTS"
+msgstr ""
+
+#. type=global
+#. The string @fields.select_niveau_scolaire should not be translated.
+msgctxt "global"
+msgid "Frais totaux annuels de(s) enfants du @fields.select_niveau_scolaire"
+msgstr ""
+
+#. type=global
+#. The string @fields.totaux_frais_education should not be translated.
+msgctxt "global"
+msgid "Frais totaux sont : @fields.totaux_frais_education drm"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Frais totaux annuels sont :"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES D'EDUCATION DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "AUTRES PETITES DEPENSES DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a une autre petite dépénse de l'UPA à prendre en compte"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit de toute autre dépénse recurrente non mentionnée"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le nom d'autre dépénse prévisionnelle de l'année à prendre en compte"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant d'autre dépénse prévisionnelle:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "PREVISONS DES INVESTISSEMENTS"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant prévisionnel des investissements pour la construction maison (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant prévisionnel des investissement pour le mariage (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant prévisionnel des investissement pour l'équipement (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit du charue, charrettte, tracteur, moto, trycles, motoculteur, etc."
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "PREVISONS  AUTRES INVESTISSEMENTS"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a une autre investissement de l'UPA à prendre en compte"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit de toute autre investissement non mentionnée"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le nom d'autre investissement à prendre en compte"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant d'autre dépénse d'investissement:"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "TOTAUX DES DEPENSES PREVUES"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Totaux des dépenses previsionnels récurrentes de l'année (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Totaux des dépenses previsionnels d'investissement de l'année (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Dépenses totales previsionnels de l'UPA de l'année (drm)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS SUR LA PREVISION DES DEPENSES ET INVESTISSEMENTS DE L'UPA"
+msgstr ""
+
+#. type=global
+msgctxt "global"
 msgid "APRECIATIONS ET OBSERVATIONS SUR LE FORMULAIRE"
 msgstr ""
 
@@ -5344,7 +5454,7 @@ msgstr ""
 
 #. type=global
 msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la production de la fumure organique"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la prevision des dépenses et investissements"
 msgstr ""
 
 #. type=global
@@ -5373,15 +5483,16 @@ msgid ""
 "Les autres formulaires de planification qui completent ce formulaire sont:\n"
 "\n"
 "- **l'alimentation humaine de l'UPA**;\n"
-"- **les depenses annuelles de l'UPA**.\n"
+"- **l'alimentation animale de l'UPA**;\n"
+"- **Fumure organique de l'UPA**.\n"
 "---\n"
 "\n"
 "**MERCI**"
 msgstr ""
 
-#. type=template
-msgctxt "template"
-msgid "Mettez une valeur positive."
+#. type=global
+msgctxt "global"
+msgid "FIN DU FORMULAIRE"
 msgstr ""
 
 #. type=template
@@ -5394,8 +5505,63 @@ msgstr ""
 
 #. type=template
 #. The following strings should not be translated: 
+#.      @fields.superficie_mesuree_parcelle_N1
+#.      @fields.superficie_mesuree_parcelle_N2
+#.      @fields.superficie_mesuree_parcelle_N3
+#.      @fields.superficie_mesuree_parcelle_N4
+#.      @fields.superficie_mesuree_parcelle_N5
+#.      @fields.superficie_mesuree_parcelle_N6
+#.      @fields.superficie_mesuree_parcelle_N7
+#.      @fields.superficie_mesuree_parcelle_N8
+#.      @fields.superficie_mesuree_parcelle_N9
+#.      @fields.superficie_mesuree_parcelle_N10
+#.      @fields.num_parcelle
+#.      @calc(Number([@fields.superficie_mesuree_parcelle_N1, @fields.superficie_mesuree_parcelle_N2, @fields.superficie_mesuree_parcelle_N3, @fields.superficie_mesuree_parcelle_N4, @fields.superficie_mesuree_parcelle_N5, @fields.superficie_mesuree_parcelle_N6, @fields.superficie_mesuree_parcelle_N7, @fields.superficie_mesuree_parcelle_N8, @fields.superficie_mesuree_parcelle_N9, @fields.superficie_mesuree_parcelle_N10][Number(@fields.num_parcelle) - 1]) || 0)
+msgctxt "template"
+msgid "@calc(Number([@fields.superficie_mesuree_parcelle_N1, @fields.superficie_mesuree_parcelle_N2, @fields.superficie_mesuree_parcelle_N3, @fields.superficie_mesuree_parcelle_N4, @fields.superficie_mesuree_parcelle_N5, @fields.superficie_mesuree_parcelle_N6, @fields.superficie_mesuree_parcelle_N7, @fields.superficie_mesuree_parcelle_N8, @fields.superficie_mesuree_parcelle_N9, @fields.superficie_mesuree_parcelle_N10][Number(@fields.num_parcelle) - 1]) || 0)"
+msgstr ""
+
+#. type=template
+#. The following strings should not be translated: 
+#.      @fields.superficie_parcelle
+#.      @local.sup_mes_cur
+msgctxt "template"
+msgid "@calc(Number((Number(@fields.superficie_parcelle) - Number(@local.sup_mes_cur)).toFixed(2"
+msgstr ""
+
+#. type=template
+#. The following strings should not be translated: 
+#.      @data.map_drawing_data
+#.      @calc((Object.values(@data.map_drawing_data).filter(r => r["trace_geometry"]).pop() || {"trace_geometry":{}})["trace_geometry"]["coordinates"])
+msgctxt "template"
+msgid "@calc((Object.values(@data.map_drawing_data).filter(r => r[\"trace_geometry\"]).pop() || {\"trace_geometry\":{}})[\"trace_geometry\"][\"coordinates\"])"
+msgstr ""
+
+#. type=template
+#. The string @local.upa_geop should not be translated.
+msgctxt "template"
+msgid "✅ Position enregistrée : @local.upa_geop"
+msgstr ""
+
+#. type=template
+msgctxt "template"
+msgid "Mettez une valeur positive."
+msgstr ""
+
+#. type=template
+#. The following strings should not be translated: 
 #.      @local.v_total_recolte_culture
 #.      @local.v_total_recolte_culture_fcfa
 msgctxt "template"
 msgid "@local.v_total_recolte_culture Dram ≈ @local.v_total_recolte_culture_fcfa FCFA"
+msgstr ""
+
+#. type=template
+#. The following strings should not be translated: 
+#.      @fields.cult_princip
+#.      @fields.cult_princip
+#.      @fields.autre_cult_princip
+#.      @calc(@fields.cult_princip ? @fields.cult_princip : @fields.autre_cult_princip)
+msgctxt "template"
+msgid "@calc(@fields.cult_princip ? @fields.cult_princip : @fields.autre_cult_princip)"
 msgstr ""
