@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-17 11:58\n"
+"PO-Revision-Date: 2026-12-22 11:26\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -1716,7 +1716,7 @@ msgstr "Hakɛ dita kan ka ka ciaya ni fu (0) ka yɛlɛ."
 #. The string **@fields.culture_label**: should not be translated.
 msgctxt "global"
 msgid "**@fields.culture_label**: Superficie prévisionnelle à labourer par prestation (ha)"
-msgstr "@fields.culture_label: foro kɛnɛ hakɛ ɲɛsigilen laburulen sara la (taari)"
+msgstr "**@fields.culture_label**: foro kɛnɛ hakɛ ɲɛsigilen laburulen sara la (taari)"
 
 #. type=global
 msgctxt "global"
