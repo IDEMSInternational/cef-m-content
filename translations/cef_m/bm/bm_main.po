@@ -10,127 +10,27 @@ msgstr ""
 "Project-Id-Version: daa333111a978fbe35b08c4ec306e0c7\n"
 "Language-Team: Bambara\n"
 "Language: bm_ML\n"
-"PO-Revision-Date: 2026-12-16 13:10\n"
+"PO-Revision-Date: 2026-12-22 22:03\n"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Supplémentation simple"
-msgstr "Farangali gansan"
+msgid "Tas d'ordures"
+msgstr "Sununkun nɔgɔ"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Supplémentation améliorée"
-msgstr "Farangali ɲɛnaman"
+msgid "Fumier de parcs"
+msgstr "Bagan nɔgɔ wali misi bo"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Stabulation"
-msgstr "To yɔrɔ kelen balo"
+msgid "compost"
+msgstr "nɔgɔdinge wali kala nɔgɔ"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Pâturage libre"
-msgstr "Baganmarayɔrɔ gansan"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Transhumance"
-msgstr "Tayɔrɔjan balo"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Mais"
-msgstr "Kaba"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Sesame"
-msgstr "Bɛnɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Sô den kêta"
-msgstr "Sô den kêta"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "complexe coton 14-18-18"
-msgstr "sukubɛ-sukubɛ kɔɔri 14-18-18"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "complexe cereales 15-15-15"
-msgstr "sukubɛ-sukubɛ suman 15-15-15"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "complexe cereales 17-17-17"
-msgstr "sukubɛ-sukubɛ suman 17-17-17"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "DAP"
-msgstr "Sɛgɛni fima mɔnikuru"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Urée"
-msgstr "Sɛgɛni jɛma"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Autre engrais"
-msgstr "Sɛgɛni wɛrɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Aucun apport d'engrais"
-msgstr "Sɛgɛni tɛ kɛ la"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Pauvre"
-msgstr "Sɛngɛlen"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Moyen"
-msgstr "Camancɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Fertile"
-msgstr "Fangama"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Traditionnelle"
-msgstr "Ladala si kɔrɔlen"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Semence certifiée"
-msgstr ""
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Hybride"
-msgstr "Si wolosso"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Sablonneux"
-msgstr "Cɛncɛn"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Gravillonnaire"
-msgstr "Bɛlɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Argileux"
-msgstr "Bɔgɔ"
+msgid "Autre (à préciser)"
+msgstr "Dɔwɛrɛ (a sɛbɛn)"
 
 #. type=data_list
 msgctxt "data_list"
@@ -174,223 +74,63 @@ msgstr "Baw"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Tas d'ordures"
-msgstr "Sununkun nɔgɔ"
+msgid "Sablonneux"
+msgstr "Cɛncɛn"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Fumier de parcs"
-msgstr "Bagan nɔgɔ wali misi bo"
+msgid "Gravillonnaire"
+msgstr "Bɛlɛ"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "compost"
-msgstr "nɔgɔdinge wali kala nɔgɔ"
+msgid "Argileux"
+msgstr "Bɔgɔ"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autre (à préciser)"
-msgstr "Dɔwɛrɛ (a sɛbɛn)"
+msgid "0-15"
+msgstr "0-15"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Agriculture"
-msgstr "Sɛnɛ"
+msgid "16-25"
+msgstr "16-25"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Elevage"
-msgstr "Bagan mara"
+msgid "26-35"
+msgstr "26-35"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Commerce"
-msgstr "Jago"
+msgid "36-45"
+msgstr "36-45"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Maraichage"
-msgstr "Nakɔsɛnɛ"
+msgid "46-55"
+msgstr "46-55"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Semence achétée"
-msgstr "Si san len"
+msgid "56-60"
+msgstr "56-60"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Semence autoproduite"
-msgstr "Si bɔlen ye cikɛda ka salon sɛnɛ la"
+msgid "60+"
+msgstr "60+"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autre source (à préciser)"
-msgstr "Si sɔrɔ cogo wɛrɛ (sɛbɛn)"
+msgid "maïs"
+msgstr "kaba"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Nombre de bœufs labour"
-msgstr "Cikɛ turaw hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de boeufs pour embouche"
-msgstr "Anbusi misiw hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de vaches laitières"
-msgstr "Cikɛda misimuso nɔnɔdila hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre des autres bovins"
-msgstr "Misi tɔw hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre assins"
-msgstr "Faliw hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de moutons pour embouche"
-msgstr "Anbusi sakaw hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre du reste des moutons"
-msgstr "Saka tɔw hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de chèvres"
-msgstr "Cikɛda baa hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Autre"
-msgstr "Dɔwɛrɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Motorisé"
-msgstr "Mansin tigi"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type A"
-msgstr "Kulu A"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type B"
-msgstr "Kulu B"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type C"
-msgstr "Kulu C"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type D"
-msgstr "Kulu D"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Caractéristiques de l'UPA"
-msgstr "CIKƐDA KƐ COGO"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Cartes des Champs"
-msgstr "JA WALAN"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Superficie des Cultures"
-msgstr "FƆRƆ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Besoins Planifiés"
-msgstr "BALO NƐBILALENW"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Cout de Productions"
-msgstr "MUSAKAW"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Production totales"
-msgstr "SƆRƆ KUNBA"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Rendement"
-msgstr "SƆRƆ LAKIKA"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Observations"
-msgstr "KƆLƆSILIW"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nom et prénom du chef de l'UPA"
-msgstr "Gatigi tɔgɔ n’a jamu"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nom du Village"
-msgstr "Dugu tɔgɔ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Superficie cultivée"
-msgstr "Forokɛnɛ sɛnɛta hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Membres actifs de l'UPA"
-msgstr "Cikɛda baara kaila mɔgɔ hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombres de charrues"
-msgstr "Siɛri daba hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Nombre de tracteurs"
-msgstr "Tɛrɛkitɛri hakɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Type de l'UPA"
-msgstr "Cikɛda bɛ kulu fɛ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Activité primaire de l'UPA"
-msgstr "Cikɛda baara fɔlɔ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Ratio actifs-terre cultivée"
-msgstr "Taari kelen baaralen do ni baarakɛ fanga hakɛ min ye"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Ratio boeufs labour-terre cultivée"
-msgstr "Taari kelen baaralen do ni cikɛ tura hakɛ min ye"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Ratio membres-terre cultivée"
-msgstr "Taari kelen sɛnɛ jɔlen do ni mɔgɔ hakɛ ye"
+msgid "patate douce"
+msgstr "woso"
 
 #. type=data_list
 msgctxt "data_list"
@@ -454,6 +194,71 @@ msgstr "Kalanso ba"
 
 #. type=data_list
 msgctxt "data_list"
+msgid "Supplémentation simple"
+msgstr "Farangali gansan"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Supplémentation améliorée"
+msgstr "Farangali ɲɛnaman"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Stabulation"
+msgstr "To yɔrɔ kelen balo"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Pâturage libre"
+msgstr "Baganmarayɔrɔ gansan"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Transhumance"
+msgstr "Tayɔrɔjan balo"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de bœufs labour"
+msgstr "Cikɛ turaw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de boeufs pour embouche"
+msgstr "Anbusi misiw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de vaches laitières"
+msgstr "Cikɛda misimuso nɔnɔdila hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre des autres bovins"
+msgstr "Misi tɔw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre assins"
+msgstr "Faliw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de moutons pour embouche"
+msgstr "Anbusi sakaw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre du reste des moutons"
+msgstr "Saka tɔw hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de chèvres"
+msgstr "Cikɛda baa hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
 msgid "Masculin"
 msgstr "Cɛ"
 
@@ -464,48 +269,33 @@ msgstr "Muso"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "0-15"
-msgstr "0-15"
+msgid "Quantité de son (sacs)"
+msgstr "Bu hakɛ (bɔrɛ)"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "16-25"
-msgstr "16-25"
+msgid "Quantité de tourteau (sacs)"
+msgstr "Turuto hakɛ (bɔrɛ)"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "26-35"
-msgstr "26-35"
+msgid "Quantité totale de residus (charretée)"
+msgstr "Ɲɔ kala hakɛ mumɛ (wotoro ɲɛ)"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "36-45"
-msgstr "36-45"
+msgid "Quantité totale de fane (sacs)"
+msgstr "Shɔ kala/bin jalen hakɛ mumɛ (kuru)"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "46-55"
-msgstr "46-55"
+msgid "Montant total pour les besoins animaux (drm)"
+msgstr "Waari ɲɛbila hakɛ bagan balo kama (drm)"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "56-60"
-msgstr "56-60"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "60+"
-msgstr "60+"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Oui"
-msgstr "Awo"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Non"
-msgstr "Ayi"
+msgid "Montant total pour les soins veterinaires (drm)"
+msgstr "Waari ɲɛbila hakɛ bagan furakɛli (drm)"
 
 #. type=data_list
 msgctxt "data_list"
@@ -534,8 +324,378 @@ msgstr "Kɔlɔsili te yi"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autres (à préciser) :"
-msgstr "Dɔwɛrɛ (a sɛbɛn) :"
+msgid "plat"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain plat"
+msgstr "Dalen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "incliné"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain incliné"
+msgstr "Jɛgɛlen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "escarpé"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Terrain escarpé"
+msgstr "Jɔlen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe coton 14-18-18"
+msgstr "sukubɛ-sukubɛ kɔɔri 14-18-18"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe cereales 15-15-15"
+msgstr "sukubɛ-sukubɛ suman 15-15-15"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "complexe cereales 17-17-17"
+msgstr "sukubɛ-sukubɛ suman 17-17-17"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "DAP"
+msgstr "Sɛgɛni fima mɔnikuru"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Urée"
+msgstr "Sɛgɛni jɛma"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre engrais"
+msgstr "Sɛgɛni wɛrɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Aucun apport d'engrais"
+msgstr "Sɛgɛni tɛ kɛ la"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence achétée"
+msgstr "Si san len"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence autoproduite"
+msgstr "Si bɔlen ye cikɛda ka salon sɛnɛ la"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre source (à préciser)"
+msgstr "Si sɔrɔ cogo wɛrɛ (sɛbɛn)"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Agriculture"
+msgstr "Sɛnɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Elevage"
+msgstr "Bagan mara"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Commerce"
+msgstr "Jago"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Maraichage"
+msgstr "Nakɔsɛnɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "traditionnelle"
+msgstr "ladala si kɔrɔlen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Traditionnelle"
+msgstr "Ladala si kɔrɔlen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "amelioree"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Semence certifiée"
+msgstr "Si sɛgɛsɛgɛlen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "hybride"
+msgstr "si wolosso"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Hybride"
+msgstr "Si wolosso"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Motorisé"
+msgstr "Mansin tigi"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type A"
+msgstr "Kulu A"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type B"
+msgstr "Kulu B"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type C"
+msgstr "Kulu C"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type D"
+msgstr "Kulu D"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nom et prénom du chef de l'UPA"
+msgstr "Gatigi tɔgɔ n’a jamu"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nom du Village"
+msgstr "Dugu tɔgɔ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Superficie cultivée"
+msgstr "Forokɛnɛ sɛnɛta hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Membres actifs de l'UPA"
+msgstr "Cikɛda baara kaila mɔgɔ hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombres de charrues"
+msgstr "Siɛri daba hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Nombre de tracteurs"
+msgstr "Tɛrɛkitɛri hakɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Type de l'UPA"
+msgstr "Cikɛda bɛ kulu fɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Activité primaire de l'UPA"
+msgstr "Cikɛda baara fɔlɔ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio actifs-terre cultivée"
+msgstr "Taari kelen baaralen do ni baarakɛ fanga hakɛ min ye"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio boeufs labour-terre cultivée"
+msgstr "Taari kelen baaralen do ni cikɛ tura hakɛ min ye"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Ratio membres-terre cultivée"
+msgstr "Taari kelen sɛnɛ jɔlen do ni mɔgɔ hakɛ ye"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "pauvre"
+msgstr "sɛngɛlen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Pauvre"
+msgstr "Sɛngɛlen"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "moyen"
+msgstr "camancɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Moyen"
+msgstr "Camancɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "fertile"
+msgstr "fangama"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Fertile"
+msgstr "Fangama"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Caractéristiques de l'UPA"
+msgstr "CIKƐDA KƐ COGO"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Cartes des Champs"
+msgstr "JA WALAN"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Superficie des Cultures"
+msgstr "FƆRƆ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Besoins Planifiés"
+msgstr "BALO NƐBILALENW"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Cout de Productions"
+msgstr "MUSAKAW"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Production totales"
+msgstr "SƆRƆ KUNBA"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Rendement"
+msgstr "SƆRƆ LAKIKA"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Observations"
+msgstr "KƆLƆSILIW"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Niébé"
+msgstr "Siɔ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre culture 1"
+msgstr "Sɛnɛfen wɛrɛ 1"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre culture 2"
+msgstr "Sɛnɛfen wɛrɛ 2"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "coton"
+msgstr "kɔɔri"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "mais"
+msgstr "kaba"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "mil"
+msgstr "sanŋɔ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "sorgho"
+msgstr "keniŋe"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "arachide"
+msgstr "tiga"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "fourrage"
+msgstr "bagan balow"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "fonio"
+msgstr "fini"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "riz"
+msgstr "malo"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "sesame"
+msgstr "bɛnɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "wouandzon"
+msgstr ""
+
+#. type=data_list
+msgctxt "data_list"
+msgid "bissap"
+msgstr "da"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Autre"
+msgstr "Dɔwɛrɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Mais"
+msgstr "Kaba"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Soja"
+msgstr "Soja"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sesame"
+msgstr "Bɛnɛ"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Sô den kêta"
+msgstr "Sô den kêta"
 
 #. type=data_list
 msgctxt "data_list"
@@ -564,18 +724,18 @@ msgstr "Tiga"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Niébé"
-msgstr "Siɔ"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Soja"
-msgstr "Soja"
-
-#. type=data_list
-msgctxt "data_list"
 msgid "Fourrage"
 msgstr "Bagan balow"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Oui"
+msgstr "Awo"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Non"
+msgstr "Ayi"
 
 #. type=data_list
 msgctxt "data_list"
@@ -609,1034 +769,8 @@ msgstr "Da"
 
 #. type=data_list
 msgctxt "data_list"
-msgid "Autre culture 1"
-msgstr "Sɛnɛfen wɛrɛ 1"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Autre culture 2"
-msgstr "Sɛnɛfen wɛrɛ 2"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Terrain plat"
-msgstr "Dalen"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Terrain incliné"
-msgstr "Jɛgɛlen"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Terrain escarpé"
-msgstr "Jɔlen"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité de son (sacs)"
-msgstr "Bu hakɛ (bɔrɛ)"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité de tourteau (sacs)"
-msgstr "Turuto hakɛ (bɔrɛ)"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité totale de residus (charretée)"
-msgstr "Ɲɔ kala hakɛ mumɛ (wotoro ɲɛ)"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Quantité totale de fane (sacs)"
-msgstr "Shɔ kala/bin jalen hakɛ mumɛ (kuru)"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Montant total pour les besoins animaux (drm)"
-msgstr "Waari ɲɛbila hakɛ bagan balo kama (drm)"
-
-#. type=data_list
-msgctxt "data_list"
-msgid "Montant total pour les soins veterinaires (drm)"
-msgstr "Waari ɲɛbila hakɛ bagan furakɛli (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "Placez le code QR face à la caméra pour charger vos informations."
-msgstr "Kamera jɔ kunafoni sɛbɛ ka."
-
-#. type=global
-msgctxt "global"
-msgid "ANNEE DE LA CAMPAGNE AGRICOLE"
-msgstr "SAN SAMIƝƐ"
-
-#. type=global
-msgctxt "global"
-msgid "La réponse doit être 2023 ou supérieur."
-msgstr "Jaabi ka kan ka kɛ san 2023 walima o kɔfɛ."
-
-#. type=global
-#. The string @fields.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Le nombre de sacs doit être inférieur ou égal à @fields.besoin_cereale_exploitation"
-msgstr "Bɔrɛ hakɛ kan ka ka dogoya wali ka ben @fields.besoin_cereale_exploitation ye"
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit du rendement sur les trois saisons passées"
-msgstr "Samiɲε saba tɛmɛlen bɛrɛ kɛɲɛ kodo"
-
-#. type=global
-msgctxt "global"
-msgid "Mettez une valeur supérieure à 0"
-msgstr "Hakɛ min ka cian ni fu (0) ye ka yɛlɛ"
-
-#. type=global
-msgctxt "global"
-msgid "**PLANIFICATION**"
-msgstr "**BOLODALI**"
-
-#. type=global
-msgctxt "global"
-msgid "\"Dans le contexte du sahel, où les populations rurales cultivent et consomment principales les céreales (mil, sorgho, maïs et riz). Il est important de connaitre le besoin annuel en denrées alimentaires de l'UPA avant la saison de production et d'allouer assez de superficies à la production des céréales. \n"
-"Ce formulaire a pour but d'aider votre UPA à connaitre ses besoins en céréales et d'allouer assez de superficie à la production de céréales au cours de la saison hivernale pour satisfaire les besoins.\""
-msgstr "Sahel kɔnɔ, togodalamɔgɔw bɛ ɲɔw sɛnɛ (i na fɔ kaba, saɲɔ, kɛniŋe ni malo) mɔgɔw balo kama. A nafa ka bon ka cikɛda ka san balo hakɛ dɔn ka'a ɲɛbila sanni samiɲɛ ka daminɛ, ani ka kɛnɛ caman sɛnɛ suman ɲɔw la samiɲɛ kɔnɔ. \n"
-"Nin sɛbɛn fura in kun ye ka cikɛda dɛmɛ ka san balo ɲɛbilata hakɛ dɔn ani ka kɛnɛ caman sɛnɛ suman ɲɔw la samiɲɛ daminɛ la walasa ka cikɛda ka balo ko nɔgɔya."
-
-#. type=global
-msgctxt "global"
-msgid "**NOTE APPROCHE BESOIN**"
-msgstr "**KƆLƆSI ƝƐNABƆLI MAGO**"
-
-#. type=global
-msgctxt "global"
-msgid "Pour bien planifier les besoins alimentaires de l’UPA, on conseille de prévoir trois(3) sacs de céréales par personne pour une année."
-msgstr "Walasa ka balo ko ɲεsigi, a ka ɲi ka suman borɛ saba (3) ɲɛbila mɔgɔ kelen balo kama san kɔnɔ."
-
-#. type=global
-msgctxt "global"
-msgid "Cette quantité peut couvrir l’alimentation d’une personne pendant les douze mois, avec une petite réserve en cas d’imprévu. Pour connaître le besoin total, on multiplie donc trois sacs par le nombre de personnes qui seront nourries avec les récoltes de la prochaine campagne agricole. Ensuite, cette quantité totale est partagée entre les quatre céréales selon les habitudes alimentaires de l’UPA. Enfin, on calcule la superficie à cultiver pour chaque céréale à partir du rendement moyen obtenu habituellement dans l’UPA."
-msgstr "O bɔrɛ 3 ka can ni mɔgɔ kelen ka balo hakɛ ye kalo 12 kɔnɔ, ŋa a bɛ cikeda dɛmɛ ka balo ko balalen ɲɛnabɔ. Suman bɔrε 3 bε sigiyɔrɔ ma mɔgɔ hakε minnu ka balo ŋlolendo samiɲε nata sεnε sɔrɔ la. O kɔ fε, suman bɔrɔ hakε mumε bε tila suman sεnεfen 4 ni ɲɔgon cε ka ben ni uw dunli cogoya ye cikεda fε. Laban la, kεnε hakε sεnεta sumanw la jate bεbo ka ben ni cikεda ka sumanw sɔrɔ bεrε kεɲε ma."
-
-#. type=global
-msgctxt "global"
-msgid "**PREVISIONS DES PERSONNES A NOURRIR**"
-msgstr "**MƆGƆ  HAKƐ BALO TAW ƝƐBILA**"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de personnes à nourrir dans votre UPA à partir des récoltes de la saision hivernale prochaine:"
-msgstr "Mɔgɔ hakɛ minnu bɛ na balo cikɛda fɛ a ka samiɲɛ nata ɲɔw sɛnɛ sɔrɔ la di:"
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit du nombre de personnes (adultes et enfants) dont l'alimentation sera assurée sur 12 mois, à partir des récoltés en octobre de cette année."
-msgstr "O ye mɔgɔ hakɛ ye (kɔrɔbalenw ni denmisɛnw) cikɛda bɛ minnu balo kalo 12 kɔnɔ, k’a daminɛ ɲinan ɔkutɔburu kalo la."
-
-#. type=global
-msgctxt "global"
-msgid "**PREVISIONS**"
-msgstr "**BALO TAW ƝƐBILA**"
-
-#. type=global
-#. The string @fields.personnes_nourrir should not be translated.
-msgctxt "global"
-msgid "Avec @fields.personnes_nourrir personnes à nourrir à partir des récoltes prochaines,l'UPA doit prévoire :"
-msgstr "Mɔgɔ @fields.personnes_nourrir balo kama samiɲɛ nata ɲɔw sɛnɛ sɔrɔ la, cikɛda ka kan ka: "
-
-#. type=global
-#. The string @local.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "@local.besoin_cereale_exploitation sacs de céréales"
-msgstr "bɔrɛ @local.besoin_cereale_exploitation ɲɛbila balo kama."
-
-#. type=global
-#. The string @local.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Les @local.besoin_cereale_exploitation sacs de céréales couvrent géneralement les besoins alimentaire (prevus ou non).\""
-msgstr "Bakuruba la, bɔrɛ @local.besoin_cereale_exploitation in bɛ se ka cikɛda balo bɛɛ bɔ (ɲɛbilalen ni ɲɛbila bali)"
-
-#. type=global
-msgctxt "global"
-msgid "REPARTITION DES BESOINS EN CEREALES"
-msgstr "ƝƆW HAKƐ ƝƐBILATA TILATILALI"
-
-#. type=global
-#. The string (@fields.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Répartition de la quantité totale de céréales nécéssaires (@fields.besoin_cereale_exploitation sacs) entre le maïs, mil, sorgho et riz en fonction de l'importance de chacune dans la consommation de votre UPA."
-msgstr "Ɲɔw hakɛ mumɛ (bɔrɛ @fields.besoin_cereale_exploitation) tilatilali kaba, saɲɔ, keniŋe ni malo cɛ ka kɛɲɛ ni u kelen-kelen jɔ yɔrɔ ye cikɛda mɔgɔ ka balo la."
-
-#. type=global
-#. The string @fields.besoin_cereale_exploitation should not be translated.
-msgctxt "global"
-msgid "Attention: le cumul des sacs des quatre types de céréales doit être égal aux besoins de céréales de l'exploitation de @fields.besoin_cereale_exploitation sacs"
-msgstr "Janto: Nin ɲɔw sɛnɛfɛn ninnu saba bɔrɛ hakɛw dalajɛli ka kan ka bɛn bɔrɛ @fields.besoin_cereale_exploitation mago hakɛ ma"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de maïs à prévoir"
-msgstr "Kaba bɔrɛ ɲɛbilata hakɛ di"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de mil à prévoir"
-msgstr "Saɲɔ bɔrɛ ɲɛbilata hakɛ di"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de sorgho à prévoir"
-msgstr "Keniŋe bɔrɛ ɲɛbilata hakɛ di"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nombre de sacs de riz à prévoir"
-msgstr "Malo bɔrɛ ɲɛbilata hakɛ di"
-
-#. type=global
-#. The string **@local.sac_cereales should not be translated.
-msgctxt "global"
-msgid "Le cumul de la repartition des besoins entre les quatre céréales est: **@local.sac_cereales sacs**"
-msgstr "Nin dalajɛlen hakɛ ye sumanw ɲesigilen tilalen ye sɛnɛfɛn naani ni ɲɔgɔn cɛ: bɔrɛ @local.sac_cereales"
-
-#. type=global
-#. The following strings should not be translated: 
-#.      (@local.sac_cereales
-#.      (@fields.besoin_cereale_exploitation
-msgctxt "global"
-msgid "CORRECT:  le cumul (@local.sac_cereales sacs) est égale au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr "KAYI: dalajɛlen (bɔrɛ @local.sac_cereales) bɛ bɛn cikɛda balo mago hakɛ ma (bɔrɛ @fields.besoin_cereale_exploitation)"
-
-#. type=global
-#. The following strings should not be translated: 
-#.      (@local.sac_cereales
-#.      (@fields.besoin_cereale_exploitation
-msgctxt "global"
-msgid "SUPERIEUR: le cumul (@local.sac_cereales sacs)  est supérieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr "CAMAN: dalajɛlen (bɔrɛ @local.sac_cereales) ka can ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
-
-#. type=global
-#. The string @local.sac_cereales_diff should not be translated.
-msgctxt "global"
-msgid "Diminuez le nombre de @local.sac_cereales_diff sac (s)"
-msgstr "Hakɛ dɔgɔya ni bɔrɛ @local.sac_cereales_diff ye"
-
-#. type=global
-#. The following strings should not be translated: 
-#.      @local.sac_cereales
-#.      (@fields.besoin_cereale_exploitation
-msgctxt "global"
-msgid "INFERIEUR: le cumul @local.sac_cereales sacs)  est inférieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
-msgstr "DƆGƆMA: dalajɛlen (bɔrɛ @local.sac_cereales) ka dɔgɔ ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
-
-#. type=global
-#. The string @local.sac_cereales_diff should not be translated.
-msgctxt "global"
-msgid "Augmentez le nombre de @local.sac_cereales_diff sac (s)"
-msgstr "Hakɛ caya ni bɔrɛ @local.sac_cereales_diff ye"
-
-#. type=global
-msgctxt "global"
-msgid "RENDEMENTS MOYENS DE VOTRE UPA"
-msgstr "CIKƐDA KA SƆRƆ LAKIKA BƐRƐ KƐƝƐLEN"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du maïs de votre exploitation (sac de 100 kg/ha)"
-msgstr "Cikɛda ka kaba sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du mil de votre exploitation (sac de 100 kg/ha)"
-msgstr "Cikɛda ka saɲɔ sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du sorgho de votre exploitation (sac de 100kg/ha)"
-msgstr "Cikɛda ka keniŋe sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le rendement moyen du riz de votre exploitation (sac de 100kg/ha)"
-msgstr "Cikɛda ka malo sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
-
-#. type=global
-msgctxt "global"
-msgid "SUPERFICIES DES CEREALES A CULTIVIER"
-msgstr "ƝƆW SƐNƐTAW KƐNƐW"
-
-#. type=global
-msgctxt "global"
-msgid "Les supperficies prévisionnelles sont calculées en fonction du rendement moyen des céréales (maïs, mil, sorgho et riz) de votre UPA."
-msgstr "Kɛnɛ ɲɛbilata hakɛ jate bɛ minɛ ni ɲɔw (kaba, saɲɔ, keniŋe ani Malo) cikɛda ka sɔrɔ lakika bɛrɛ kɛɲɛlen ye."
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Maïs"
-msgstr "Kaba sɛnɛta kɛnɛ hakɛ"
-
-#. type=global
-#. The string @fields.rend_moyen_mais should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_mais sac de 100kg/ha"
-msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_mais taari la"
-
-#. type=global
-#. The string @fields.sac_mais should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_mais sacs de maïs est:"
-msgstr "Kaba bɔrɛ @fields.sac_mais bɛ se ka sɔrɔ kɛnɛ hakɛ: "
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Mil"
-msgstr "Saɲɔ sɛnɛta kɛnɛ hakɛ"
-
-#. type=global
-#. The string @fields.rend_moyen_mil should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_mil sac de 100kg/ha"
-msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_mil taari la"
-
-#. type=global
-#. The string @fields.sac_mil should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_mil sacs de mil est:"
-msgstr "Saɲɔ bɔrɛ @fields.sac_mil bɛ se ka sɔrɔ kɛnɛ hakɛ:"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Sorgho"
-msgstr "Keniŋe sɛnɛta kɛnɛ hakɛ"
-
-#. type=global
-#. The string @fields.rend_moyen_sorgho should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_sorgho sac de 100kg/ha"
-msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_sorgho taari la"
-
-#. type=global
-#. The string @fields.sac_sorgho should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_sorgho sacs de sorgho est:"
-msgstr "Keniŋe bɔrɛ @fields.sac_sorgho bɛ se ka sɔrɔ kɛnɛ hakɛ:"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie à cultiver pour le Riz"
-msgstr "Malo sɛnɛta kɛnɛ hakɛ"
-
-#. type=global
-#. The string @fields.rend_moyen_riz should not be translated.
-msgctxt "global"
-msgid "Rendement moyen: @fields.rend_moyen_riz sac de 100kg/ha"
-msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_riz taari la"
-
-#. type=global
-#. The string @fields.sac_riz should not be translated.
-msgctxt "global"
-msgid "La superficie pour @fields.sac_riz sacs de riz est:"
-msgstr "Malo bɔrɛ @fields.sac_riz bɛ se ka sɔrɔ kɛnɛ hakɛ:"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie totale de maïs, mil, sorgho et riz"
-msgstr "Kaba, saɲɔ, keniŋe ni malo kɛnɛw dalajɛlen"
-
-#. type=global
-msgctxt "global"
-msgid "La superficie cumulée de maïs, mil, sorgho et riz est:"
-msgstr "Kaba, saɲɔ, keniŋe ni malo kɛnɛw dalajɛlen ye:"
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS SUR LA PREVISION DE L'ALIMENTATION HUMAINE DE L'UPA"
-msgstr "KƆLCSILIW CIKƐDA MƆGƆ BOLO ƝƐBILALI KAN"
-
-#. type=global
-msgctxt "global"
-msgid "Partagez vos appréciations, observations ou suggestions d'amélioration sur le formulaire par audio"
-msgstr "I ka hakililaw, jateminɛw walima kɔlɔsiliw di nin sɛbɛnfura kan kumakan fɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Les autres formulaires de planification qui complètent ce formulaire sont:\n"
-"-***Alimentation animale***;\n"
-"-***Depenses de l'UPA***;\n"
-"-***Fumure organique***.\n"
-"======= MERCI========"
-msgstr "Bolodali sɛbɛnfura wɛrɛ minnu bɛ nin sɛbɛnfura in dafa ye:\n"
-"-***Cikɛda baganw ka balo***;\n"
-"-***Cikɛda nɔgɔfin ko dugukolo ɲɛnamayali kama***;\n"
-"-***Cikɛda ka san musaka ɲɛbilataw***.\n"
-"======= I NI CE========"
-
-#. type=global
-msgctxt "global"
-msgid "Il est très important pour l’UPA d’enregistrer et de sauvegarder les informations relatives aux quantités et aux coûts des intrants et des services utilisés au cours de l’itinéraire technique des cultures, en utilisant un outil approprié tel que le téléphone.\n\n"
-"Ce formulaire permet de renseigner :\n"
-"- les quantités totales des intrants achetés ;\n"
-"- les coûts des intrants ;\n"
-"- les coûts des opérations et services payés ;\n\n"
-"pour la superficie totale allouée à une culture par l’UPA durant la période de post-semis.\n\n"
-"Après la saisie de toutes les informations pour l’ensemble des cultures, le montant total de l’investissement consenti durant la période de post-semis sera automatiquement généré par le téléphone, à partir des données collectées. Cela permettra d’aider à la prise de décision de l’UPA.\n\n"
-"Il est donc essentiel de renseigner correctement les quantités et les coûts afin d’obtenir des informations fiables pour une meilleure prise de décision.\n\n"
-"Ce formulaire permet également de renseigner les constats et observations sur une culture durant la période de post-semis.\n\n"
-"Ces informations seront enregistrées et accessibles ultérieurement afin de faciliter la prise de décision dans le futur."
-msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
-"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
-
-#. type=global
-msgctxt "global"
-msgid "1. SARCLAGE"
-msgstr "1. YUGUBALI"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie sarclée par prestation (Ha)"
-msgstr "Foro yugubali sarala (taari)"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 aucune prestation de sarclage*"
-msgstr "*Fu (0) sɛbɛ ni yugubali makɛ sarala*"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 aucun apport de NPK*"
-msgstr "*Fu (0) sɛbɛ ni nɔgɔfin ma do*"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun apport d'urée*"
-msgstr "*Fu (0) sɛbɛ ni sɛgɛnin ma do*"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun herbicide*"
-msgstr "*Fu (0) sɛbɛ ni bin fagalan ma do*"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun insecticide*"
-msgstr "*Fu (0) sɛbɛ ni bagaji ma do*"
-
-#. type=global
-msgctxt "global"
-msgid "2. DÉSHERBAGE"
-msgstr "2. SIƝƐLI"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie désherbée par prestation (Ha)"
-msgstr "Siɲɛli kɛlen sarala hakɛ (taari)"
-
-#. type=global
-msgctxt "global"
-msgid "3. BUTTAGE"
-msgstr "3. KƆRƆBARILI"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie buttée par prestation (Ha)"
-msgstr "Kɔrɔbarili kɛlen sarala kɛnɛ hakɛ (taari)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût total prestation de buttage (drm)"
-msgstr "Kɔrɔbarili kɛlen sara la sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "1. APPORT NPK"
-msgstr "1. NƆGƆFIN DON"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité NPK (Sacs de 50kg)"
-msgstr "Sεgεni sukubε-sukubε ni fima donnen hakɛ (50 bɔrɛ)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût total NPK (drm)"
-msgstr "Sεgεni sukubε-sukubε ni fima sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "2. APPORT URÉE"
-msgstr "2. SƐGƐNIN DON"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité Urée (Sacs de 50kg)"
-msgstr "Sɛgɛni jɛma donnen hakɛ (50 bɔrɛ)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût total Urée (drm)"
-msgstr "Sɛgɛni jɛma donnen sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "1. HERBICIDAGE"
-msgstr "1. BIN FAGALAN"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité Herbicide utilisée post-levé (flacon)"
-msgstr "Binkɔrɔ fagalan donnen hakɛ (bidɔnni)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût herbicide post-levée (drm)"
-msgstr "Binkɔrɔ fagalan donnen sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "2. INSECTICIDAGE"
-msgstr "2. BAGAJI DON"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité Insecticide (flacon)"
-msgstr "Bagaji donnen hakɛ (bidɔnni)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût total Insecticide (drm)"
-msgstr "Bagaji sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "4. AUTRES COÛTS AU POST-SEMIS"
-msgstr "4. MUSAKA WƐRƐ DANNI KOFƐ"
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom(s) d'autre(s) coût(s)"
-msgstr "Musaka wɛrɛw tɔgɔw sɛbɛn"
-
-#. type=global
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur"
-msgstr "I ka kɔlɔsili di cogoya ta"
-
-#. type=global
-msgctxt "global"
-msgid "Partagez vos suggestions ou difficultés rencontrées."
-msgstr "Aw ye aw ka hakilinaw walima aw la gɛlɛya fɔ."
-
-#. type=global
-msgctxt "global"
-msgid "TOTAL INVESTI"
-msgstr "MUSAKA MUMƐ"
-
-#. type=global
-#. The string @field.nom_autre_cout_postsemis should not be translated.
-msgctxt "global"
-msgid "Donnnez le montant coût (s) autre (s) @field.nom_autre_cout_postsemis"
-msgstr "@field.nom_autre_cout_postsemis musaka hakɛ di"
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS PERIODE DE POST-SEMIS"
-msgstr "KƆLƆSILIW DANNI KOFƐ"
-
-#. type=global
-msgctxt "global"
-msgid "Les autres formulaires de suivi qui completent ce formulaire sont:\n"
-"-***récoltre***.\n"
-"======= MERCI========"
-msgstr "Nɔminɛli sɛbɛnfura wɛrɛ minnu bɛ nin dafa ye:\n"
-"-*** bɔli waati***.\n"
-"======= I NI CE========"
-
-#. type=global
-msgctxt "global"
-msgid "Il est très important pour l'UPA d'enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et services utilisés au cours de l'itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n\n"
-"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi des opérations et services payés pour la superficie totale allouée à une culture faite par l'UPA sur la période de semis.\n\n"
-"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l'investissement consenti durant la période de semis sera automatiquement généré par le téléphone à partir des informations collectées sur les coûts pour aider la prise de decision de l'UPA.\n\n"
-"Ainsi, il est important de renseigner correctement les quantités et les coûts pour obtenir et utiliser des informations justes dans la prise de décision.\n\n"
-"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis.\n\n"
-"Ces informations seront accessibles à l'UPA pour faciliter la prise de décision dans le futur."
-msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
-"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
-
-#. type=global
-msgctxt "global"
-msgid "Les autres formulaires de suivi qui completent ce formulaire sont:\n"
-"-*** post-semis***;\n"
-"-***récoltre***.\n"
-"======= MERCI========"
-msgstr "Nɔminɛli sɛbɛnfura wɛrɛ minnu bɛ nin dafa ye:\n"
-"-***danni kɔfɛ ***;\n"
-"-***bɔli waati***.\n"
-"======= I NI CE========"
-
-#. type=global
-msgctxt "global"
-msgid "Saisissez l'année de la campagne agricole"
-msgstr "Sɛnɛ kanpaɲi san sugandi"
-
-#. type=global
-msgctxt "global"
-msgid "1. Sélectionnez vos culture(s) principales"
-msgstr "1. Cikɛda ka sɛnɛfen jɔnjɔn kɛlenw ta\n"
-
-#. type=global
-msgctxt "global"
-msgid "*Les cultures principales sont des cultures dominantes faites par l'UPA sur des grandes superficies avec plus d'investissement en main d'oeuvre et intrants*"
-msgstr "*Sɛnɛfɛn jɔnjɔn ye sɛnɛfɛn kunbabaw ye minnu foro kɛnɛ ka bon ani u baara ni musakaw.*"
-
-#. type=global
-msgctxt "global"
-msgid "2. Sélectionnez les cultures secondaires"
-msgstr "2. Cikɛda ka sɛnɛfɛn dafalan kɛlenw ta"
-
-#. type=global
-msgctxt "global"
-msgid "*Les cultures secondaires sont des cultures faites l'UPA de manière complementaire avec moins d'investissement en main d'oeuvre et intrants*"
-msgstr "*Sɛnɛfɛn dafalanw ye sɛnɛfɛnw ye minnu foro kɛnɛ ka dɔgɔ ani u baara ni musakaw.*"
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture primaire 1"
-msgstr "Sɛnɛfen wɛrɛ fɔlɔ tɔgɔ sɛbɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture primaire 2"
-msgstr "Sɛnɛfen wɛrɛ filana tɔgɔ sɛbɛ"
-
-#. type=global
-msgctxt "global"
-msgid "*Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus*"
-msgstr "*Sɛnɛfen wɛrɛ kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ*"
-
-#. type=global
-msgctxt "global"
-msgid "*La réponse est obligatoire, aucune valeur n'a été donnée!*"
-msgstr "*Jabi wajibiyalen do, hakɛ ma di!*"
-
-#. type=global
-msgctxt "global"
-msgid "La valeur doit être supérieure à 0. Si erreur, retournez décocher la culture."
-msgstr "Djabi ka kan ka tɛmɛ 0 kan.Ni fili dɔ kɛra, aw bɛ sɛnɛfɛn sugandi len. bɔ."
-
-#. type=global
-msgctxt "global"
-msgid "*Rappel : 1 drm = 5 FCFA*"
-msgstr "*Hakili jigi : 1 dram = 5 FCFA*"
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures ci-dessus"
-msgstr "Sɛnɛfen wɛrɛ kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus"
-msgstr "Sɛnɛfen wɛrɛ kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
-
-#. type=global
-msgctxt "global"
-msgid "*Cette culture existe déjà dans la liste standard ou est identique à la première !*"
-msgstr "*Nin sɛnɛfɛn in bɛ standard list kɔnɔ kaban!*"
-
-#. type=global
-msgctxt "global"
-msgid "*Culture déjà utilisée ou invalide !*"
-msgstr "*Nin sɛnɛfɛn in sugandi len do kaban walima a tɛ baara la!*"
-
-#. type=global
-msgctxt "global"
-msgid "Coût bloqué à 0 car aucune fumure organique apportée"
-msgstr "Musaka sigilen bɛ 0 kan ba nɔgɔfin ma fara a kan"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune chaux*"
-msgstr "*Fu (0) sɛbɛ ni faranɔgɔ ma do*"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun PNT*"
-msgstr "*Fu (0) sɛbɛ ni burɛmunɔgɔ ma do*"
-
-#. type=global
-msgctxt "global"
-msgid "Coût bloqué à 0 car aucun PNT/PNG apporté"
-msgstr "Musaka ye fu 0 ye, burɛmunɔgɔ ma do"
-
-#. type=global
-msgctxt "global"
-msgid "Coût bloqué à 0 car aucun labour par prestation"
-msgstr "Musaka yeh fu 0 yeh sabu Laburu sara sɔngɔ teyi"
-
-#. type=global
-msgctxt "global"
-msgid "*La quantité de semence achetée de l'ensemble des parcelles*"
-msgstr "*Kɛnɛw bɛ dannisi faralen ɲɔgɔn ka*"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune semence achétée*"
-msgstr "*Fu (0) sɛbɛ ni dannisi ma san"
-
-#. type=global
-msgctxt "global"
-msgid "La reponse doit être 0"
-msgstr "Jabi ka kan kɛ 0 ye"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucun herbicide pré-levé*"
-msgstr "*Fu (0) sɛbɛ ni  binnagasi kɔli ma do*"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie totale (ha)"
-msgstr "kɛnɛ hakɛ (taari)"
-
-#. type=global
-msgctxt "global"
-msgid "APPORT FUMURE ORGANIQUE"
-msgstr "NƆGƆFIN"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité de fumure organique (charretée)"
-msgstr "Nɔgɔfin hakɛ (wotoro)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût transport de fumure organique (drm)"
-msgstr "Nɔgɔfin donisara (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "APPORT CHAUX AGRICOLE"
-msgstr "LASO (FARANƆGƆ)"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité chaux (sac)"
-msgstr "Faranɔgɔ hakɛ (bɔrɛ)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût chaux (drm)"
-msgstr "Faranɔgɔ sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "APPORT PNT/PNG"
-msgstr "BURƐMUNƆGƆ"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité PNT/PNG (sac)"
-msgstr "Burɛmunɔgɔ hakɛ (bɔrɛ)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût PNT/PNG (drm)"
-msgstr "Burɛmunɔgɔ sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "LABOUR PAR PRESTATION"
-msgstr "KƐNƐ LABURULEN SARA LA"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie labourée par prestation (ha)"
-msgstr "Kɛnɛ hakɛ laburulen sara la (taari)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût labour par prestation (drm)"
-msgstr "Laburu sara sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "SEMIS"
-msgstr "DANNI"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité de semence achetée (kg)"
-msgstr "Danni si hakɛ san len (kilo)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût semence (drm)"
-msgstr "Danni si sannen sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "HERBICIDAGE PRE-LEVEE"
-msgstr "BINNAGASI KƆLI"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité herbicide pré-levé (flacon)"
-msgstr "Binnagasi kɔli donnen hakɛ (bidɔnni)"
-
-#. type=global
-msgctxt "global"
-msgid "Coût herbicide pré-levé (drm)"
-msgstr "Binnagasi kɔli donnen sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "AUTRE COÛT AU SEMIS"
-msgstr "MUSAKA WƐRƐE DANNI WATI"
-
-#. type=global
-msgctxt "global"
-msgid "Indiquez s'il y a d'autre(s) coût(s) non renseigné(s)"
-msgstr "A jira ni musaka wɛrɛw bɛ yen minnu ma fɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Y a-t-il d'autres coûts liés aux semis ?"
-msgstr "A jiran ni musaka wɛrɛw beyi danni wati minnu ma ta jate fɛ?"
-
-#. type=global
-msgctxt "global"
-msgid "Coûts des intrants & services SEMIS (drm)"
-msgstr "kɛfenw ni ciw musaka DANNI WATI"
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur: @field.active_culture_name"
-msgstr "I ka kɔlɔsili, @field.active_culture_name kan, di cogoya ta"
-
-#. type=global
-msgctxt "global"
-msgid "Total Investi (Toutes Cultures)"
-msgstr "Sɛnɛfɛn bɛɛ ka musaka lajɛlen"
-
-#. type=global
-msgctxt "global"
-msgid "Le coût total des opérations SEMIS des cultures"
-msgstr "Musaka mumɛ DANNI WATI sɛnɛfen jɔnjɔn kɛ lenw ka"
-
-#. type=global
-#. The string @field.nom_autre_cout_semis should not be translated.
-msgctxt "global"
-msgid "Donnez le montant coût (s) autre (s) @field.nom_autre_cout_semis"
-msgstr "@field.nom_autre_cout_semis musaka hakɛ di"
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture secondaire 1"
-msgstr "Sɛnɛfen wɛrɛ 1 kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Ecrivez le nom de l'autre culture secondaire 2"
-msgstr "Sɛnɛfen wɛrɛ 2 kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Superficie cumulée de toutes les parcelles de @field.active_culture_name"
-msgstr "*@field.active_culture_name kɛnɛ mumɛ*\n"
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS PERIODE DE SEMIS"
-msgstr "KƆLƆSILIW DANNI WAATI"
-
-#. type=global
-msgctxt "global"
-msgid "Choisissez l'année:"
-msgstr "San sugandi:"
-
-#. type=global
-msgctxt "global"
-msgid "Aucune information trouvée pour cette année."
-msgstr "Kunnafoni si ma Sɔrɔ ni san kɔnɔ."
-
-#. type=global
-msgctxt "global"
-msgid "**Superficie totale**"
-msgstr "**Forokɛnɛ mumɛ**"
-
-#. type=global
-msgctxt "global"
-msgid "Besoins planifiés des humains"
-msgstr "Balo ɲɛbilalen"
-
-#. type=global
-msgctxt "global"
-msgid "Nombre de personnes à nourrir de l'UPA"
-msgstr "Cikɛda mɔgɔ hakɛ balo ta ɲɛbilalen"
-
-#. type=global
-msgctxt "global"
-msgid "Besoins en céréales de l'UPA (sacs)"
-msgstr "Suman hakɛ ɲɛbilalen balo kama (bɔrɛ)"
-
-#. type=global
-msgctxt "global"
-msgid "Besoins planifiés des animaux"
-msgstr "Bagan balo ɲɛbilalen"
-
-#. type=global
-msgctxt "global"
-msgid "Quantité totale de son et tourteau (sacs)"
-msgstr "Turuto ni bu hakɛ mumɛ (bɔrɛ)"
-
-#. type=global
-msgctxt "global"
-msgid "Veuillez sélectionner une année!"
-msgstr "San sugandi!"
-
-#. type=global
-msgctxt "global"
-msgid "Post semis"
-msgstr "DANNI KOFƐ"
-
-#. type=global
-msgctxt "global"
-msgid "Montant total des dépenses effectuées"
-msgstr "Musaka mumɛ minu kaira"
-
-#. type=global
-msgctxt "global"
-msgid "Frais de transport"
-msgstr "Tolinɔgɔ donisara"
-
-#. type=global
-msgctxt "global"
-msgid "Coût du labour"
-msgstr "Laburu sara sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût du buttage"
-msgstr "Faranɔgɔ sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût des semences achetées"
-msgstr "Dannisi sannen sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût du désherbage"
-msgstr "Binnagasi kɔli donnen sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût du sarclage"
-msgstr "Siɲɛli sarala sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût des engrais"
-msgstr "Nɔgɔfin mɔninkuru sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût de l’herbicide"
-msgstr "Binnagasi donnen sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût de la récolte"
-msgstr "Forobɔli sara sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Coût du battage"
-msgstr "Sɛgɛnin donnen sɔngɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Suivant"
-msgstr "ɲɛfɛta"
-
-#. type=global
-msgctxt "global"
-msgid "Retour"
-msgstr "Segin kɔfɛ"
-
-#. type=global
-#. The string **@item.type_sol** should not be translated.
-msgctxt "global"
-msgid "Type de sol: **@item.type_sol**"
-msgstr "Dugu kolo suguya: **@item.type_sol**"
-
-#. type=global
-#. The string **@item.pente** should not be translated.
-msgctxt "global"
-msgid "Pente du sol: **@item.pente**"
-msgstr "Kɛnɛ fɛcɛ cogo: **@item.pente**"
-
-#. type=global
-#. The string **@item.superficie_total** should not be translated.
-msgctxt "global"
-msgid "Superficie totale: **@item.superficie_total**"
-msgstr "Forokɛnɛ mumɛ: **@item.superficie_total**"
-
-#. type=global
-msgctxt "global"
-msgid "Afficher les parcelles du champ"
-msgstr "Foro Kɛnɛ tigɛlen yɔrɔw jira"
-
-#. type=global
-msgctxt "global"
-msgid "**Choisissez la parcelle à afficher:**"
-msgstr "**Foro Kɛnɛ tigɛlen sugandi**"
-
-#. type=global
-#. The string @local.selected_numero_parcelle should not be translated.
-msgctxt "global"
-msgid "Parcelle N @local.selected_numero_parcelle"
-msgstr "Kɛnɛ N @local.selected_numero_parcelle"
-
-#. type=global
-#. The string **@item.fertilite** should not be translated.
-msgctxt "global"
-msgid "Fertilite du sol: **@item.fertilite**"
-msgstr "Dugu kolo fanga: **@item.fertilite**"
-
-#. type=global
-#. The string **@item.nombre_arbre** should not be translated.
-msgctxt "global"
-msgid "Nombre d'arbres: **@item.nombre_arbre**"
-msgstr "Jiri sun hakɛ: **@item.nombre_arbre**"
-
-#. type=global
-#. The string **@item.superficie_measuree** should not be translated.
-msgctxt "global"
-msgid "Superficie: **@item.superficie_measuree**"
-msgstr "Kɛnɛ hakɛ: **@item.superficie_measuree**"
-
-#. type=global
-#. The string **@item.crop_id** should not be translated.
-msgctxt "global"
-msgid "Culture primaire: **@item.crop_id**"
-msgstr "Sɛnɛfɛn jɔnjɔn: **@item.crop_id**"
-
-#. type=global
-#. The string **@item.nom_variete_culture** should not be translated.
-msgctxt "global"
-msgid "Nom de la varieté: **@item.nom_variete_culture**"
-msgstr "Si tɔgɔ: **@item.nom_variete_culture**"
-
-#. type=global
-#. The string **@item.type_variete_culture** should not be translated.
-msgctxt "global"
-msgid "Type de la varieté: **@item.type_variete_culture**"
-msgstr "Si suguya: **@item.type_variete_culture**"
+msgid "Autres (à préciser) :"
+msgstr "Dɔwɛrɛ (a sɛbɛn) :"
 
 #. type=global
 msgctxt "global"
@@ -1646,14 +780,14 @@ msgid "Ce formulaire aide l’UPA à planifier, en début de saison agricole, le
 "Ces informations aident l’UPA à mieux préparer la mobilisation des ressources financières et à prendre de meilleures décisions.\n\n"
 "Le formulaire permet aussi d’enregistrer des constats et observations utiles pour la planification future."
 msgstr "Nin sɛbɛnfura bɛ cikɛda dɛmɛ ka se ka sɛnɛfenw bolodali kɛ samiɲɛ daminɛ la, ka kɛfennw sarataw ni ci baaraw hakɛ ani u musakaw ɲɛbila.\n"
-"A bɛ cikɛda dɛmɛ ka musakaw mumɛ jateminɛ kɛfenw and ci baaraw, sɛnɛfen  sɛnɛta kelen-kelen kɛnɛ kun ka, ani sɛnɛfenw bɛɛ lajɛlen faralen ɲɔgon kan.\n"
+"A bɛ cikɛda dɛmɛ ka musakaw mumɛ jateminɛ kɛfenw and ci baaraw, sɛnɛfen sɛnɛta kelen-kelen kɛnɛ kun ka, ani sɛnɛfenw bɛɛ lajɛlen faralen ɲɔgon kan.\n"
 "A yɛrɛma, telefoni bɛ musakaw dalajɛ ani sɛnɛ tɔnɔ jate bɔ, kɛnɛ hakɛw, kɛfɛnw hakɛw, musakaw hakɛw, ani sɛnɛfenw sugufeere sɔngɔ bɛɛ dilen kɔfɛ. Nin kunafoniw bɛ cikɛda dɛmɛ a ka wari ko ɲɛbila labɛn la ka ɲɛ kɔsɛbɛ, ani ka se ka baarakɛw waleya cogo ɲumanw hakililaw ta.\n"
 "Nin sɛbɛnfura in bɛ a to fana ka se ka kolosiliw ani hakililaw ɲumanw ta ni kuw maara ka ɲɛ don nata bolodali kama."
 
 #. type=global
 msgctxt "global"
 msgid "Cela inclut les cultures primaires et les cultures secondaires"
-msgstr "* Sɛnɛfɛn jɔnjɔnw ni sɛnɛfɛn wɛrɛw ko do*"
+msgstr "Sɛnɛfɛn jɔnjɔnw ni sɛnɛfɛn wɛrɛw ko do"
 
 #. type=global
 msgctxt "global"
@@ -1668,17 +802,12 @@ msgstr "Sɛnɛfen minnu bɛna sɛnɛ cikɛda fɛ, samiɲɛ nata kɔnɔ, ta"
 #. type=global
 msgctxt "global"
 msgid "Écrivez le nom de l'autre culture 1"
-msgstr "Sɛnɛfen wɛrɛ 1lɔ tɔgɔ sɛbɛ"
+msgstr "Sɛnɛfen wɛrɛ fɔlɔ tɔgɔ sɛbɛ"
 
 #. type=global
 msgctxt "global"
 msgid "Il s'agit d'une culture prevue qui n'existe pas dans la liste des cultures ci-dessus"
 msgstr "Sɛnɛfen wɛrɛ min bɛna sɛnɛ ni a ja tɛ sɛbɛ kɔnɔ"
-
-#. type=global
-msgctxt "global"
-msgid "*Cette culture existe déjà dans la liste standard !*"
-msgstr "*Nin sɛnɛfɛn in bɛ standard list kɔnɔ kaban!*"
 
 #. type=global
 msgctxt "global"
@@ -1716,7 +845,7 @@ msgstr "Hakɛ dita kan ka ka ciaya ni fu (0) ka yɛlɛ."
 #. The string **@fields.culture_label**: should not be translated.
 msgctxt "global"
 msgid "**@fields.culture_label**: Superficie prévisionnelle à labourer par prestation (ha)"
-msgstr "@fields.culture_label: foro kɛnɛ hakɛ ɲɛsigilen laburulen sara la (taari)"
+msgstr "**@fields.culture_label**: foro kɛnɛ hakɛ ɲɛsigilen laburulen sara la (taari)"
 
 #. type=global
 msgctxt "global"
@@ -1939,18 +1068,8 @@ msgstr "Fu (0) sɛbɛ ni  a tε na waleya *1 drm=5 FCFA*"
 
 #. type=global
 msgctxt "global"
-msgid "Coût total prestation sarclage (drm)"
-msgstr "Foro yugubali sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
 msgid "*Aucun apport d’engrais* ne peut pas être sélectionné avec d’autres options d’engrais."
 msgstr "*Bagaji tɛ* tɛ se ka sugandi ni bagaji suguya wɛrɛw ye."
-
-#. type=global
-msgctxt "global"
-msgid "Coût total prestation de désherbage (drm)"
-msgstr "Siɲɛli sarala sɔngɔ (drm)"
 
 #. type=global
 msgctxt "global"
@@ -2474,365 +1593,459 @@ msgstr "\"Bolodali sɛbɛnfura wɛrɛw minnu bɛ nin dafa ye:\n"
 
 #. type=global
 msgctxt "global"
-msgid "1 drm = 5 FCFA"
-msgstr "1 dram = 5 FCFA"
+msgid "Placez le code QR face à la caméra pour charger vos informations."
+msgstr "Kamera jɔ kunafoni sɛbɛ ka."
 
 #. type=global
 msgctxt "global"
-msgid "Les exploitations agricoles font face à plusieurs types de dépenses au cours d’une année, tels que les dépenses annuelles récurrentes (frais de condiments, éducation, santé, etc.), et les  grosses dépenses non-récurrentes (le mariage, achat d’équipement, construction, etc.). \n\n"
-"Cette diversité de types de dépenses pose une difficulté fondamentale d’agrégation pour la planification. \n\n"
-"Ce formulaire a pour objectif d'aider votre UPA à calculer et à additionner les dépenses annuelles prévisionnelles afin de faciliter la planification."
-msgstr "Cikɛdaw bɛ musaka suguya caman kɛ san kɔnɔ, o dɔw ye don-ngo-don walima san-o-san musakaw ye (na sɔngɔ, kalan kow, kɛnɛya kow, o ɲɔgɔnw) ani musaka baw minnu tɛ kɛ tuma bɛ (muso furuw, cikɛminɛn san, sojɔw, o ɲɔgɔnw). Musakaw suguya caya ninnu farali ɲɔgɔn ka ye gɛlɛya ba ye cikɛdaw ka bolodali la. Nin sɛbɛn fura nin dabɔ la ka cikɛda dɛmɛ ka musakaw ɲɛbila taw jate bɔ ni ku fara ɲɔgɔn ka walassa ka bolodali nɔgɔya."
+msgid "ANNEE DE LA CAMPAGNE AGRICOLE"
+msgstr "SAN SAMIƝƐ"
 
 #. type=global
 msgctxt "global"
-msgid "PREVISIONS DES DEPENSES ANNUELLES RECURRENTES"
-msgstr "SAN O SAN MUSAKA MISƐNNIW ƝƐBILA"
+msgid "La réponse doit être 2023 ou supérieur."
+msgstr "Jaabi ka kan ka kɛ san 2023 walima o kɔfɛ."
+
+#. type=global
+#. The string @fields.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Le nombre de sacs doit être inférieur ou égal à @fields.besoin_cereale_exploitation"
+msgstr "Bɔrɛ hakɛ kan ka ka dogoya wali ka ben @fields.besoin_cereale_exploitation ye"
 
 #. type=global
 msgctxt "global"
-msgid "DEPENSES DE CONDIMENTS DE L'ANNEE PROCHAINE DE L'UPA"
-msgstr "CIKƐDA NA SƆNGƆ MUSAKAW SAN KURA NATA"
+msgid "Il s'agit du rendement sur les trois saisons passées"
+msgstr "Samiɲε saba tɛmɛlen bɛrɛ kɛɲɛ kodo"
 
 #. type=global
 msgctxt "global"
-msgid "Approche d'estimation des dépenses annuelles previsionnelles de condiments de l'UPA :"
-msgstr "Cikɛda ka san kelen na songɔ musakaw ɲɛbila jate kɛ cogo:"
+msgid "Mettez une valeur supérieure à 0"
+msgstr "Hakɛ min ka cian ni fu (0) ye ka yɛlɛ"
 
 #. type=global
 msgctxt "global"
-msgid "Montant journalier de frais de condiments est multiplié par 365 jours pour obtenir le montant prévisionnel des dépenses annuelles de condiments"
-msgstr "Tile kelen na sɔngɔ musaka hakɛ sigiyɔrɔma 365 (san donw hakɛ) bɛ bɛn san kelen na sɔngɔ musaka hakɛ ma"
+msgid "**PLANIFICATION**"
+msgstr "**BOLODALI**"
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le frais de condiment journalier (drm) de votre UPA"
-msgstr "Tile kelen na sɔngɔ musaka hakɛ di"
+msgid "\"Dans le contexte du sahel, où les populations rurales cultivent et consomment principales les céreales (mil, sorgho, maïs et riz). Il est important de connaitre le besoin annuel en denrées alimentaires de l'UPA avant la saison de production et d'allouer assez de superficies à la production des céréales. \n"
+"Ce formulaire a pour but d'aider votre UPA à connaitre ses besoins en céréales et d'allouer assez de superficie à la production de céréales au cours de la saison hivernale pour satisfaire les besoins.\""
+msgstr "Sahel kɔnɔ, togodalamɔgɔw bɛ ɲɔw sɛnɛ (i na fɔ kaba, saɲɔ, kɛniŋe ni malo) mɔgɔw balo kama. A nafa ka bon ka cikɛda ka san balo hakɛ dɔn ka'a ɲɛbila sanni samiɲɛ ka daminɛ, ani ka kɛnɛ caman sɛnɛ suman ɲɔw la samiɲɛ kɔnɔ. \n"
+"Nin sɛbɛn fura in kun ye ka cikɛda dɛmɛ ka san balo ɲɛbilata hakɛ dɔn ani ka kɛnɛ caman sɛnɛ suman ɲɔw la samiɲɛ daminɛ la walasa ka cikɛda ka balo ko nɔgɔya."
 
 #. type=global
 msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de condiments de l'UPA:"
-msgstr "Cikɛda ka san kelen na sɔngɔ musaka ɲɛbilata hakɛ ye drm:"
+msgid "**NOTE APPROCHE BESOIN**"
+msgstr "**KƆLƆSI ƝƐNABƆLI MAGO**"
 
 #. type=global
 msgctxt "global"
-msgid "DEPENSES DE SANTE DE L'ANNEE PROCHAINE DE L'UPA"
-msgstr "CIKEDA MƆGƆW KA KƐNƐYA KOW MUSAKAW SAN NATA LA"
+msgid "Pour bien planifier les besoins alimentaires de l’UPA, on conseille de prévoir trois(3) sacs de céréales par personne pour une année."
+msgstr "Walasa ka balo ko ɲεsigi, a ka ɲi ka suman borɛ saba (3) ɲɛbila mɔgɔ kelen balo kama san kɔnɔ."
 
 #. type=global
 msgctxt "global"
-msgid "Approche d'estimation des dépenses annuelles previsionnelles de santé des membres de l'UPA:"
-msgstr "Cikɛda mɔgɔw ka kɛnɛya san kelen musakaw ɲɛbila jate kɛ cogo:"
+msgid "Cette quantité peut couvrir l’alimentation d’une personne pendant les douze mois, avec une petite réserve en cas d’imprévu. Pour connaître le besoin total, on multiplie donc trois sacs par le nombre de personnes qui seront nourries avec les récoltes de la prochaine campagne agricole. Ensuite, cette quantité totale est partagée entre les quatre céréales selon les habitudes alimentaires de l’UPA. Enfin, on calcule la superficie à cultiver pour chaque céréale à partir du rendement moyen obtenu habituellement dans l’UPA."
+msgstr "O bɔrɛ 3 ka can ni mɔgɔ kelen ka balo hakɛ ye kalo 12 kɔnɔ, ŋa a bɛ cikeda dɛmɛ ka balo ko balalen ɲɛnabɔ. Suman bɔrε 3 bε sigiyɔrɔ ma mɔgɔ hakε minnu ka balo ŋlolendo samiɲε nata sεnε sɔrɔ la. O kɔ fε, suman bɔrɔ hakε mumε bε tila suman sεnεfen 4 ni ɲɔgon cε ka ben ni uw dunli cogoya ye cikεda fε. Laban la, kεnε hakε sεnεta sumanw la jate bεbo ka ben ni cikεda ka sumanw sɔrɔ bεrε kεɲε ma."
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit des dépenses de santé des personnes qui résideront dans l'UPA durant plus de 6 mois au cours de l'année prochaine.\n\n"
-"Pour chaque personne qui résidera dans l'UPA, il faut prévoir 3000 drm/an comme frais médicaux du traitement d'une maladie très fréquente telle que le paludisme, la fièvre typhoïde et les bronchites. \n\n"
-"Ainsi, le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA."
-msgstr "Nin bɛ mɔgɔw ka kɛnɛya musakaw kan minnu bɛna sigi cikɛda kɔnɔ san kura nata la.\n"
-"A ka kan ka drm 3000 ɲɛbila mɔgɔ kelen ka kɛnɛya musaka kama. Nin drm 3000 bɛ bɛn furakɛli musakaw ma bana minnu bɛ mɔgɔ minɛ kosɛbɛ san kono, i n’a fɔ sumayabana, tifoyidi ani sɔgɔsɔgɔ.\n"
-"O la, drm 3000 sigiyɔrɔma mɔgɔ hakɛ bɛ bɛn cikɛda mɔgɔw ka kɛnɛya musaka mumɛ ɲɛbila ma."
+msgid "**PREVISIONS DES PERSONNES A NOURRIR**"
+msgstr "**MƆGƆ  HAKƐ BALO TAW ƝƐBILA**"
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le nombre de personnes qui résideront dans l'UPA"
-msgstr "Mɔgɔ min bɛna sigi cikɛda kɔnɔ hakɛ  di"
+msgid "Donnez le nombre de personnes à nourrir dans votre UPA à partir des récoltes de la saision hivernale prochaine:"
+msgstr "Mɔgɔ hakɛ minnu bɛ na balo cikɛda fɛ a ka samiɲɛ nata ɲɔw sɛnɛ sɔrɔ la di:"
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit des personnes qui resideront dans l'UPA au cours de la prochaine nouvelle année"
-msgstr "Olu ye mɔgɔw ye minnu bɛna sigi cikɛda kɔnɔ san kura nata kɔnɔ"
+msgid "Il s'agit du nombre de personnes (adultes et enfants) dont l'alimentation sera assurée sur 12 mois, à partir des récoltés en octobre de cette année."
+msgstr "O ye mɔgɔ hakɛ ye (kɔrɔbalenw ni denmisɛnw) cikɛda bɛ minnu balo kalo 12 kɔnɔ, k’a daminɛ ɲinan ɔkutɔburu kalo la."
 
 #. type=global
 msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de santé humaine de l'UPA:"
-msgstr "Cikɛda ka san kelen kɛnɛya musaka ɲɛbila hakɛ ye:"
+msgid "**PREVISIONS**"
+msgstr "**BALO TAW ƝƐBILA**"
+
+#. type=global
+#. The string @fields.personnes_nourrir should not be translated.
+msgctxt "global"
+msgid "Avec @fields.personnes_nourrir personnes à nourrir à partir des récoltes prochaines,l'UPA doit prévoire :"
+msgstr "Mɔgɔ @fields.personnes_nourrir balo kama samiɲɛ nata ɲɔw sɛnɛ sɔrɔ la, cikɛda ka kan ka: "
+
+#. type=global
+#. The string @local.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "@local.besoin_cereale_exploitation sacs de céréales"
+msgstr "bɔrɛ @local.besoin_cereale_exploitation ɲɛbila balo kama."
+
+#. type=global
+#. The string @local.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Les @local.besoin_cereale_exploitation sacs de céréales couvrent géneralement les besoins alimentaire (prevus ou non).\""
+msgstr "Bakuruba la, bɔrɛ @local.besoin_cereale_exploitation in bɛ se ka cikɛda balo bɛɛ bɔ (ɲɛbilalen ni ɲɛbila bali)"
 
 #. type=global
 msgctxt "global"
-msgid "Le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA"
-msgstr "Jatebɔ bɛ kɛ ni drm 3000 caya ye ni mɔgɔ hakɛ ye minnu bɛ cikɛda kɔnɔ"
+msgid "REPARTITION DES BESOINS EN CEREALES"
+msgstr "ƝƆW HAKƐ ƝƐBILATA TILATILALI"
+
+#. type=global
+#. The string (@fields.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Répartition de la quantité totale de céréales nécéssaires (@fields.besoin_cereale_exploitation sacs) entre le maïs, mil, sorgho et riz en fonction de l'importance de chacune dans la consommation de votre UPA."
+msgstr "Ɲɔw hakɛ mumɛ (bɔrɛ @fields.besoin_cereale_exploitation) tilatilali kaba, saɲɔ, keniŋe ni malo cɛ ka kɛɲɛ ni u kelen-kelen jɔ yɔrɔ ye cikɛda mɔgɔ ka balo la."
+
+#. type=global
+#. The string @fields.besoin_cereale_exploitation should not be translated.
+msgctxt "global"
+msgid "Attention: le cumul des sacs des quatre types de céréales doit être égal aux besoins de céréales de l'exploitation de @fields.besoin_cereale_exploitation sacs"
+msgstr "Janto: Nin ɲɔw sɛnɛfɛn ninnu saba bɔrɛ hakɛw dalajɛli ka kan ka bɛn bɔrɛ @fields.besoin_cereale_exploitation mago hakɛ ma"
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit du frais de scolarité des enfants de 7 à 25 ans.\n\n"
-"Pour ce faire, on calcule d'abord le montant prévisionnel par niveau de scolarité en multipliant le nombre d'enfants à scolariser par les frais de scolarité d'un enfant. \n"
-"- Le nombre d'enfants scolarisés **au niveau premier cycle** et les frais annuels de scolarité par enfant.\n"
-"- Le nombre d'enfants scolarisés **au niveau second cycle** et les frais annuels de scolarité par enfant.\n"
-"- Le nombre d'enfants scolarisés **au niveau lycée ou école professionnelle** le frais annuel de scolarité par enfant.\n"
-"- Le nombre d'enfants scolarisés **au niveau universitaire** et les frais annuels de scolarité par enfant.\n\n\n"
-"Ensuite, on additionne les montants prévisionnels de tous les niveaux pour obtenir le montant total prévisionnel des dépenses annuelles de l'éducation."
-msgstr "Cikɛda denmisɛnw ka san kalan musakaw ɲɛbila jate kɛ cogo:\n"
-"Nin bɛ denmisɛnw, minnu si bɛ san 7 fo san 25, ka kalan kow musakaw kan.\n"
-"Walasa k’o kɛ, denmisɛnw minnu bɛna kɛ kalan da kelen la musakaw bɛ jatebɔ fɔlɔ. Kalan da kelen kalandenw ka musakaw mumɛ bɛ bɛn ni kalenden kelen ka musaka sigiyɔrɔ ma hakɛ ye mɔgɔw hakɛ la.\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun fɔlɔ kalanda la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun filana kalanda la** ani  mɔgɔ kelen ka musaka san kɔnɔ.\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **sanfɛ walima baara ɲɛdon kalanda la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
-"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **Kalanso ba la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
-"O kɔfɛ, kalan daw musakaw hakɛw bɛ fara ɲɔgɔn kan walasa ka san kura kalan kow musakaw mumɛ ɲɛbila bɛɛ sɔrɔ."
+msgid "Donnez le nombre de sacs de maïs à prévoir"
+msgstr "Kaba bɔrɛ ɲɛbilata hakɛ di"
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit de la scolarisation à l'école ou la medersa"
-msgstr "Lacɔli walima madarassa kalan"
+msgid "Donnez le nombre de sacs de mil à prévoir"
+msgstr "Saɲɔ bɔrɛ ɲɛbilata hakɛ di"
 
 #. type=global
 msgctxt "global"
-msgid "DEPENSES DE L'UPA"
-msgstr "CIKƐDA KA SAN MUSAKA ƝƐBILATAW"
+msgid "Donnez le nombre de sacs de sorgho à prévoir"
+msgstr "Keniŋe bɔrɛ ɲɛbilata hakɛ di"
 
 #. type=global
 msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de condiments"
-msgstr "Cikɛda ka san kelen na sɔngɔ musaka ɲɛbilata hakɛ ye"
+msgid "Donnez le nombre de sacs de riz à prévoir"
+msgstr "Malo bɔrɛ ɲɛbilata hakɛ di"
 
 #. type=global
+#. The string **@local.sac_cereales should not be translated.
 msgctxt "global"
-msgid "Montant prévisionnel des dépenses annuelles de santé humaine"
-msgstr "Cikɛda ka san kelen kɛnɛya musaka ɲɛbila hakɛ ye"
-
-#. type=global
-msgctxt "global"
-msgid "Approche d'estimation des dépenses annuelles previsionnelles de l'éducation de l'UPA"
-msgstr "Cikɛda denmisɛnw ka san kalan musakaw ɲɛbila jate kɛ cogo"
-
-#. type=global
-msgctxt "global"
-msgid "Indiquez s'il y a des enfants de 7 à 25 ans de votre UPA qui sont scolarisés"
-msgstr "A jirali ni cikɛda denmisɛnw san 7 fo san 25 bɛ kalan la"
-
-#. type=global
-msgctxt "global"
-msgid "Selectionnez les niveaux scolaires de fréquentation des enfants de 7 à 25 ans de votre UPA"
-msgstr "Cikɛda denmisɛnw san 7 fo san 25 bɛ kalan daw minnu la ta"
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le nombre d'enfants de l'UPA inscrit au @fields.niveau_text"
-msgstr "Denmisɛn minnu bɛ @fields.niveau_text  la hakɛ di"
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le frais annuel de scolarité d'un enfant au @fields.niveau_text en drm"
-msgstr "Denmisɛn kelen @fields.niveau_text  la ka san kalo sara hakɛ (drm) di"
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le frais annuel de fourniture scolaire d'un enfant au @fields.niveau_text en drm"
-msgstr "Denmisɛn kelen @fields.niveau_text  la ka san kalan kɛ minɛw musaka hakɛ (drm) di"
-
-#. type=global
-msgctxt "global"
-msgid "Il s'agit des frais de fournitures scolaires (sac, ardoise, crayon, bic, livres, la craie, etc.) d'un enfant"
-msgstr "Denmisɛn kelen ka kalan minɛw, i n’a fɔ: mbala, walaha, kreyon, biki, gafew, lakrɛ, ani fɛn wɛrɛw"
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez les frais quotidiens de déplacement aller-retour entre la maison et l'école d'un enfant du @fields.niveau_text en drm"
-msgstr "Denmisɛn kelen @fields.niveau_text  la ka tile kelen kalanso ta'a ni ka segi musaka hakɛ (drm) di"
-
-#. type=global
-#. The string @fields.niveau_text should not be translated.
-msgctxt "global"
-msgid "Donnez le frais quotidien de récreation d'un enfant au @fields.niveau_text en drm"
-msgstr "Denmisɛn kelen @fields.niveau_text  la ka tile kelen rɛkɛrɛyasiyon wari musaka hakɛ (drm) di"
+msgid "Le cumul de la repartition des besoins entre les quatre céréales est: **@local.sac_cereales sacs**"
+msgstr "Nin dalajɛlen hakɛ ye sumanw ɲesigilen tilalen ye sɛnɛfɛn naani ni ɲɔgɔn cɛ: bɔrɛ @local.sac_cereales"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.nombre_enfants
-#.      @fields.niveau_text
+#.      (@local.sac_cereales
+#.      (@fields.besoin_cereale_exploitation
 msgctxt "global"
-msgid "**Frais annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA sont: **"
-msgstr "**San Musakaw denmisɛn @fields.nombre_enfants  minnu bɛ @fields.niveau_text la:**"
-
-#. type=global
-msgctxt "global"
-msgid "Les frais annuels de récréation sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
-msgstr "San rɛkɛrɛyasiyon wari musaka jateminɛ = tile kelen rɛkɛrɛyasiyon wari musaka × 160 tile. Tile 160 ye tile 5 dɔgɔkun kɔnɔ, kalo 8 kɔnɔ.*1drm= 5 FCFA*"
-
-#. type=global
-msgctxt "global"
-msgid "Les frais annuels de déplacement sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
-msgstr "San kalanso ta'a ni ka segi musaka jateminɛ = tile kelen ka alanso ta'a ni ka segi musaka × 160 tile. Tile 160 ye tile 5 dɔgɔkun kɔnɔ, kalo 8 kɔnɔ.\n"
-"*1drm= 5 FCFA*"
-
-#. type=global
-msgctxt "global"
-msgid "Scolarité annuelle"
-msgstr "San kalo sara musaka mumɛ hakɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Fourniture scolaire"
-msgstr "Kalan kɛ minɛw musaka hakɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Transport scolaire"
-msgstr "San kalanso ta'a ni ka segi musaka hakɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Frais récréation"
-msgstr "San rɛkɛrɛyasiyon wari musaka hakɛ"
+msgid "CORRECT:  le cumul (@local.sac_cereales sacs) est égale au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
+msgstr "KAYI: dalajɛlen (bɔrɛ @local.sac_cereales) bɛ bɛn cikɛda balo mago hakɛ ma (bɔrɛ @fields.besoin_cereale_exploitation)"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.nombre_enfants
-#.      @fields.niveau_text
+#.      (@local.sac_cereales
+#.      (@fields.besoin_cereale_exploitation
 msgctxt "global"
-msgid "**Frais totaux annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA**"
-msgstr "**San musaka mumɛ denmisɛn @fields.nombre_enfants  minnu bɛ @fields.niveau_text la ka:**"
+msgid "SUPERIEUR: le cumul (@local.sac_cereales sacs)  est supérieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
+msgstr "CAMAN: dalajɛlen (bɔrɛ @local.sac_cereales) ka can ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
+
+#. type=global
+#. The string @local.sac_cereales_diff should not be translated.
+msgctxt "global"
+msgid "Diminuez le nombre de @local.sac_cereales_diff sac (s)"
+msgstr "Hakɛ dɔgɔya ni bɔrɛ @local.sac_cereales_diff ye"
+
+#. type=global
+#. The following strings should not be translated: 
+#.      (@local.sac_cereales
+#.      (@fields.besoin_cereale_exploitation
+msgctxt "global"
+msgid "INFERIEUR: le cumul (@local.sac_cereales sacs)  est inférieur au bésoin de l'UPA (@fields.besoin_cereale_exploitation sacs)"
+msgstr "DƆGƆMA: dalajɛlen (bɔrɛ @local.sac_cereales) ka dɔgɔ ni cikɛda balo mago hakɛ ka (bɔrɛ @fields.besoin_cereale_exploitation)"
+
+#. type=global
+#. The string @local.sac_cereales_diff should not be translated.
+msgctxt "global"
+msgid "Augmentez le nombre de @local.sac_cereales_diff sac (s)"
+msgstr "Hakɛ caya ni bɔrɛ @local.sac_cereales_diff ye"
 
 #. type=global
 msgctxt "global"
-msgid "MONTANT PREVISIONNEL DE L'EDUCATION DES ENFANTS"
-msgstr "DENMISƐNW KA KALAN KOW MUSAKAW ƝƐSIGILEN"
-
-#. type=global
-#. The string @fields.select_niveau_scolaire should not be translated.
-msgctxt "global"
-msgid "Frais totaux annuels de(s) enfants du @fields.select_niveau_scolaire"
-msgstr "Denmisɛn minu bɛ @fields.select_niveau_scolaire  ka san kalan ko musaka hake "
-
-#. type=global
-#. The string @fields.totaux_frais_education should not be translated.
-msgctxt "global"
-msgid "Frais totaux sont : @fields.totaux_frais_education drm"
-msgstr "san kalan ko musaka mumew denmisɛn minnu bɛ : drm @fields.totaux_frais_education  "
+msgid "RENDEMENTS MOYENS DE VOTRE UPA"
+msgstr "CIKƐDA KA SƆRƆ LAKIKA BƐRƐ KƐƝƐLEN"
 
 #. type=global
 msgctxt "global"
-msgid "Frais totaux annuels sont :"
-msgstr "San musaka mumew ye:"
+msgid "Donnez le rendement moyen du maïs de votre exploitation (sac de 100 kg/ha)"
+msgstr "Cikɛda ka kaba sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
 
 #. type=global
 msgctxt "global"
-msgid "DEPENSES D'EDUCATION DE L'ANNEE PROCHAINE DE L'UPA"
-msgstr "CIKƐDA DENMISƐNW KA KALAN KOW MUSAKAW SAN KURA NATA"
+msgid "Donnez le rendement moyen du mil de votre exploitation (sac de 100 kg/ha)"
+msgstr "Cikɛda ka saɲɔ sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
 
 #. type=global
 msgctxt "global"
-msgid "AUTRES PETITES DEPENSES DE L'ANNEE PROCHAINE DE L'UPA"
-msgstr "CIKEDA MUSAKA MISƐNNIW WƐRƐW SAN NATA LA"
+msgid "Donnez le rendement moyen du sorgho de votre exploitation (sac de 100kg/ha)"
+msgstr "Cikɛda ka keniŋe sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
 
 #. type=global
 msgctxt "global"
-msgid "Indiquez s'il y a une autre petite dépénse de l'UPA à prendre en compte"
-msgstr "A jira ni cikɛda musaka misɛnnin wɛrɛ be ye min ka kan ka jate"
+msgid "Donnez le rendement moyen du riz de votre exploitation (sac de 100kg/ha)"
+msgstr "Cikɛda ka malo sɔrɔ lakika bɛrɛ kɛɲɛ bɔrɛ hakɛ taari la di"
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit de toute autre dépénse recurrente non mentionnée"
-msgstr "Nin ye musaka misɛnni wɛrɛ ye min ma fɔ"
+msgid "SUPERFICIES DES CEREALES A CULTIVIER"
+msgstr "ƝƆW SƐNƐTAW KƐNƐW"
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le nom d'autre dépénse prévisionnelle de l'année à prendre en compte"
-msgstr "Musaka misɛnnin wɛrɛ ɲɛbilalen min bɛna kɛ san kura kɔnɔ tɔgɔ sɛbɛn"
+msgid "Les supperficies prévisionnelles sont calculées en fonction du rendement moyen des céréales (maïs, mil, sorgho et riz) de votre UPA."
+msgstr "Kɛnɛ ɲɛbilata hakɛ jate bɛ minɛ ni ɲɔw (kaba, saɲɔ, keniŋe ani Malo) cikɛda ka sɔrɔ lakika bɛrɛ kɛɲɛlen ye."
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant d'autre dépénse prévisionnelle:"
-msgstr "Musaka misɛnnin wɛrɛ ɲɛbilalen hakɛ sɛbɛn:"
+msgid "Superficie à cultiver pour le Maïs"
+msgstr "Kaba sɛnɛta kɛnɛ hakɛ"
+
+#. type=global
+#. The string @fields.rend_moyen_mais should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_mais sac de 100kg/ha"
+msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye:  bɔrɛ @fields.rend_moyen_mais taari la"
+
+#. type=global
+#. The string @fields.sac_mais should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_mais sacs de maïs est:"
+msgstr "Kaba bɔrɛ @fields.sac_mais bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
-msgid "PREVISONS DES INVESTISSEMENTS"
-msgstr "MUSAKA BAW ƝƐBILA"
+msgid "Superficie à cultiver pour le Mil"
+msgstr "Saɲɔ sɛnɛta kɛnɛ hakɛ"
+
+#. type=global
+#. The string @fields.rend_moyen_mil should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_mil sac de 100kg/ha"
+msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_mil taari la"
+
+#. type=global
+#. The string @fields.sac_mil should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_mil sacs de mil est:"
+msgstr "Saɲɔ bɔrɛ @fields.sac_mil bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant prévisionnel des investissements pour la construction maison (drm)"
-msgstr "So jɔ musaka ɲɛbilalen hakɛ sɛbɛn (drm)"
+msgid "Superficie à cultiver pour le Sorgho"
+msgstr "Keniŋe sɛnɛta kɛnɛ hakɛ"
+
+#. type=global
+#. The string @fields.rend_moyen_sorgho should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_sorgho sac de 100kg/ha"
+msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_sorgho taari la"
+
+#. type=global
+#. The string @fields.sac_sorgho should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_sorgho sacs de sorgho est:"
+msgstr "Keniŋe bɔrɛ @fields.sac_sorgho bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant prévisionnel des investissement pour le mariage (drm)"
-msgstr "Kɔɲɔ ko musaka ɲɛbilalen hakɛ sɛbɛn (drm)"
+msgid "Superficie à cultiver pour le Riz"
+msgstr "Malo sɛnɛta kɛnɛ hakɛ"
+
+#. type=global
+#. The string @fields.rend_moyen_riz should not be translated.
+msgctxt "global"
+msgid "Rendement moyen: @fields.rend_moyen_riz sac de 100kg/ha"
+msgstr "Sɔrɔ lakika bɛrɛ kɛɲɛ ye: bɔrɛ @fields.rend_moyen_riz taari la"
+
+#. type=global
+#. The string @fields.sac_riz should not be translated.
+msgctxt "global"
+msgid "La superficie pour @fields.sac_riz sacs de riz est:"
+msgstr "Malo bɔrɛ @fields.sac_riz bɛ se ka sɔrɔ kɛnɛ hakɛ:"
 
 #. type=global
 msgctxt "global"
-msgid "Donnez le montant prévisionnel des investissement pour l'équipement (drm)"
-msgstr "Baara minɛnw musaka ɲɛbilalen hakɛ sɛbɛn (drm)"
+msgid "Superficie totale de maïs, mil, sorgho et riz"
+msgstr "Kaba, saɲɔ, keniŋe ni malo kɛnɛw dalajɛlen"
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit du charue, charrettte, tracteur, moto, trycles, motoculteur, etc."
-msgstr "Cikɛminenw ina fo, wotoro, tarakitɛri, moto, moto sen saba, katakatani, a ɲɔgɔnnaw ye. "
+msgid "La superficie cumulée de maïs, mil, sorgho et riz est:"
+msgstr "Kaba, saɲɔ, keniŋe ni malo kɛnɛw dalajɛlen ye:"
 
 #. type=global
 msgctxt "global"
-msgid "PREVISONS  AUTRES INVESTISSEMENTS"
-msgstr "MUSAKA BAW WƐRƐW ƝƐBILA"
+msgid "OBSERVATIONS SUR LA PREVISION DE L'ALIMENTATION HUMAINE DE L'UPA"
+msgstr "KƆLCSILIW CIKƐDA MƆGƆ BOLO ƝƐBILALI KAN"
 
 #. type=global
 msgctxt "global"
-msgid "Indiquez s'il y a une autre investissement de l'UPA à prendre en compte"
-msgstr "A jira ni cikɛda musaka baw wɛrɛ be ye min ka kan ka jate"
+msgid "Partagez vos appréciations, observations ou suggestions d'amélioration sur le formulaire par audio"
+msgstr "I ka hakililaw, jateminɛw walima kɔlɔsiliw di nin sɛbɛnfura kan kumakan fɛ"
 
 #. type=global
 msgctxt "global"
-msgid "Il s'agit de toute autre investissement non mentionnée"
-msgstr "Nin ye musaka baw wɛrɛ ye min ma fɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le nom d'autre investissement à prendre en compte"
-msgstr "Musaka ba wɛrɛ nin ɲɛbilataw min bɛna kɛ san kura kɔnɔ tɔgɔ sɛbɛn"
-
-#. type=global
-msgctxt "global"
-msgid "Donnez le montant d'autre dépénse d'investissement:"
-msgstr "Musaka ba wɛrɛ nin ɲɛbilata hakɛ sɛbɛn:"
-
-#. type=global
-msgctxt "global"
-msgid "TOTAUX DES DEPENSES PREVUES"
-msgstr "MUSAKA ƝƐBILATAW MUMƐ"
-
-#. type=global
-msgctxt "global"
-msgid "Totaux des dépenses previsionnels récurrentes de l'année (drm)"
-msgstr "San kura musaka misɛnniiw ɲɛbilatw mumɛ (drm) ye"
-
-#. type=global
-msgctxt "global"
-msgid "Totaux des dépenses previsionnels d'investissement de l'année (drm)"
-msgstr "San kura musaka baw ɲɛbilataw mumɛ (drm) ye"
-
-#. type=global
-msgctxt "global"
-msgid "Dépenses totales previsionnels de l'UPA de l'année (drm)"
-msgstr "San kura musaka bɛɛ lajɛlenw ɲɛbilataw mumɛ (drm) ye"
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS SUR LA PREVISION DES DEPENSES ET INVESTISSEMENTS DE L'UPA"
-msgstr "KƆLCSILIW CIKƐDA KA MUSAKA ƝƐSIGILIW KAN"
-
-#. type=global
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la prevision des dépenses et investissements"
-msgstr "I ka kɔlɔsili di cogoya ta cikɛda ka musaka ni wari bilali jateminɛ kan"
-
-#. type=global
-msgctxt "global"
-msgid "Les autres formulaires de planification qui completent ce formulaire sont:\n\n"
-"- **l'alimentation humaine de l'UPA**;\n"
-"- **l'alimentation animale de l'UPA**;\n"
-"- **Fumure organique de l'UPA**.\n"
-"---\n\n"
-"**MERCI**"
+msgid "Les autres formulaires de planification qui complètent ce formulaire sont:\n"
+"-***Alimentation animale***;\n"
+"-***Depenses de l'UPA***;\n"
+"-***Fumure organique***.\n"
+"======= MERCI========"
 msgstr "Bolodali sɛbɛnfura wɛrɛ minnu bɛ nin sɛbɛnfura in dafa ye:\n"
-"-***Cikɛda mɔgɔw ka balo***;\n"
 "-***Cikɛda baganw ka balo***;\n"
-"-***Cikɛda nɔgɔfin ko dugukolo ɲɛnamayali kama***.\n"
+"-***Cikɛda nɔgɔfin ko dugukolo ɲɛnamayali kama***;\n"
+"-***Cikɛda ka san musaka ɲɛbilataw***.\n"
 "======= I NI CE========"
+
+#. type=global
+msgctxt "global"
+msgid "CEF-M"
+msgstr "CEF-M"
+
+#. type=global
+msgctxt "global"
+msgid "Bienvenue !"
+msgstr "Aw Bissimila !"
+
+#. type=global
+msgctxt "global"
+msgid "Des estimations de meilleure qualité pour de meilleures décisions agricoles"
+msgstr "Jateminɛw ɲuman caman walasa ka latigɛ ɲumanw ta sɛnɛkɛli la."
+
+#. type=global
+msgctxt "global"
+msgid "Scanner QR code"
+msgstr "Cikɛda nimɔrɔ lajɛ ni kamera ye."
+
+#. type=global
+msgctxt "global"
+msgid "Navigation"
+msgstr "Yɔrɔw la taama"
+
+#. type=global
+msgctxt "global"
+msgid "Accédez rapidement aux différentes étapes du processus :"
+msgstr "Sɛgɛsɛgɛli cogoya kunnafoniw la waati dɔɔnin kɔnɔ :"
+
+#. type=global
+msgctxt "global"
+msgid "PLANIFICATION"
+msgstr "BOLODALI"
+
+#. type=global
+msgctxt "global"
+msgid "SUIVI DE CAMPAGNE"
+msgstr "SAMIƝƐ KƆLƆSILI"
+
+#. type=global
+msgctxt "global"
+msgid "EVALUATION"
+msgstr "JATEMINƐLI"
+
+#. type=global
+msgctxt "global"
+msgid "Connexion CEF-M"
+msgstr " CEF-M donni"
+
+#. type=global
+msgctxt "global"
+msgid "Veuillez entrer votre code UPA pour accéder à l'application :"
+msgstr "I ka Cikɛda nimɔrɔ sɛbɛn walasa ka don nin application kɔnɔ :"
+
+#. type=global
+msgctxt "global"
+msgid "Code UPA"
+msgstr "Cikɛda nimɔrɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Se connecter"
+msgstr "Don appili kɔnɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Code UPA incorrect !"
+msgstr "Cikɛda nimɔrɔ ma ɲɛ!"
+
+#. type=global
+msgctxt "global"
+msgid "Superficie Champs"
+msgstr "Foro kɛnɛ hakɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Post Semis"
+msgstr "Danni kofɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Unité de Production Agricole (UPA)"
+msgstr "CIKƐDA KUNAFONI "
+
+#. type=global
+msgctxt "global"
+msgid "Le code de l'UPA doit s'afficher ici, sinon revenez en arrière pour re-scanner le bon code, ou ne faites pas de scan de qr-code si votre objectif est seulement de tester ce formulaire."
+msgstr "Cikɛda numero kan ka ka  bɔ yan, ni o tɛ, seki kɔfɛ ka kamera jɔ numero ɲuma ka, wali seki kɔfɛ ka kamera jɔli toyi ka'a ta ɲɛfɛ ni laɲini ye sɛbɛnfura kɔnɔ la lajɛli ye"
+
+#. type=global
+msgctxt "global"
+msgid "Choix de la composante"
+msgstr "A fɛnw sugandili"
+
+#. type=global
+msgctxt "global"
+msgid "Enrôlement"
+msgstr "Cikɛda ka kunafoniw sɛbɛnni"
+
+#. type=global
+msgctxt "global"
+msgid "Cultures de l'UPA"
+msgstr "Cikɛda ka sɛnɛfen"
+
+#. type=global
+msgctxt "global"
+msgid "Alimentation Humaine"
+msgstr "Cikɛda mɔgɔw ka balo"
+
+#. type=global
+msgctxt "global"
+msgid "Alimentation Animale"
+msgstr "Cikɛda baganw ka balo"
+
+#. type=global
+msgctxt "global"
+msgid "Dépenses de l'UPA"
+msgstr "Cikɛda ka san musaka ɲɛbilataw"
+
+#. type=global
+msgctxt "global"
+msgid "Fumure organique"
+msgstr "Cikɛda nɔgɔfin ko dugukolo ɲɛnamayali kama"
+
+#. type=global
+msgctxt "global"
+msgid "LOGIQUE DE RÉCUPÉRATION(Pas encore dispo)"
+msgstr ""
+
+#. type=global
+msgctxt "global"
+msgid "Choisissez une langue:"
+msgstr "Kan dɔ sugandi:"
+
+#. type=global
+msgctxt "global"
+msgid "Entrez votre code UPA"
+msgstr "Cikɛda nimɔrɔ sɛbɛn"
+
+#. type=global
+msgctxt "global"
+msgid "Commencer"
+msgstr "A daminɛ"
 
 #. type=global
 msgctxt "global"
@@ -3206,7 +2419,7 @@ msgctxt "global"
 msgid "1 ha de niébé fourrager peut produire 2500 kgMS, soit environ 1700 bottes (Falconnier et al. 2016).\n"
 "-1 ha de mucuna pruriens peut produire 6000kgMS (Ba et al.2023)\n"
 "-1 ha de brachiaria peut produire 7200 kgMS (Ba et al.2023)\n\n\n"
-"<strong> Pour vos @fields.total_fane bottes, on a considéré le rendement du niébé fourrager en divisant @fields.total_fane par les 1700 bottes"
+"Pour vos @fields.total_fane bottes, on a considéré le rendement du niébé fourrager en divisant @fields.total_fane par les 1700 bottes"
 msgstr "Shɔ sɛnɛta bagan balo kama taari 1  bɛ se ka kala jalen kilo 2500 bɔ, walima kuru 1700 ɲɔgɔn (Falconnier et al. 2016).\n"
 "-Mucuna taari 1 bɛ se ka kala jalen kilo 6000 bɔ (Ba et al.2023)\n"
 "-Bakaria taari 1 bɛ se ka kala jalen kilo 7200 bɔ (Ba et al.2023)\n"
@@ -3441,6 +2654,201 @@ msgstr "Ɲɔ kala hakɛ (wotoro) **@local.paturage_transh_resid**"
 msgctxt "global"
 msgid "Quantité de fânes (botte): **@local.paturage_transh_fane botte**"
 msgstr "Shɔ kala/bin jalen hakɛ (kuru) **@local.paturage_transh_fane**"
+
+#. type=global
+msgctxt "global"
+msgid "Choisissez l'année:"
+msgstr "San sugandi:"
+
+#. type=global
+msgctxt "global"
+msgid "Aucune information trouvée pour cette année."
+msgstr "Kunnafoni si ma Sɔrɔ ni san kɔnɔ."
+
+#. type=global
+msgctxt "global"
+msgid "**Superficie totale**"
+msgstr "**Forokɛnɛ mumɛ**"
+
+#. type=global
+msgctxt "global"
+msgid "Besoins planifiés des humains"
+msgstr "Balo ɲɛbilalen"
+
+#. type=global
+msgctxt "global"
+msgid "Nombre de personnes à nourrir de l'UPA"
+msgstr "Cikɛda mɔgɔ hakɛ balo ta ɲɛbilalen"
+
+#. type=global
+msgctxt "global"
+msgid "Besoins en céréales de l'UPA (sacs)"
+msgstr "Suman hakɛ ɲɛbilalen balo kama (bɔrɛ)"
+
+#. type=global
+msgctxt "global"
+msgid "Besoins planifiés des animaux"
+msgstr "Bagan balo ɲɛbilalen"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité totale de son et tourteau (sacs)"
+msgstr "Turuto ni bu hakɛ mumɛ (bɔrɛ)"
+
+#. type=global
+msgctxt "global"
+msgid "Veuillez sélectionner une année!"
+msgstr "San sugandi!"
+
+#. type=global
+msgctxt "global"
+msgid "Semis"
+msgstr "Danni"
+
+#. type=global
+msgctxt "global"
+msgid "Post semis"
+msgstr "DANNI KOFƐ"
+
+#. type=global
+msgctxt "global"
+msgid "Récolte"
+msgstr "KƆƆRIBƆ NI ƝƆTIGƐ"
+
+#. type=global
+msgctxt "global"
+msgid "Montant total des dépenses effectuées"
+msgstr "Musaka mumɛ minu kaira"
+
+#. type=global
+msgctxt "global"
+msgid "Frais de transport"
+msgstr "Tolinɔgɔ donisara"
+
+#. type=global
+msgctxt "global"
+msgid "Coût du labour"
+msgstr "Laburu sara sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût du buttage"
+msgstr "Faranɔgɔ sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût des semences achetées"
+msgstr "Dannisi sannen sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût du désherbage"
+msgstr "Binnagasi kɔli donnen sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût du sarclage"
+msgstr "Siɲɛli sarala sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût des engrais"
+msgstr "Nɔgɔfin mɔninkuru sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût de l’herbicide"
+msgstr "Binnagasi donnen sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût de la récolte"
+msgstr "Forobɔli sara sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Coût du battage"
+msgstr "Sɛgɛnin donnen sɔngɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Suivant"
+msgstr "ƝƐFƐTA"
+
+#. type=global
+msgctxt "global"
+msgid "Retour"
+msgstr "Segin kɔfɛ"
+
+#. type=global
+#. The string **@item.type_sol** should not be translated.
+msgctxt "global"
+msgid "Type de sol: **@item.type_sol**"
+msgstr "Dugu kolo suguya: **@item.type_sol**"
+
+#. type=global
+#. The string **@item.pente** should not be translated.
+msgctxt "global"
+msgid "Pente du sol: **@item.pente**"
+msgstr "Kɛnɛ fɛcɛ cogo: **@item.pente**"
+
+#. type=global
+#. The string **@item.superficie_total** should not be translated.
+msgctxt "global"
+msgid "Superficie totale: **@item.superficie_total**"
+msgstr "Forokɛnɛ mumɛ: **@item.superficie_total**"
+
+#. type=global
+msgctxt "global"
+msgid "Afficher les parcelles du champ"
+msgstr "Foro Kɛnɛ tigɛlen yɔrɔw jira"
+
+#. type=global
+msgctxt "global"
+msgid "**Choisissez la parcelle à afficher:**"
+msgstr "**Foro Kɛnɛ tigɛlen sugandi**"
+
+#. type=global
+#. The string @local.selected_numero_parcelle should not be translated.
+msgctxt "global"
+msgid "Parcelle N @local.selected_numero_parcelle"
+msgstr "Kɛnɛ N @local.selected_numero_parcelle"
+
+#. type=global
+#. The string **@item.fertilite** should not be translated.
+msgctxt "global"
+msgid "Fertilite du sol: **@item.fertilite**"
+msgstr "Dugu kolo fanga: **@item.fertilite**"
+
+#. type=global
+#. The string **@item.nombre_arbre** should not be translated.
+msgctxt "global"
+msgid "Nombre d'arbres: **@item.nombre_arbre**"
+msgstr "Jiri sun hakɛ: **@item.nombre_arbre**"
+
+#. type=global
+#. The string **@item.superficie_measuree** should not be translated.
+msgctxt "global"
+msgid "Superficie: **@item.superficie_measuree**"
+msgstr "Kɛnɛ hakɛ: **@item.superficie_measuree**"
+
+#. type=global
+#. The string **@item.crop_id** should not be translated.
+msgctxt "global"
+msgid "Culture primaire: **@item.crop_id**"
+msgstr "Sɛnɛfɛn jɔnjɔn: **@item.crop_id**"
+
+#. type=global
+#. The string **@item.nom_variete_culture** should not be translated.
+msgctxt "global"
+msgid "Nom de la varieté: **@item.nom_variete_culture**"
+msgstr "Si tɔgɔ: **@item.nom_variete_culture**"
+
+#. type=global
+#. The string **@item.type_variete_culture** should not be translated.
+msgctxt "global"
+msgid "Type de la varieté: **@item.type_variete_culture**"
+msgstr "Si suguya: **@item.type_variete_culture**"
 
 #. type=global
 msgctxt "global"
@@ -4133,6 +3541,655 @@ msgstr "Aw bɛ se ka t’a fɛ ni bolodacogo sɛbɛn tɔw ye:\n"
 
 #. type=global
 msgctxt "global"
+msgid "Il est très important pour l'UPA d'enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et services utilisés au cours de l'itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n\n"
+"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi des opérations et services payés pour la superficie totale allouée à une culture faite par l'UPA sur la période de semis.\n\n"
+"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l'investissement consenti durant la période de semis sera automatiquement généré par le téléphone à partir des informations collectées sur les coûts pour aider la prise de decision de l'UPA.\n\n"
+"Ainsi, il est important de renseigner correctement les quantités et les coûts pour obtenir et utiliser des informations justes dans la prise de décision.\n\n"
+"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis.\n\n"
+"Ces informations seront accessibles à l'UPA pour faciliter la prise de décision dans le futur."
+msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
+"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
+
+#. type=global
+msgctxt "global"
+msgid "Les autres formulaires de suivi qui completent ce formulaire sont:\n"
+"-*** post-semis***;\n"
+"-***récoltre***.\n"
+"======= MERCI========"
+msgstr "Nɔminɛli sɛbɛnfura wɛrɛ minnu bɛ nin dafa ye:\n"
+"-***danni kɔfɛ ***;\n"
+"-***bɔli waati***.\n"
+"======= I NI CE========"
+
+#. type=global
+msgctxt "global"
+msgid "Saisissez l'année de la campagne agricole"
+msgstr "San samiɲɛ Sɛbɛn"
+
+#. type=global
+msgctxt "global"
+msgid "1. Sélectionnez vos culture(s) principales"
+msgstr "1. Cikɛda ka sɛnɛfen jɔnjɔn kɛlenw ta"
+
+#. type=global
+msgctxt "global"
+msgid "*Les cultures principales sont des cultures dominantes faites par l'UPA sur des grandes superficies avec plus d'investissement en main d'oeuvre et intrants*"
+msgstr "*Sɛnɛfɛn jɔnjɔn ye sɛnɛfɛn kunbabaw ye minnu foro kɛnɛ ka bon ani u baara ni musakaw.*"
+
+#. type=global
+msgctxt "global"
+msgid "2. Sélectionnez les cultures secondaires"
+msgstr "2. Cikɛda ka sɛnɛfɛn dafalan kɛlenw ta"
+
+#. type=global
+msgctxt "global"
+msgid "*Les cultures secondaires sont des cultures faites l'UPA de manière complementaire avec moins d'investissement en main d'oeuvre et intrants*"
+msgstr "*Sɛnɛfɛn dafalanw ye sɛnɛfɛnw ye minnu foro kɛnɛ ka dɔgɔ ani u baara ni musakaw.*"
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture primaire 1"
+msgstr "Sɛnɛfen wɛrɛ fɔlɔ 1 tɔgɔ sɛbɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture primaire 2"
+msgstr "Sɛnɛfen wɛrɛ filana 2 tɔgɔ sɛbɛ"
+
+#. type=global
+msgctxt "global"
+msgid "*Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus*"
+msgstr "*Sɛnɛfen wɛrɛ kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ*"
+
+#. type=global
+msgctxt "global"
+msgid "*La réponse est obligatoire, aucune valeur n'a été donnée!*"
+msgstr "*Jabi wajibiyalen do, hakɛ ma di!*"
+
+#. type=global
+msgctxt "global"
+msgid "La valeur doit être supérieure à 0. Si erreur, retournez décocher la culture."
+msgstr "Djabi ka kan ka tɛmɛ 0 kan. Ni fili dɔ kɛra, aw bɛ sɛnɛfɛn sugandi len bɔ."
+
+#. type=global
+msgctxt "global"
+msgid "*Rappel : 1 drm = 5 FCFA*"
+msgstr "*Hakili jigi : 1 dram = 5 FCFA*"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures ci-dessus"
+msgstr "Sɛnɛfen wɛrɛ kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit d'une culture qui n'existe pas dans la liste des cultures secondaires ci-dessus"
+msgstr "Sɛnɛfen wɛrɛ kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
+
+#. type=global
+msgctxt "global"
+msgid "*Cette culture existe déjà dans la liste standard !*"
+msgstr "*Nin sɛnɛfɛn in ja bɛ sɛbɛ kɔnɔ kɔnɔ kaban!*"
+
+#. type=global
+msgctxt "global"
+msgid "*Cette culture existe déjà dans la liste standard ou est identique à la première !*"
+msgstr "*Nin sɛnɛfɛn in bɛ standard list kɔnɔ kaban!*"
+
+#. type=global
+msgctxt "global"
+msgid "*Culture déjà utilisée ou invalide !*"
+msgstr "*Nin sɛnɛfɛn in sugandi len do kaban walima a tɛ baara la!*"
+
+#. type=global
+msgctxt "global"
+msgid "Coût bloqué à 0 car aucune fumure organique apportée"
+msgstr "Musaka sigilen bɛ 0 kan ba nɔgɔfin ma fara a kan"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune chaux*"
+msgstr "*Fu (0) sɛbɛ ni faranɔgɔ ma do*"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun PNT*"
+msgstr "*Fu (0) sɛbɛ ni burɛmunɔgɔ ma do*"
+
+#. type=global
+msgctxt "global"
+msgid "Coût bloqué à 0 car aucun PNT/PNG apporté"
+msgstr "Musaka ye fu 0 ye, burɛmunɔgɔ ma do"
+
+#. type=global
+msgctxt "global"
+msgid "Coût bloqué à 0 car aucun labour par prestation"
+msgstr "Musaka yeh fu 0 yeh sabu Laburu sara sɔngɔ teyi"
+
+#. type=global
+msgctxt "global"
+msgid "*La quantité de semence achetée de l'ensemble des parcelles*"
+msgstr "*Kɛnɛw bɛ dannisi faralen ɲɔgɔn ka*"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune semence achétée*"
+msgstr "*Fu (0) sɛbɛ ni dannisi ma san"
+
+#. type=global
+msgctxt "global"
+msgid "La reponse doit être 0"
+msgstr "Jabi ka kan kɛ 0 ye"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun herbicide pré-levé*"
+msgstr "*Fu (0) sɛbɛ ni  binnagasi kɔli ma do*"
+
+#. type=global
+msgctxt "global"
+msgid "Superficie totale (ha)"
+msgstr "kɛnɛ hakɛ (taari)"
+
+#. type=global
+msgctxt "global"
+msgid "APPORT FUMURE ORGANIQUE"
+msgstr "NƆGƆFIN"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité de fumure organique (charretée)"
+msgstr "Nɔgɔfin hakɛ (wotoro)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût transport de fumure organique (drm)"
+msgstr "Nɔgɔfin donisara (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "APPORT CHAUX AGRICOLE"
+msgstr "LASO (FARANƆGƆ)"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité chaux (sac)"
+msgstr "Faranɔgɔ hakɛ (bɔrɛ)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût chaux (drm)"
+msgstr "Faranɔgɔ sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "APPORT PNT/PNG"
+msgstr "BURƐMUNƆGƆ"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité PNT/PNG (sac)"
+msgstr "Burɛmunɔgɔ hakɛ (bɔrɛ)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût PNT/PNG (drm)"
+msgstr "Burɛmunɔgɔ sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "LABOUR PAR PRESTATION"
+msgstr "KƐNƐ LABURULEN SARA LA"
+
+#. type=global
+msgctxt "global"
+msgid "Superficie labourée par prestation (ha)"
+msgstr "Kɛnɛ hakɛ laburulen sara la (taari)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût labour par prestation (drm)"
+msgstr "Laburu sara sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "SEMIS"
+msgstr "DANNI"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité de semence achetée (kg)"
+msgstr "Danni si hakɛ san len (kilo)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût semence (drm)"
+msgstr "Danni si sannen sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "HERBICIDAGE PRE-LEVEE"
+msgstr "BINNAGASI KƆLI"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité herbicide pré-levé (flacon)"
+msgstr "Binnagasi kɔli donnen hakɛ (bidɔnni)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût herbicide pré-levé (drm)"
+msgstr "Binnagasi kɔli donnen sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "AUTRE COÛT AU SEMIS"
+msgstr "MUSAKA WƐRƐE DANNI WATI"
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a d'autre(s) coût(s) non renseigné(s)"
+msgstr "A jira ni musaka wɛrɛw bɛ yen minnu ma fɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Y a-t-il d'autres coûts liés aux semis ?"
+msgstr "A jiran ni musaka wɛrɛw beyi danni wati minnu ma ta jate fɛ?"
+
+#. type=global
+msgctxt "global"
+msgid "Coûts des intrants & services SEMIS (drm)"
+msgstr "kɛfenw ni ciw musaka DANNI WATI (darm)"
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur: @field.active_culture_name"
+msgstr "I ka kɔlɔsili, @field.active_culture_name kan, di cogoya ta"
+
+#. type=global
+msgctxt "global"
+msgid "Le coût total des opérations SEMIS des cultures"
+msgstr "Musaka mumɛ DANNI WATI sɛnɛfen jɔnjɔn kɛ lenw ka"
+
+#. type=global
+#. The string @field.nom_autre_cout_semis should not be translated.
+msgctxt "global"
+msgid "Donnez le montant coût (s) autre (s) @field.nom_autre_cout_semis"
+msgstr "@field.nom_autre_cout_semis musaka hakɛ di"
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture secondaire 1"
+msgstr "Sɛnɛfen wɛrɛ 1 kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom de l'autre culture secondaire 2"
+msgstr "Sɛnɛfen wɛrɛ 2 kɛlen cikɛda fɛ min ja tɛ sɛbɛ kɔnɔ"
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Superficie cumulée de toutes les parcelles de @field.active_culture_name"
+msgstr "*@field.active_culture_name kɛnɛ mumɛ*\n"
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS PERIODE DE SEMIS"
+msgstr "KƆLƆSILIW DANNI WAATI"
+
+#. type=global
+msgctxt "global"
+msgid "Il est très important pour l’UPA d’enregistrer et de sauvegarder les informations relatives aux quantités et aux coûts des intrants et des services utilisés au cours de l’itinéraire technique des cultures, en utilisant un outil approprié tel que le téléphone.\n\n"
+"Ce formulaire permet de renseigner :\n"
+"- les quantités totales des intrants achetés ;\n"
+"- les coûts des intrants ;\n"
+"- les coûts des opérations et services payés ;\n\n"
+"pour la superficie totale allouée à une culture par l’UPA durant la période de post-semis.\n\n"
+"Après la saisie de toutes les informations pour l’ensemble des cultures, le montant total de l’investissement consenti durant la période de post-semis sera automatiquement généré par le téléphone, à partir des données collectées. Cela permettra d’aider à la prise de décision de l’UPA.\n\n"
+"Il est donc essentiel de renseigner correctement les quantités et les coûts afin d’obtenir des informations fiables pour une meilleure prise de décision.\n\n"
+"Ce formulaire permet également de renseigner les constats et observations sur une culture durant la période de post-semis.\n\n"
+"Ces informations seront enregistrées et accessibles ultérieurement afin de faciliter la prise de décision dans le futur."
+msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
+"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
+
+#. type=global
+msgctxt "global"
+msgid "1. SARCLAGE"
+msgstr "1. YUGUBALI"
+
+#. type=global
+msgctxt "global"
+msgid "Superficie sarclée par prestation (Ha)"
+msgstr "Foro yugubali sarala (taari)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût total prestation sarclage (drm)"
+msgstr "Foro yugubali sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 aucune prestation de sarclage*"
+msgstr "*Fu (0) sɛbɛ ni yugubali makɛ sarala*"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 aucun apport de NPK*"
+msgstr "*Fu (0) sɛbɛ ni nɔgɔfin ma do*"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun apport d'urée*"
+msgstr "*Fu (0) sɛbɛ ni sɛgɛnin ma do*"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun herbicide*"
+msgstr "*Fu (0) sɛbɛ ni bin fagalan ma do*"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucun insecticide*"
+msgstr "*Fu (0) sɛbɛ ni bagaji ma do*"
+
+#. type=global
+msgctxt "global"
+msgid "2. DÉSHERBAGE"
+msgstr "2. SIƝƐLI"
+
+#. type=global
+msgctxt "global"
+msgid "Superficie désherbée par prestation (Ha)"
+msgstr "Siɲɛli kɛlen sarala hakɛ (taari)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût total prestation de désherbage (drm)"
+msgstr "Siɲɛli sarala sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "3. BUTTAGE"
+msgstr "3. KƆRƆBARILI"
+
+#. type=global
+msgctxt "global"
+msgid "Superficie buttée par prestation (Ha)"
+msgstr "Kɔrɔbarili kɛlen sarala kɛnɛ hakɛ (taari)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût total prestation de buttage (drm)"
+msgstr "Kɔrɔbarili kɛlen sara la sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "1. APPORT NPK"
+msgstr "1. NƆGƆFIN DON"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité NPK (Sacs de 50kg)"
+msgstr "Sεgεni sukubε-sukubε ni fima donnen hakɛ (50 bɔrɛ)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût total NPK (drm)"
+msgstr "Sεgεni sukubε-sukubε ni fima sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "2. APPORT URÉE"
+msgstr "2. SƐGƐNIN DON"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité Urée (Sacs de 50kg)"
+msgstr "Sɛgɛni jɛma donnen hakɛ (50 bɔrɛ)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût total Urée (drm)"
+msgstr "Sɛgɛni jɛma donnen sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "1. HERBICIDAGE"
+msgstr "1. BIN FAGALAN"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité Herbicide utilisée post-levé (flacon)"
+msgstr "Binkɔrɔ fagalan donnen hakɛ (bidɔnni)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût herbicide post-levée (drm)"
+msgstr "Binkɔrɔ fagalan donnen sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "2. INSECTICIDAGE"
+msgstr "2. BAGAJI DON"
+
+#. type=global
+msgctxt "global"
+msgid "Quantité Insecticide (flacon)"
+msgstr "Bagaji donnen hakɛ (bidɔnni)"
+
+#. type=global
+msgctxt "global"
+msgid "Coût total Insecticide (drm)"
+msgstr "Bagaji sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "4. AUTRES COÛTS AU POST-SEMIS"
+msgstr "4. MUSAKA WƐRƐ DANNI KOFƐ"
+
+#. type=global
+msgctxt "global"
+msgid "Ecrivez le nom(s) d'autre(s) coût(s)"
+msgstr "Musaka wɛrɛw tɔgɔw sɛbɛn"
+
+#. type=global
+msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur"
+msgstr "I ka kɔlɔsili di cogoya ta"
+
+#. type=global
+msgctxt "global"
+msgid "Total Investi (Toutes Cultures)"
+msgstr "Sɛnɛfɛn bɛɛ ka musaka lajɛlen"
+
+#. type=global
+msgctxt "global"
+msgid "Partagez vos suggestions ou difficultés rencontrées."
+msgstr "Aw ye aw ka hakilinaw walima aw ka gɛlɛyaw fɔ."
+
+#. type=global
+msgctxt "global"
+msgid "TOTAL INVESTI"
+msgstr "MUSAKA MUMƐ"
+
+#. type=global
+#. The string @field.nom_autre_cout_postsemis should not be translated.
+msgctxt "global"
+msgid "Donnnez le montant coût (s) autre (s) @field.nom_autre_cout_postsemis"
+msgstr "@field.nom_autre_cout_postsemis musaka hakɛ di"
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS PERIODE DE POST-SEMIS"
+msgstr "KƆLƆSILIW DANNI KOFƐ"
+
+#. type=global
+msgctxt "global"
+msgid "Les autres formulaires de suivi qui completent ce formulaire sont:\n"
+"-***récoltre***.\n"
+"======= MERCI========"
+msgstr "Nɔminɛli sɛbɛnfura wɛrɛ minnu bɛ nin dafa ye:\n"
+"-*** bɔli waati***.\n"
+"======= I NI CE========"
+
+#. type=global
+msgctxt "global"
+msgid "Il est très important pour l’UPA d’enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et des services utilisés au cours de l’itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n\n"
+"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi que des opérations et services payés pour la superficie totale allouée à une culture réalisée par l’UPA durant la période de semis.\n\n"
+"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l’investissement consenti durant la période de semis sera automatiquement généré par le téléphone, à partir des informations collectées sur les coûts, afin d’aider à la prise de décision de l’UPA.\n\n"
+"Ainsi, il est important de renseigner correctement les quantités et les coûts afin d’obtenir des informations justes pour la prise de décision.\n\n"
+"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis. Ces informations seront accessibles pour faciliter la prise de décision dans le futur."
+msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ  sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
+"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen  k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
+
+#. type=global
+msgctxt "global"
+msgid "Continuer"
+msgstr "Tɛmɛ ɲɛfɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Production (kg)"
+msgstr "Sɔrɔ hakɛ (kg)"
+
+#. type=global
+msgctxt "global"
+msgid "Superficie récoltée par prestation (ha)"
+msgstr "Bɔli wali tigɛli kɛnɛ hakɛ sarala (taari)"
+
+#. type=global
+msgctxt "global"
+msgid "*Rappel : 1 dram = 5 FCFA*"
+msgstr "*Hakili jigi : 1 dram = 5 FCFA*"
+
+#. type=global
+msgctxt "global"
+msgid "Coût prestation de récolte (drm)"
+msgstr "Bɔli wali tigɛli sara sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "Mettez une valeure positive"
+msgstr "Kata fu (0) ka yɛlɛ"
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Coût de battage pour le @field.active_culture_name (drm)"
+msgstr "Ɲɔ gosi sara sɔngɔ (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "3. FOURRAGE"
+msgstr "3. KALACƐ BAGAN BALO"
+
+#. type=global
+msgctxt "global"
+msgid "Collecte de residues (charretée)"
+msgstr "Kala cɛlen hakɛ (wotoro)"
+
+#. type=global
+msgctxt "global"
+msgid "Production de fânes (botte)"
+msgstr "Kala sɔrɔ hakɛ (siri)"
+
+#. type=global
+msgctxt "global"
+msgid "Nom(s) d'autre(s) coût(s)"
+msgstr "Musaka wɛrɛw tɔgɔ sɛbɛn"
+
+#. type=global
+#. The string @field.nom_autre_cout_recolte should not be translated.
+msgctxt "global"
+msgid "Montant coût (s) autre (s)  @field.nom_autre_cout_recolte"
+msgstr "@field.nom_autre_cout_recolte  musaka hakɛ di"
+
+#. type=global
+msgctxt "global"
+msgid "Ces coûts couvrent des services ou intrants non pris en compte."
+msgstr "Nin bɛ ciw ni kɛfenw minnu ma don sɛbɛn kɔnɔ danni wati la"
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a d'autre(s) coût(s) au post semis non renseignés"
+msgstr "A jiran ni musaka wɛrɛw beyi danni kɔfɛ minnu ma ta jate fɛ"
+
+#. type=global
+msgctxt "global"
+msgid "*La réponse est obligatoire !*"
+msgstr "*Jabi wajibiyalen do !*"
+
+#. type=global
+msgctxt "global"
+msgid "S'il y a plusieurs éléments, donnez le coût agrégé de l'ensemble"
+msgstr "Nin fen minnu musaka ma ta ka cian, uw hakɛw dalajɛlen ka di"
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur @field.active_culture_name"
+msgstr "I ka kɔlɔsili, @field.active_culture_name kan, di cogoya ta: "
+
+#. type=global
+msgctxt "global"
+msgid "Cultures enregistrées"
+msgstr "Sɛnɛfɛnw sɛbɛnnenw"
+
+#. type=global
+#. The following strings should not be translated: 
+#.      @local.v_current_human
+#.      @field.total_cultures_selected
+msgctxt "global"
+msgid "CULTURE @local.v_current_human / @field.total_cultures_selected"
+msgstr "Sɛnɛfen @local.v_current_human / @field.total_cultures_selected"
+
+#. type=global
+#. The string @field.active_culture_name should not be translated.
+msgctxt "global"
+msgid "Culture : @field.active_culture_name"
+msgstr "Sɛnɛfen : @field.active_culture_name"
+
+#. type=global
+msgctxt "global"
+msgid "1. RECOLTE"
+msgstr "1. KƆƆRIBƆ NI ƝƆTIGƐ"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune prestation de recolte*"
+msgstr "*Fu (0) sɛbɛ ni bɔli wali tigɛli ma kɛ sarala*"
+
+#. type=global
+msgctxt "global"
+msgid "2. PRODUCTION"
+msgstr "SƆRƆ"
+
+#. type=global
+msgctxt "global"
+msgid "*Mettez 0 si aucune production obtenue*"
+msgstr "*Fu (0) sɛbɛ ni foye ma sɔrɔ*"
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS PERIODE DE RECOLTE"
+msgstr "KƆLƆSILIW BƆLI WAATI"
+
+#. type=global
+msgctxt "global"
+msgid "INVESTISSEMENT TOTAL UPA"
+msgstr "CIKƐDA KA MUSAKA MUMƐ"
+
+#. type=global
+msgctxt "global"
+msgid "Les informations collectées à travers les formulaires et les évaluations de performances pour votre UPA sont accessibles à la plateforme web: https://cef-mobile.org/login\n"
+"======= MERCI========"
+msgstr "Kunnafɔni di lenw ninnu sɛbɛnfura fɛ ni kimɛli kunnafɔniw bɛ sɔrɔ pilatiform kan: https://cef-mobile.org/login\n"
+"======= I NI CE========"
+
+#. type=global
+msgctxt "global"
 msgid "L'année de la date doit être supérieure ou égale à 2023 !"
 msgstr "San samiɲɛ sugandi len ka kɛ2023 walima ka yɛlɛ !"
 
@@ -4256,19 +4313,19 @@ msgstr "Kɛnɛ N⁰@fields.num_parcelle sɛnɛfen jɔnjɔn ta"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Date de semis de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
-msgstr "@fields.cult_princip dan don kɛnɛ N⁰@fields.num_parcelle kɔnɔ di"
+msgid "Date de semis de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
+msgstr "@local.nom_culture dan don kɛnɛ N⁰@fields.num_parcelle kɔnɔ di"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "@fields.cult_princip : quantité de semence (kg) dans la parcelle N⁰@fields.num_parcelle"
-msgstr "@fields.cult_princip : danni si hakɛ (kilo) kɛnɛ N⁰@fields.num_parcelle kɔnɔ sɛbɛn"
+msgid "@local.nom_culture : quantité de semence (kg) dans la parcelle N⁰@fields.num_parcelle"
+msgstr "@local.nom_culture : danni si hakɛ (kilo) kɛnɛ N⁰@fields.num_parcelle kɔnɔ sɛbɛn"
 
 #. type=global
 #. The string N⁰@fields.num_parcelle should not be translated.
@@ -4284,11 +4341,11 @@ msgstr "Jiri sun minu bɛ kɛnɛ N⁰@fields.num_parcelle kɔnɔ tɔgɔ sɛbɛn"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle?
 msgctxt "global"
-msgid "Indiquez si d’autre (s) culture (s) sont associées avec @fields.cult_princip dans la parcellle N⁰@fields.num_parcelle?"
-msgstr "Sɛnɛfen wɛrɛw jɛlen @fields.cult_princip fɛ ka sɛnɛ kɛnɛ N⁰@fields.num_parcelle  kɔnɔ"
+msgid "Indiquez si d’autre (s) culture (s) sont associées avec @local.nom_culture dans la parcellle N⁰@fields.num_parcelle?"
+msgstr "Sɛnɛfen wɛrɛw jɛlen @local.nom_culture fɛ ka sɛnɛ kɛnɛ N⁰@fields.num_parcelle  kɔnɔ"
 
 #. type=global
 msgctxt "global"
@@ -4305,11 +4362,11 @@ msgstr "Sɛnɛfɛn jɛli kɛnɛ N⁰@fields.num_parcelle la @fields.nom_champ ko
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Sélectionnez les cultures associées à @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
-msgstr "@fields.cult_princip jɛlen do sɛnɛ fen wɛrɛw minnu fɛ kɛnɛ N⁰@fields.num_parcelle kan ta"
+msgid "Sélectionnez les cultures associées à @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
+msgstr "@local.nom_culture jɛlen do sɛnɛ fen wɛrɛw minnu fɛ kɛnɛ N⁰@fields.num_parcelle kan ta"
 
 #. type=global
 #. The string N⁰@fields.num_parcelle should not be translated.
@@ -4340,12 +4397,12 @@ msgstr "Jabi wajibiyalen do, hakɛ ma di!"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle**
 #.      @fields.nom_champ
 msgctxt "global"
-msgid "Superficie de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle** de @fields.nom_champ"
-msgstr "@fields.cult_princip: Kɛnɛ N⁰@fields.num_parcelle boɲan hakɛ *@fields.nom_champ* kɔnɔ\n"
+msgid "Superficie de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle** de @fields.nom_champ"
+msgstr ""
 
 #. type=global
 msgctxt "global"
@@ -4406,11 +4463,11 @@ msgstr "Sɛgɛni jɛma hakɛ (50 bɔrɛ)"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Indiquez si une autre formule d'engrais est apportée à la culture de @fields.cult_princip dans la parcellle  N⁰@fields.num_parcelle"
-msgstr "A jiran ni sɛgɛni suguya wɛrɛ don na kɛnɛ N⁰@fields.num_parcelle la"
+msgid "Indiquez si une autre formule d'engrais est apportée à la culture de @local.nom_culture dans la parcellle  N⁰@fields.num_parcelle"
+msgstr ""
 
 #. type=global
 msgctxt "global"
@@ -4424,20 +4481,20 @@ msgstr "Aw ye hakɛ bɛnnen dɔ sɛbɛn (Kata fu (0) ka yɛlɛ)!"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      @fields.num_parcelle
 #.      @fields.nom_champ
 msgctxt "global"
-msgid "Superficie de @fields.cult_princip dans la parcelle N° @fields.num_parcelle de @fields.nom_champ"
-msgstr "@fields.cult_princip: Kɛnɛ N⁰@fields.num_parcelle boɲan hakɛ *@fields.nom_champ* kɔnɔ\n"
+msgid "Superficie de @local.nom_culture dans la parcelle N° @fields.num_parcelle de @fields.nom_champ"
+msgstr "@local.nom_culture: Kɛnɛ N⁰@fields.num_parcelle boɲan hakɛ *@fields.nom_champ* kɔnɔ\n"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Mesurez à l'aide du GPS la superficie de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
-msgstr "@fields.cult_princip, kɛnɛ N⁰@fields.num_parcelle boɲan suma ni GPS ye"
+msgid "Mesurez à l'aide du GPS la superficie de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
+msgstr "@local.nom_culture, kɛnɛ N⁰@fields.num_parcelle boɲan suma ni GPS ye"
 
 #. type=global
 #. The string @fields.nom_champ should not be translated.
@@ -4454,10 +4511,10 @@ msgid "Indiquez si les tiges de @local.v_nom_cult_prev sont restées et retourn�
 msgstr "A jiran ni @local.v_nom_cult_prev kalaw tola foro N⁰@fields.num_parcelle dukukolo la"
 
 #. type=global
-#. The string @fields.cult_princip should not be translated.
+#. The string @local.nom_culture should not be translated.
 msgctxt "global"
-msgid "Sélectionnez la variété cultivée de @fields.cult_princip"
-msgstr "Danni si suguya sɛnɛ len kɛnɛ N⁰@fields.num_parcelle kɔnɔ tɔgɔ ta"
+msgid "Sélectionnez la variété cultivée de @local.nom_culture"
+msgstr ""
 
 #. type=global
 #. The string **@local.variete_semence** should not be translated.
@@ -4468,28 +4525,28 @@ msgstr "@local.variete_semence danni si suguya sɛnɛ len tɔgɔ sɛbɛn"
 #. type=global
 #. The following strings should not be translated: 
 #.      @local.variete_semence
-#.      *@fields.cult_princip*
+#.      *@local.nom_culture*
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Sélectionnez le type de la variété @local.variete_semence de *@fields.cult_princip* dans la parcelle N⁰@fields.num_parcelle"
-msgstr "@fields.cult_princip si @local.variete_semence kɛnɛ N⁰@fields.num_parcelle  kan si suguya ta "
+msgid "Sélectionnez le type de la variété @local.variete_semence de *@local.nom_culture* dans la parcelle N⁰@fields.num_parcelle"
+msgstr "@local.nom_culture si @local.variete_semence kɛnɛ N⁰@fields.num_parcelle  kan si suguya ta "
 
 #. type=global
 #. The following strings should not be translated: 
 #.      @local.nom_variete
-#.      *@fields.cult_princip*
+#.      *@local.nom_culture*
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Sélectionnez la source de la variété @local.nom_variete de *@fields.cult_princip* dans la parcelle N⁰@fields.num_parcelle"
-msgstr "@fields.cult_princip si @local.variete_semence kɛnɛ N⁰@fields.num_parcelle kan si sɔrɔ cogo ta"
+msgid "Sélectionnez la source de la variété @local.nom_variete de *@local.nom_culture* dans la parcelle N⁰@fields.num_parcelle"
+msgstr "@local.nom_culture si @local.variete_semence kɛnɛ N⁰@fields.num_parcelle kan si sɔrɔ cogo ta"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Ecrivez le nom \"autre source\" de la semence de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle"
-msgstr "@fields.cult_princip kɛnɛ N⁰@fields.num_parcelle si sɔrɔ la cogoya wɛrɛ min fɛ tɔgɔ sɛbɛn"
+msgid "Ecrivez le nom \"autre source\" de la semence de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle"
+msgstr "@local.nom_culture kɛnɛ N⁰@fields.num_parcelle si sɔrɔ la cogoya wɛrɛ min fɛ tɔgɔ sɛbɛn"
 
 #. type=global
 #. The string @item.name should not be translated.
@@ -4514,42 +4571,62 @@ msgstr "Jabi wajibiyalen do!"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Indiquez si l'information de la quantité récoltée de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle est disponible"
-msgstr "A jiran nin @fields.cult_princip sɔrɔ hakɛ kɛnɛ N⁰@fields.num_parcelle kɔnɔ kunafoni beyi\n"
+msgid "Indiquez si l'information de la quantité récoltée de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle est disponible"
+msgstr "A jiran nin @local.nom_culture sɔrɔ hakɛ kɛnɛ N⁰@fields.num_parcelle kɔnɔ kunafoni beyi\n"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "VEUILLEZ CONTINUER. Cependant, vous devez revenir renseigner la quantité récoltée de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle dès que l'information est disponible"
-msgstr "TAKA ƝƐFƐ. Ŋa kɔfε, I kan ka segi ka na ka @fields. cult_princip sɔrɔ hakɛ (kilo) kɛnɛ N⁰@fields.numero_parcelle kɔnɔ do, na kunafoni don la"
+msgid "VEUILLEZ CONTINUER. Cependant, vous devez revenir renseigner la quantité récoltée de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle dès que l'information est disponible"
+msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
 #.      @local.cult_asso_display
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Donnez la production de la culture associée @local.cult_asso_display avec @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle (en kg) :"
-msgstr "@local.cult_asso_display jɛlen @fields.cult_princip a sɔrɔ hakɛ (kilo) kɛnɛ N⁰@fields.num_parcelle kɔnɔ di\n"
+msgid "Donnez la production de la culture associée @local.cult_asso_display avec @local.nom_culture dans la parcelle N⁰@fields.num_parcelle (en kg) :"
+msgstr "@local.cult_asso_display jɛlen @local.nom_culture a sɔrɔ hakɛ (kilo) kɛnɛ N⁰@fields.num_parcelle kɔnɔ di\n"
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
+#.      @local.nom_culture
 #.      N⁰@fields.num_parcelle
 msgctxt "global"
-msgid "Donnez la production de @fields.cult_princip dans la parcelle N⁰@fields.num_parcelle (en kg)"
-msgstr "@fields.cult_princip sɔrɔ hakɛ (kilo) kɛnɛ N⁰@fields.num_parcelle kɔnɔ di\n"
+msgid "Donnez la production de @local.nom_culture dans la parcelle N⁰@fields.num_parcelle (en kg)"
+msgstr "@local.nom_culture sɔrɔ hakɛ (kilo) kɛnɛ N⁰@fields.num_parcelle kɔnɔ di\n"
 
 #. type=global
 #. The string N⁰@fields.num_parcelle should not be translated.
 msgctxt "global"
 msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la parcelle N⁰@fields.num_parcelle"
 msgstr "I ka kɔlɔsili di cogoya ta kɛnɛ N⁰@fields.num_parcelle"
+
+#. type=global
+msgctxt "global"
+msgid "Entrez par écrit l'information supplémentaire."
+msgstr "Kunnafoni wɛrɛ sɛbɛn"
+
+#. type=global
+msgctxt "global"
+msgid "Enregistrez par vidéo l'information supplémentaire."
+msgstr "Kunnafoni wɛrɛ sɛbɛnni vidiyo la."
+
+#. type=global
+msgctxt "global"
+msgid "Enregistrez par vocal l'information supplémentaire."
+msgstr "Kunafoni kumakan fɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Enregistrez par image l'information supplémentaire."
+msgstr "Kunafoni foto fɛ"
 
 #. type=global
 msgctxt "global"
@@ -4678,11 +4755,11 @@ msgstr "KƐNƐ N⁰@fields.num_parcelle BOƝAN HAKƐ CƆYI *@fields.nom_champ* L
 
 #. type=global
 #. The following strings should not be translated: 
-#.      @fields.cult_princip
-#.      DE*@fields.nom_champ*
+#.      @local.nom_culture
+#.      *@fields.nom_champ*
 msgctxt "global"
-msgid "MESURE DE SUPERFICIE DE LA PARCELLE N⁰ @fields.cult_princip DE*@fields.nom_champ*"
-msgstr "KƐNƐ N⁰@fields.num_parcelle BOƝAN HAKƐ SUMALI *@fields.nom_champ* LA"
+msgid "MESURE DE SUPERFICIE DE LA PARCELLE N⁰ @local.nom_culture DE *@fields.nom_champ*"
+msgstr ""
 
 #. type=global
 #. The following strings should not be translated: 
@@ -4715,353 +4792,10 @@ msgid "Choisissez l'année"
 msgstr "San sugandi"
 
 #. type=global
+#. The string @local.superficie_calc should not be translated.
 msgctxt "global"
-msgid "CEF-M"
-msgstr "CEF-M"
-
-#. type=global
-msgctxt "global"
-msgid "Bienvenue !"
-msgstr "Aw Bissimila !"
-
-#. type=global
-msgctxt "global"
-msgid "Des estimations de meilleure qualité pour de meilleures décisions agricoles"
-msgstr "Jateminɛw ɲuman caman walasa ka latigɛ ɲumanw ta sɛnɛkɛli la."
-
-#. type=global
-msgctxt "global"
-msgid "Scanner QR code"
-msgstr "Cikɛda nimɔrɔ lajɛ ni kamera ye."
-
-#. type=global
-msgctxt "global"
-msgid "Navigation"
-msgstr "Yɔrɔw la taama"
-
-#. type=global
-msgctxt "global"
-msgid "Accédez rapidement aux différentes étapes du processus :"
-msgstr "Sɛgɛsɛgɛli cogoya kunnafoniw la waati dɔɔnin kɔnɔ :"
-
-#. type=global
-msgctxt "global"
-msgid "PLANIFICATION"
-msgstr "BOLODALI"
-
-#. type=global
-msgctxt "global"
-msgid "SUIVI DE CAMPAGNE"
-msgstr "SAMIƝƐ KƆLƆSILI"
-
-#. type=global
-msgctxt "global"
-msgid "EVALUATION"
-msgstr "JATEMINƐLI"
-
-#. type=global
-msgctxt "global"
-msgid "Connexion CEF-M"
-msgstr " CEF-M donni"
-
-#. type=global
-msgctxt "global"
-msgid "Veuillez entrer votre code UPA pour accéder à l'application :"
-msgstr "I ka Cikɛda nimɔrɔ sɛbɛn walasa ka don nin application kɔnɔ :"
-
-#. type=global
-msgctxt "global"
-msgid "Code UPA"
-msgstr "Cikɛda nimɔrɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Se connecter"
-msgstr "Don appili kɔnɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Code UPA incorrect !"
-msgstr "Cikɛda nimɔrɔ ma ɲɛ!"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie Champs"
-msgstr "Foro kɛnɛ hakɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Semis"
-msgstr "Danni"
-
-#. type=global
-msgctxt "global"
-msgid "Post Semis"
-msgstr "Danni kofɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Récolte"
-msgstr "KƆƆRIBƆ NI ƝƆTIGƐ"
-
-#. type=global
-msgctxt "global"
-msgid "Unité de Production Agricole (UPA)"
-msgstr "CIKƐDA KUNAFONI "
-
-#. type=global
-msgctxt "global"
-msgid "Le code de l'UPA doit s'afficher ici, sinon revenez en arrière pour re-scanner le bon code, ou ne faites pas de scan de qr-code si votre objectif est seulement de tester ce formulaire."
-msgstr "Cikɛda numero kan ka ka  bɔ yan, ni o tɛ, seki kɔfɛ ka kamera jɔ numero ɲuma ka, wali seki kɔfɛ ka kamera jɔli toyi ka'a ta ɲɛfɛ ni laɲini ye sɛbɛnfura kɔnɔ la lajɛli ye"
-
-#. type=global
-msgctxt "global"
-msgid "Choix de la composante"
-msgstr "A fɛnw sugandili"
-
-#. type=global
-msgctxt "global"
-msgid "Enrôlement"
-msgstr "Cikɛda ka kunafoniw sɛbɛnni"
-
-#. type=global
-msgctxt "global"
-msgid "Cultures de l'UPA"
-msgstr "Cikɛda ka sɛnɛfen"
-
-#. type=global
-msgctxt "global"
-msgid "Alimentation Humaine"
-msgstr "Cikɛda mɔgɔw ka balo"
-
-#. type=global
-msgctxt "global"
-msgid "Alimentation Animale"
-msgstr "Cikɛda baganw ka balo"
-
-#. type=global
-msgctxt "global"
-msgid "Dépenses de l'UPA"
-msgstr "Cikɛda ka san musaka ɲɛbilataw"
-
-#. type=global
-msgctxt "global"
-msgid "Fumure organique"
-msgstr "Cikɛda nɔgɔfin ko dugukolo ɲɛnamayali kama"
-
-#. type=global
-msgctxt "global"
-msgid "LOGIQUE DE RÉCUPÉRATION (PULLDATA) -- Pas encore dispo"
-msgstr "A ma sɔrɔ fɔlɔ"
-
-#. type=global
-msgctxt "global"
-msgid "Choisissez une langue:"
-msgstr "Kan dɔ sugandi:"
-
-#. type=global
-msgctxt "global"
-msgid "Entrez votre code UPA"
-msgstr "Cikɛda nimɔrɔ sɛbɛn"
-
-#. type=global
-msgctxt "global"
-msgid "Commencer"
-msgstr "A daminɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Il est très important pour l’UPA d’enregistrer et de sauvegarder des informations sur les quantités et les coûts des intrants et des services utilisés au cours de l’itinéraire technique de ses cultures, en utilisant un outil approprié tel que le téléphone.\n\n"
-"Ce formulaire permet de renseigner les quantités totales et les coûts des intrants achetés, ainsi que des opérations et services payés pour la superficie totale allouée à une culture réalisée par l’UPA durant la période de semis.\n\n"
-"Après avoir renseigné toutes les informations demandées pour toutes les cultures, le montant total de l’investissement consenti durant la période de semis sera automatiquement généré par le téléphone, à partir des informations collectées sur les coûts, afin d’aider à la prise de décision de l’UPA.\n\n"
-"Ainsi, il est important de renseigner correctement les quantités et les coûts afin d’obtenir des informations justes pour la prise de décision.\n\n"
-"De plus, ce formulaire permet de renseigner les constats et observations concernant une culture au cours de la période de semis. Ces informations seront accessibles pour faciliter la prise de décision dans le futur."
-msgstr "A nafa ka bon kosɛbɛ, cikɛda ma, ka kunnafoniw ta ani k’u mara ka ɲɛ cogoya fɛ i n’a fɔ telefɔni, sɛnɛ kɛfenw ni baara saralenw hakɛ n’u musakaw kan minnu waleyala foro kɔnɔ  sɛnɛ wati la, sɛnɛfɛn kelen-kelen bɛ k'un kan. \n"
-"Nin telefɔni sɛbɛn in b’a to i bɛ se ka kɛfen santaw hakɛ bɛɛ lajɛlen n’u musaka bɛɛ sɛbɛn, ka fara baara saralenw kan, foro kɛnɛ hakɛ min dira sɛnɛfɛn dɔ ma cikɛda fɛ danni waati kɔnɔ. Kunnafoni ɲinilenw bɛɛ dilen kɔfɛ sɛnɛfɛn kelen-kelen k’un kan, musaka kɛ lenw danni waati kɔnɔ bɛɛ lajɛlen bɛna kɛɲɔgɔn ka a yɛrɛma telefɔni fɛ walasa ka cikɛda ka latigɛw dɛmɛ. O la, a nafa ka bon ka kɛfenw hakɛw ani u musakaw hakɛw jɔnjɔn di ka ɲɛ kɔsɛbɛ walasa ka kunnafoni lakikaw sɔrɔ ani ka baara kɛ ni u ye latigɛw la. Ka fara o kan, nin telefɔni sɛbɛn in b’a to i bɛ se ka jateminɛw ni kɔlɔsiliw don sɛnɛfɛn kelen-kelen  k'un kan danni waati la. O kunnafoniw bɛna lasako walasa ka latigɛw nɔgɔya don nataw la."
-
-#. type=global
-msgctxt "global"
-msgid "Continuer"
-msgstr "Tɛmɛ ɲɛfɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Production (kg)"
-msgstr "Sɔrɔ hakɛ (kg)"
-
-#. type=global
-msgctxt "global"
-msgid "Superficie récoltée par prestation (ha)"
-msgstr "Bɔli wali tigɛli kɛnɛ hakɛ sarala (taari)"
-
-#. type=global
-msgctxt "global"
-msgid "*Rappel : 1 dram = 5 FCFA*"
-msgstr "*Hakili jigi : 1 dram = 5 FCFA*"
-
-#. type=global
-msgctxt "global"
-msgid "Coût prestation de récolte (drm)"
-msgstr "Bɔli wali tigɛli sara sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "Mettez une valeure positive"
-msgstr "Kata fu (0) ka yɛlɛ"
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Coût de battage pour le @field.active_culture_name (drm)"
-msgstr "Ɲɔ gosi sara sɔngɔ (drm)"
-
-#. type=global
-msgctxt "global"
-msgid "3. FOURRAGE"
-msgstr "3. KALACƐ BAGAN BALO"
-
-#. type=global
-msgctxt "global"
-msgid "Collecte de residues (charretée)"
-msgstr "Kala cɛlen hakɛ (wotoro)"
-
-#. type=global
-msgctxt "global"
-msgid "Production de fânes (botte)"
-msgstr "Kala sɔrɔ hakɛ (siri)"
-
-#. type=global
-msgctxt "global"
-msgid "Nom(s) d'autre(s) coût(s)"
-msgstr "Musaka wɛrɛw tɔgɔ sɛbɛn"
-
-#. type=global
-#. The string @field.nom_autre_cout_recolte should not be translated.
-msgctxt "global"
-msgid "Montant coût (s) autre (s)  @field.nom_autre_cout_recolte"
-msgstr "@field.nom_autre_cout_recolte  musaka hakɛ di"
-
-#. type=global
-msgctxt "global"
-msgid "Ces coûts couvrent des services ou intrants non pris en compte."
-msgstr "Nin bɛ ciw ni kɛfenw minnu ma don sɛbɛn kɔnɔ danni wati la"
-
-#. type=global
-msgctxt "global"
-msgid "Indiquez s'il y a d'autre(s) coût(s) au post semis non renseignés"
-msgstr "A jiran ni musaka wɛrɛw beyi danni kɔfɛ minnu ma ta jate fɛ"
-
-#. type=global
-msgctxt "global"
-msgid "*La réponse est obligatoire !*"
-msgstr "*Jabi wajibiyalen do !*"
-
-#. type=global
-msgctxt "global"
-msgid "S'il y a plusieurs éléments, donnez le coût agrégé de l'ensemble"
-msgstr "Nin fen minnu musaka ma ta ka cian, uw hakɛw dalajɛlen ka di"
-
-#. type=global
-msgctxt "global"
-msgid "Enregistrez par vidéo l'information supplémentaire."
-msgstr "Kunnafoni wɛrɛ sɛbɛnni vidiyo la."
-
-#. type=global
-msgctxt "global"
-msgid "Enregistrez par image l'information supplémentaire."
-msgstr "Kunafoni foto fɛ"
-
-#. type=global
-msgctxt "global"
-msgid "Enregistrez par vocal l'information supplémentaire."
-msgstr "Kunafoni kumakan fɛ"
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur @field.active_culture_name"
-msgstr "I ka kɔlɔsili, @field.active_culture_name kan, di cogoya ta: "
-
-#. type=global
-msgctxt "global"
-msgid "Cultures enregistrées"
-msgstr "Sɛnɛfɛnw sɛbɛnnenw"
-
-#. type=global
-#. The following strings should not be translated: 
-#.      @local.v_current_human
-#.      @field.total_cultures_selected
-msgctxt "global"
-msgid "CULTURE @local.v_current_human / @field.total_cultures_selected"
-msgstr "Sɛnɛfen @local.v_current_human / @field.total_cultures_selected"
-
-#. type=global
-#. The string @field.active_culture_name should not be translated.
-msgctxt "global"
-msgid "Culture : @field.active_culture_name"
-msgstr "Sɛnɛfen : @field.active_culture_name"
-
-#. type=global
-msgctxt "global"
-msgid "1. RECOLTE"
-msgstr "1. KƆƆRIBƆ NI ƝƆTIGƐ"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune prestation de recolte*"
-msgstr "*Fu (0) sɛbɛ ni bɔli wali tigɛli ma kɛ sarala*"
-
-#. type=global
-msgctxt "global"
-msgid "2. PRODUCTION"
-msgstr "SƆRƆ"
-
-#. type=global
-msgctxt "global"
-msgid "*Mettez 0 si aucune production obtenue*"
-msgstr "*Fu (0) sɛbɛ ni foye ma sɔrɔ*"
-
-#. type=global
-msgctxt "global"
-msgid "OBSERVATIONS PERIODE DE RECOLTE"
-msgstr "KƆLƆSILIW BƆLI WAATI"
-
-#. type=global
-msgctxt "global"
-msgid "Entrez par écrit l'information supplémentaire."
-msgstr "Kunnafoni wɛrɛ sɛbɛn"
-
-#. type=global
-msgctxt "global"
-msgid "INVESTISSEMENT TOTAL UPA"
-msgstr "CIKƐDA KA MUSAKA MUMƐ"
-
-#. type=global
-msgctxt "global"
-msgid "FIN DU FORMULAIRE"
-msgstr "SƐBƐNFURA LABAN"
-
-#. type=global
-msgctxt "global"
-msgid "Les informations collectées à travers les formulaires et les évaluations de performances pour votre UPA sont accessibles à la plateforme web: https://cef-mobile.org/login\n"
-"======= MERCI========"
-msgstr "Kunnafɔni di lenw ninnu sɛbɛnfura fɛ ni kimɛli kunnafɔniw bɛ sɔrɔ pilatiform kan: https://cef-mobile.org/login\n"
-"======= I NI CE========"
-
-#. type=global
-msgctxt "global"
-msgid "Identification de l'Unité de Production Agricole (UPA) par QR code"
-msgstr "CIKƐDA KUNAFONI TAALI NI QR CODE YE"
-
-#. type=global
-msgctxt "global"
-msgid "Utilisez la camera pour scanner votre code"
-msgstr "Kamera jɔ kunafoni sɛbɛ ka"
-
-#. type=global
-msgctxt "global"
-msgid "Scanner un code"
-msgstr "Cikɛda nimɔrɔ lajɛ ni kamera ye"
+msgid "La superficie mesuree est : @local.superficie_calc"
+msgstr ""
 
 #. type=global
 msgctxt "global"
@@ -5360,6 +5094,381 @@ msgstr "KƆLCSILIW CIKƐDA NƆGƆFIN KO KAN"
 
 #. type=global
 msgctxt "global"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la production de la fumure organique"
+msgstr "I ka kɔlɔsili di cogoya ta cikɛda ka nɔgɔfin ko kan"
+
+#. type=global
+msgctxt "global"
+msgid "Les autres formulaires de planification qui completent ce formulaire sont:\n\n"
+"- **l'alimentation humaine de l'UPA**;\n"
+"- **les depenses annuelles de l'UPA**.\n"
+"---\n\n"
+"**MERCI**"
+msgstr "Bolodali sɛbɛnfura wɛrɛ minnu bɛ nin sɛbɛnfura in dafa ye:\n"
+"-***Cikɛda mɔgɔw ka balo***;\n"
+"-***Cikɛda ka san musaka ɲɛbilataw***.\n"
+"======= I NI CE========"
+
+#. type=global
+msgctxt "global"
+msgid "Identification de l'Unité de Production Agricole (UPA) par QR code"
+msgstr "CIKƐDA KUNAFONI TAALI NI QR CODE YE"
+
+#. type=global
+msgctxt "global"
+msgid "Utilisez la camera pour scanner votre code"
+msgstr "Kamera jɔ kunafoni sɛbɛ ka"
+
+#. type=global
+msgctxt "global"
+msgid "Scanner un code"
+msgstr "Cikɛda nimɔrɔ lajɛ ni kamera ye"
+
+#. type=global
+msgctxt "global"
+msgid "1 drm = 5 FCFA"
+msgstr "1 dram = 5 FCFA"
+
+#. type=global
+msgctxt "global"
+msgid "Les exploitations agricoles font face à plusieurs types de dépenses au cours d’une année, tels que les dépenses annuelles récurrentes (frais de condiments, éducation, santé, etc.), et les  grosses dépenses non-récurrentes (le mariage, achat d’équipement, construction, etc.). \n\n"
+"Cette diversité de types de dépenses pose une difficulté fondamentale d’agrégation pour la planification. \n\n"
+"Ce formulaire a pour objectif d'aider votre UPA à calculer et à additionner les dépenses annuelles prévisionnelles afin de faciliter la planification."
+msgstr "Cikɛdaw bɛ musaka suguya caman kɛ san kɔnɔ, o dɔw ye don-ngo-don walima san-o-san musakaw ye (na sɔngɔ, kalan kow, kɛnɛya kow, o ɲɔgɔnw) ani musaka baw minnu tɛ kɛ tuma bɛ (muso furuw, cikɛminɛn san, sojɔw, o ɲɔgɔnw). Musakaw suguya caya ninnu farali ɲɔgɔn ka ye gɛlɛya ba ye cikɛdaw ka bolodali la. Nin sɛbɛn fura nin dabɔ la ka cikɛda dɛmɛ ka musakaw ɲɛbila taw jate bɔ ni ku fara ɲɔgɔn ka walassa ka bolodali nɔgɔya."
+
+#. type=global
+msgctxt "global"
+msgid "PREVISIONS DES DEPENSES ANNUELLES RECURRENTES"
+msgstr "SAN O SAN MUSAKA MISƐNNIW ƝƐBILA"
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES DE CONDIMENTS DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr "CIKƐDA NA SƆNGƆ MUSAKAW SAN KURA NATA"
+
+#. type=global
+msgctxt "global"
+msgid "Approche d'estimation des dépenses annuelles previsionnelles de condiments de l'UPA :"
+msgstr "Cikɛda ka san kelen na songɔ musakaw ɲɛbila jate kɛ cogo:"
+
+#. type=global
+msgctxt "global"
+msgid "Montant journalier de frais de condiments est multiplié par 365 jours pour obtenir le montant prévisionnel des dépenses annuelles de condiments"
+msgstr "Tile kelen na sɔngɔ musaka hakɛ sigiyɔrɔma 365 (san donw hakɛ) bɛ bɛn san kelen na sɔngɔ musaka hakɛ ma"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le frais de condiment journalier (drm) de votre UPA"
+msgstr "Tile kelen na sɔngɔ musaka hakɛ di"
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de condiments de l'UPA:"
+msgstr "Cikɛda ka san kelen na sɔngɔ musaka ɲɛbilata hakɛ ye drm:"
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES DE SANTE DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr "CIKEDA MƆGƆW KA KƐNƐYA KOW MUSAKAW SAN NATA LA"
+
+#. type=global
+msgctxt "global"
+msgid "Approche d'estimation des dépenses annuelles previsionnelles de santé des membres de l'UPA:"
+msgstr "Cikɛda mɔgɔw ka kɛnɛya san kelen musakaw ɲɛbila jate kɛ cogo:"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit des dépenses de santé des personnes qui résideront dans l'UPA durant plus de 6 mois au cours de l'année prochaine.\n\n"
+"Pour chaque personne qui résidera dans l'UPA, il faut prévoir 3000 drm/an comme frais médicaux du traitement d'une maladie très fréquente telle que le paludisme, la fièvre typhoïde et les bronchites. \n\n"
+"Ainsi, le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA."
+msgstr "Nin bɛ mɔgɔw ka kɛnɛya musakaw kan minnu bɛna sigi cikɛda kɔnɔ san kura nata la.\n"
+"A ka kan ka drm 3000 ɲɛbila mɔgɔ kelen ka kɛnɛya musaka kama. Nin drm 3000 bɛ bɛn furakɛli musakaw ma bana minnu bɛ mɔgɔ minɛ kosɛbɛ san kono, i n’a fɔ sumayabana, tifoyidi ani sɔgɔsɔgɔ.\n"
+"O la, drm 3000 sigiyɔrɔma mɔgɔ hakɛ bɛ bɛn cikɛda mɔgɔw ka kɛnɛya musaka mumɛ ɲɛbila ma."
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le nombre de personnes qui résideront dans l'UPA"
+msgstr "Mɔgɔ min bɛna sigi cikɛda kɔnɔ hakɛ  di"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit des personnes qui resideront dans l'UPA au cours de la prochaine nouvelle année"
+msgstr "Olu ye mɔgɔw ye minnu bɛna sigi cikɛda kɔnɔ san kura nata kɔnɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de santé humaine de l'UPA:"
+msgstr "Cikɛda ka san kelen kɛnɛya musaka ɲɛbila hakɛ ye:"
+
+#. type=global
+msgctxt "global"
+msgid "Le calcul est fait en multipliant 3000 drm par le nombre de personnes qui résideront dans l'UPA"
+msgstr "Jatebɔ bɛ kɛ ni drm 3000 caya ye ni mɔgɔ hakɛ ye minnu bɛ cikɛda kɔnɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit du frais de scolarité des enfants de 7 à 25 ans.\n\n"
+"Pour ce faire, on calcule d'abord le montant prévisionnel par niveau de scolarité en multipliant le nombre d'enfants à scolariser par les frais de scolarité d'un enfant. \n"
+"- Le nombre d'enfants scolarisés **au niveau premier cycle** et les frais annuels de scolarité par enfant.\n"
+"- Le nombre d'enfants scolarisés **au niveau second cycle** et les frais annuels de scolarité par enfant.\n"
+"- Le nombre d'enfants scolarisés **au niveau lycée ou école professionnelle** le frais annuel de scolarité par enfant.\n"
+"- Le nombre d'enfants scolarisés **au niveau universitaire** et les frais annuels de scolarité par enfant.\n\n\n"
+"Ensuite, on additionne les montants prévisionnels de tous les niveaux pour obtenir le montant total prévisionnel des dépenses annuelles de l'éducation."
+msgstr "Cikɛda denmisɛnw ka san kalan musakaw ɲɛbila jate kɛ cogo:\n"
+"Nin bɛ denmisɛnw, minnu si bɛ san 7 fo san 25, ka kalan kow musakaw kan.\n"
+"Walasa k’o kɛ, denmisɛnw minnu bɛna kɛ kalan da kelen la musakaw bɛ jatebɔ fɔlɔ. Kalan da kelen kalandenw ka musakaw mumɛ bɛ bɛn ni kalenden kelen ka musaka sigiyɔrɔ ma hakɛ ye mɔgɔw hakɛ la.\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun fɔlɔ kalanda la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **kun filana kalanda la** ani  mɔgɔ kelen ka musaka san kɔnɔ.\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **sanfɛ walima baara ɲɛdon kalanda la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
+"- Denmisɛn hakɛ minnu tɔgɔ sɛbɛnna **Kalanso ba la** ani mɔgɔ kelen ka musaka san kɔnɔ.\n"
+"O kɔfɛ, kalan daw musakaw hakɛw bɛ fara ɲɔgɔn kan walasa ka san kura kalan kow musakaw mumɛ ɲɛbila bɛɛ sɔrɔ."
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit de la scolarisation à l'école ou la medersa"
+msgstr "Lacɔli walima madarassa kalan"
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES DE L'UPA"
+msgstr "CIKƐDA KA SAN MUSAKA ƝƐBILATAW"
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de condiments"
+msgstr "Cikɛda ka san kelen na sɔngɔ musaka ɲɛbilata hakɛ ye"
+
+#. type=global
+msgctxt "global"
+msgid "Montant prévisionnel des dépenses annuelles de santé humaine"
+msgstr "Cikɛda ka san kelen kɛnɛya musaka ɲɛbila hakɛ ye"
+
+#. type=global
+msgctxt "global"
+msgid "Approche d'estimation des dépenses annuelles previsionnelles de l'éducation de l'UPA"
+msgstr "Cikɛda denmisɛnw ka san kalan musakaw ɲɛbila jate kɛ cogo"
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a des enfants de 7 à 25 ans de votre UPA qui sont scolarisés"
+msgstr "A jirali ni cikɛda denmisɛnw san 7 fo san 25 bɛ kalan la"
+
+#. type=global
+msgctxt "global"
+msgid "Selectionnez les niveaux scolaires de fréquentation des enfants de 7 à 25 ans de votre UPA"
+msgstr "Cikɛda denmisɛnw san 7 fo san 25 bɛ kalan daw minnu la ta"
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le nombre d'enfants de l'UPA inscrit au @fields.niveau_text"
+msgstr "Denmisɛn minnu bɛ @fields.niveau_text  la hakɛ di"
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le frais annuel de scolarité d'un enfant au @fields.niveau_text en drm"
+msgstr "Denmisɛn kelen @fields.niveau_text  la ka san kalo sara hakɛ (drm) di"
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le frais annuel de fourniture scolaire d'un enfant au @fields.niveau_text en drm"
+msgstr "Denmisɛn kelen @fields.niveau_text  la ka san kalan kɛ minɛw musaka hakɛ (drm) di"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit des frais de fournitures scolaires (sac, ardoise, crayon, bic, livres, la craie, etc.) d'un enfant"
+msgstr "Denmisɛn kelen ka kalan minɛw, i n’a fɔ: mbala, walaha, kreyon, biki, gafew, lakrɛ, ani fɛn wɛrɛw"
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez les frais quotidiens de déplacement aller-retour entre la maison et l'école d'un enfant du @fields.niveau_text en drm"
+msgstr "Denmisɛn kelen @fields.niveau_text  la ka tile kelen kalanso ta'a ni ka segi musaka hakɛ (drm) di"
+
+#. type=global
+#. The string @fields.niveau_text should not be translated.
+msgctxt "global"
+msgid "Donnez le frais quotidien de récreation d'un enfant au @fields.niveau_text en drm"
+msgstr "Denmisɛn kelen @fields.niveau_text  la ka tile kelen rɛkɛrɛyasiyon wari musaka hakɛ (drm) di"
+
+#. type=global
+#. The following strings should not be translated: 
+#.      @fields.nombre_enfants
+#.      @fields.niveau_text
+msgctxt "global"
+msgid "**Frais annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA sont: **"
+msgstr "**San Musakaw denmisɛn @fields.nombre_enfants  minnu bɛ @fields.niveau_text la:**"
+
+#. type=global
+msgctxt "global"
+msgid "Les frais annuels de récréation sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
+msgstr "San rɛkɛrɛyasiyon wari musaka jateminɛ = tile kelen rɛkɛrɛyasiyon wari musaka × 160 tile. Tile 160 ye tile 5 dɔgɔkun kɔnɔ, kalo 8 kɔnɔ.*1drm= 5 FCFA*"
+
+#. type=global
+msgctxt "global"
+msgid "Les frais annuels de déplacement sont calculés en multipliant les frais journaliers par 160 jours (5 jours par semaine pendant 8 mois)"
+msgstr "San kalanso ta'a ni ka segi musaka jateminɛ = tile kelen ka alanso ta'a ni ka segi musaka × 160 tile. Tile 160 ye tile 5 dɔgɔkun kɔnɔ, kalo 8 kɔnɔ.\n"
+"*1drm= 5 FCFA*"
+
+#. type=global
+msgctxt "global"
+msgid "Scolarité annuelle"
+msgstr "San kalo sara musaka mumɛ hakɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Fourniture scolaire"
+msgstr "Kalan kɛ minɛw musaka hakɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Transport scolaire"
+msgstr "San kalanso ta'a ni ka segi musaka hakɛ"
+
+#. type=global
+msgctxt "global"
+msgid "Frais récréation"
+msgstr "San rɛkɛrɛyasiyon wari musaka hakɛ"
+
+#. type=global
+#. The following strings should not be translated: 
+#.      @fields.nombre_enfants
+#.      @fields.niveau_text
+msgctxt "global"
+msgid "**Frais totaux annuels des @fields.nombre_enfants enfants du @fields.niveau_text de l'UPA**"
+msgstr "**San musaka mumɛ denmisɛn @fields.nombre_enfants  minnu bɛ @fields.niveau_text la ka:**"
+
+#. type=global
+msgctxt "global"
+msgid "MONTANT PREVISIONNEL DE L'EDUCATION DES ENFANTS"
+msgstr "DENMISƐNW KA KALAN KOW MUSAKAW ƝƐSIGILEN"
+
+#. type=global
+#. The string @fields.select_niveau_scolaire should not be translated.
+msgctxt "global"
+msgid "Frais totaux annuels de(s) enfants du @fields.select_niveau_scolaire"
+msgstr "Denmisɛn minu bɛ @fields.select_niveau_scolaire  ka san kalan ko musaka hake "
+
+#. type=global
+#. The string @fields.totaux_frais_education should not be translated.
+msgctxt "global"
+msgid "Frais totaux sont : @fields.totaux_frais_education drm"
+msgstr "san kalan ko musaka mumew denmisɛn minnu bɛ : drm @fields.totaux_frais_education  "
+
+#. type=global
+msgctxt "global"
+msgid "Frais totaux annuels sont :"
+msgstr "San musaka mumew ye:"
+
+#. type=global
+msgctxt "global"
+msgid "DEPENSES D'EDUCATION DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr "CIKƐDA DENMISƐNW KA KALAN KOW MUSAKAW SAN KURA NATA"
+
+#. type=global
+msgctxt "global"
+msgid "AUTRES PETITES DEPENSES DE L'ANNEE PROCHAINE DE L'UPA"
+msgstr "CIKEDA MUSAKA MISƐNNIW WƐRƐW SAN NATA LA"
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a une autre petite dépénse de l'UPA à prendre en compte"
+msgstr "A jira ni cikɛda musaka misɛnnin wɛrɛ be ye min ka kan ka jate"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit de toute autre dépénse recurrente non mentionnée"
+msgstr "Nin ye musaka misɛnni wɛrɛ ye min ma fɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le nom d'autre dépénse prévisionnelle de l'année à prendre en compte"
+msgstr "Musaka misɛnnin wɛrɛ ɲɛbilalen min bɛna kɛ san kura kɔnɔ tɔgɔ sɛbɛn"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant d'autre dépénse prévisionnelle:"
+msgstr "Musaka misɛnnin wɛrɛ ɲɛbilalen hakɛ sɛbɛn:"
+
+#. type=global
+msgctxt "global"
+msgid "PREVISONS DES INVESTISSEMENTS"
+msgstr "MUSAKA BAW ƝƐBILA"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant prévisionnel des investissements pour la construction maison (drm)"
+msgstr "So jɔ musaka ɲɛbilalen hakɛ sɛbɛn (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant prévisionnel des investissement pour le mariage (drm)"
+msgstr "Kɔɲɔ ko musaka ɲɛbilalen hakɛ sɛbɛn (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant prévisionnel des investissement pour l'équipement (drm)"
+msgstr "Baara minɛnw musaka ɲɛbilalen hakɛ sɛbɛn (drm)"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit du charue, charrettte, tracteur, moto, trycles, motoculteur, etc."
+msgstr "Cikɛminenw ina fo, wotoro, tarakitɛri, moto, moto sen saba, katakatani, a ɲɔgɔnnaw ye. "
+
+#. type=global
+msgctxt "global"
+msgid "PREVISONS  AUTRES INVESTISSEMENTS"
+msgstr "MUSAKA BAW WƐRƐW ƝƐBILA"
+
+#. type=global
+msgctxt "global"
+msgid "Indiquez s'il y a une autre investissement de l'UPA à prendre en compte"
+msgstr "A jira ni cikɛda musaka baw wɛrɛ be ye min ka kan ka jate"
+
+#. type=global
+msgctxt "global"
+msgid "Il s'agit de toute autre investissement non mentionnée"
+msgstr "Nin ye musaka baw wɛrɛ ye min ma fɔ"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le nom d'autre investissement à prendre en compte"
+msgstr "Musaka ba wɛrɛ nin ɲɛbilataw min bɛna kɛ san kura kɔnɔ tɔgɔ sɛbɛn"
+
+#. type=global
+msgctxt "global"
+msgid "Donnez le montant d'autre dépénse d'investissement:"
+msgstr "Musaka ba wɛrɛ nin ɲɛbilata hakɛ sɛbɛn:"
+
+#. type=global
+msgctxt "global"
+msgid "TOTAUX DES DEPENSES PREVUES"
+msgstr "MUSAKA ƝƐBILATAW MUMƐ"
+
+#. type=global
+msgctxt "global"
+msgid "Totaux des dépenses previsionnels récurrentes de l'année (drm)"
+msgstr "San kura musaka misɛnniiw ɲɛbilatw mumɛ (drm) ye"
+
+#. type=global
+msgctxt "global"
+msgid "Totaux des dépenses previsionnels d'investissement de l'année (drm)"
+msgstr "San kura musaka baw ɲɛbilataw mumɛ (drm) ye"
+
+#. type=global
+msgctxt "global"
+msgid "Dépenses totales previsionnels de l'UPA de l'année (drm)"
+msgstr "San kura musaka bɛɛ lajɛlenw ɲɛbilataw mumɛ (drm) ye"
+
+#. type=global
+msgctxt "global"
+msgid "OBSERVATIONS SUR LA PREVISION DES DEPENSES ET INVESTISSEMENTS DE L'UPA"
+msgstr "KƆLCSILIW CIKƐDA KA MUSAKA ƝƐSIGILIW KAN"
+
+#. type=global
+msgctxt "global"
 msgid "APRECIATIONS ET OBSERVATIONS SUR LE FORMULAIRE"
 msgstr "JATEMINƐW WALIMA KƆLƆSILIW SƐBƐNFURA KAN"
 
@@ -5375,8 +5484,8 @@ msgstr "* Kɔsegi di kumakan fɛ telefɔni sɛbɛnfura  kɔnɔfɛnw kan, i na f�
 
 #. type=global
 msgctxt "global"
-msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la production de la fumure organique"
-msgstr "I ka kɔlɔsili di cogoya ta cikɛda ka nɔgɔfin ko kan"
+msgid "Séléctionnez le canal à utiliser pour faire votre observation sur la prevision des dépenses et investissements"
+msgstr "I ka kɔlɔsili di cogoya ta cikɛda ka musaka ni wari bilali jateminɛ kan"
 
 #. type=global
 msgctxt "global"
@@ -5402,18 +5511,20 @@ msgstr "Kɔlɔsiliw foto fɛ"
 msgctxt "global"
 msgid "Les autres formulaires de planification qui completent ce formulaire sont:\n\n"
 "- **l'alimentation humaine de l'UPA**;\n"
-"- **les depenses annuelles de l'UPA**.\n"
+"- **l'alimentation animale de l'UPA**;\n"
+"- **Fumure organique de l'UPA**.\n"
 "---\n\n"
 "**MERCI**"
 msgstr "Bolodali sɛbɛnfura wɛrɛ minnu bɛ nin sɛbɛnfura in dafa ye:\n"
 "-***Cikɛda mɔgɔw ka balo***;\n"
-"-***Cikɛda ka san musaka ɲɛbilataw***.\n"
+"-***Cikɛda baganw ka balo***;\n"
+"-***Cikɛda nɔgɔfin ko dugukolo ɲɛnamayali kama***.\n"
 "======= I NI CE========"
 
-#. type=template
-msgctxt "template"
-msgid "Mettez une valeur positive."
-msgstr "Kata fu (0) ka yɛlɛ."
+#. type=global
+msgctxt "global"
+msgid "FIN DU FORMULAIRE"
+msgstr "SƐBƐNFURA LABAN"
 
 #. type=template
 #. The following strings should not be translated: 
@@ -5425,9 +5536,64 @@ msgstr ""
 
 #. type=template
 #. The following strings should not be translated: 
+#.      @fields.superficie_mesuree_parcelle_N1
+#.      @fields.superficie_mesuree_parcelle_N2
+#.      @fields.superficie_mesuree_parcelle_N3
+#.      @fields.superficie_mesuree_parcelle_N4
+#.      @fields.superficie_mesuree_parcelle_N5
+#.      @fields.superficie_mesuree_parcelle_N6
+#.      @fields.superficie_mesuree_parcelle_N7
+#.      @fields.superficie_mesuree_parcelle_N8
+#.      @fields.superficie_mesuree_parcelle_N9
+#.      @fields.superficie_mesuree_parcelle_N10
+#.      @fields.num_parcelle
+#.      @calc(Number([@fields.superficie_mesuree_parcelle_N1, @fields.superficie_mesuree_parcelle_N2, @fields.superficie_mesuree_parcelle_N3, @fields.superficie_mesuree_parcelle_N4, @fields.superficie_mesuree_parcelle_N5, @fields.superficie_mesuree_parcelle_N6, @fields.superficie_mesuree_parcelle_N7, @fields.superficie_mesuree_parcelle_N8, @fields.superficie_mesuree_parcelle_N9, @fields.superficie_mesuree_parcelle_N10][Number(@fields.num_parcelle) - 1]) || 0)
+msgctxt "template"
+msgid "@calc(Number([@fields.superficie_mesuree_parcelle_N1, @fields.superficie_mesuree_parcelle_N2, @fields.superficie_mesuree_parcelle_N3, @fields.superficie_mesuree_parcelle_N4, @fields.superficie_mesuree_parcelle_N5, @fields.superficie_mesuree_parcelle_N6, @fields.superficie_mesuree_parcelle_N7, @fields.superficie_mesuree_parcelle_N8, @fields.superficie_mesuree_parcelle_N9, @fields.superficie_mesuree_parcelle_N10][Number(@fields.num_parcelle) - 1]) || 0)"
+msgstr ""
+
+#. type=template
+#. The following strings should not be translated: 
+#.      @fields.superficie_parcelle
+#.      @local.sup_mes_cur
+msgctxt "template"
+msgid "@calc(Number((Number(@fields.superficie_parcelle) - Number(@local.sup_mes_cur)).toFixed(2"
+msgstr ""
+
+#. type=template
+#. The following strings should not be translated: 
+#.      @data.map_drawing_data
+#.      @calc((Object.values(@data.map_drawing_data).filter(r => r["trace_geometry"]).pop() || {"trace_geometry":{}})["trace_geometry"]["coordinates"])
+msgctxt "template"
+msgid "@calc((Object.values(@data.map_drawing_data).filter(r => r[\"trace_geometry\"]).pop() || {\"trace_geometry\":{}})[\"trace_geometry\"][\"coordinates\"])"
+msgstr ""
+
+#. type=template
+#. The string @local.upa_geop should not be translated.
+msgctxt "template"
+msgid "✅ Position enregistrée : @local.upa_geop"
+msgstr ""
+
+#. type=template
+msgctxt "template"
+msgid "Mettez une valeur positive."
+msgstr "Kata fu (0) ka yɛlɛ."
+
+#. type=template
+#. The following strings should not be translated: 
 #.      @local.v_total_recolte_culture
 #.      @local.v_total_recolte_culture_fcfa
 msgctxt "template"
 msgid "@local.v_total_recolte_culture Dram ≈ @local.v_total_recolte_culture_fcfa FCFA"
+msgstr ""
+
+#. type=template
+#. The following strings should not be translated: 
+#.      @fields.cult_princip
+#.      @fields.cult_princip
+#.      @fields.autre_cult_princip
+#.      @calc(@fields.cult_princip ? @fields.cult_princip : @fields.autre_cult_princip)
+msgctxt "template"
+msgid "@calc(@fields.cult_princip ? @fields.cult_princip : @fields.autre_cult_princip)"
 msgstr ""
 
